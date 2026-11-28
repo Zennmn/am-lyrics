@@ -2538,6 +2538,18 @@
       "sizeBytes": 46838,
       "sha256": "5ff036b0c4ec9239857be3973e22451a8e4373d1cc03f8f3a90468cddb3d5ef0",
       "album": "ガールズブルー・ハッピーサッド"
+    },
+    {
+      "appleMusicId": 1581082845,
+      "artist": "PIKASONIC",
+      "title": "追憶 (feat. nakotanmaru)",
+      "displayName": "追憶 (feat. nakotanmaru) - PIKASONIC",
+      "path": "am-lyrics/PIKASONIC - 追憶 (feat. nakotanmaru) - 1581082845.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 44303,
+      "sha256": "e9af501dfd28b243e4fbdf97ab5dffd1571ba9fd4b3323cc0c811c0e25eada7e",
+      "album": "追憶 (feat. nakotanmaru) - Single"
     }
   ]
 }
