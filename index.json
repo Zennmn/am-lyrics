@@ -2563,6 +2563,22 @@
       "sizeBytes": 48557,
       "sha256": "85db6bfaf4ec508a72c14a9eae5074f1e91aafcd0edae0463f010c2499acce9c",
       "album": "ライアーメイデン (feat. りぃふ) - Single"
+    },
+    {
+      "appleMusicId": 1738079980,
+      "artist": "夜韻-Yoin-",
+      "title": "Seafloor",
+      "displayName": "Seafloor - 夜韻-Yoin-",
+      "path": "am-lyrics/夜韻-Yoin- - Seafloor - 1738079980.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 44452,
+      "sha256": "d7045aa539fdc78d368023961255558396ea2372786d8849454ff137146c3930",
+      "album": "TOKYO - VIRAL 2021 -",
+      "alternateIds": [
+        1524594286,
+        1557534282
+      ]
     }
   ]
 }
