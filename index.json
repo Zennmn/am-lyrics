@@ -256,8 +256,9 @@
       "path": "am-lyrics/OneRepublic - Counting Stars (2023 Version) - 1706433971.ttml",
       "source": "manual",
       "enabled": true,
-      "sizeBytes": 36284,
-      "sha256": "040ebf1383426fdde31b83b75e0bcd61b88841b093385d15b710797509ff0a7e"
+      "sizeBytes": 36329,
+      "sha256": "b07949eb3502f9248378950571bbb8758001635e168bd11665fa247804d000bf",
+      "album": "Counting Stars (2023 Version) - Single"
     },
     {
       "appleMusicId": 1440827791,
