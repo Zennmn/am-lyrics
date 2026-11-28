@@ -2551,6 +2551,18 @@
       "sizeBytes": 44303,
       "sha256": "e9af501dfd28b243e4fbdf97ab5dffd1571ba9fd4b3323cc0c811c0e25eada7e",
       "album": "追憶 (feat. nakotanmaru) - Single"
+    },
+    {
+      "appleMusicId": 1711222436,
+      "artist": "ヤバス",
+      "title": "ライアーメイデン (feat. りぃふ)",
+      "displayName": "ライアーメイデン (feat. りぃふ) - ヤバス",
+      "path": "am-lyrics/ヤバス - ライアーメイデン (feat. りぃふ) - 1711222436.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 48557,
+      "sha256": "85db6bfaf4ec508a72c14a9eae5074f1e91aafcd0edae0463f010c2499acce9c",
+      "album": "ライアーメイデン (feat. りぃふ) - Single"
     }
   ]
 }
