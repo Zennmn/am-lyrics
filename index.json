@@ -410,11 +410,12 @@
       "path": "am-lyrics/ZUTOMAYO - Truth in Lies - 1770242100.ttml",
       "source": "manual",
       "enabled": true,
-      "sizeBytes": 38096,
-      "sha256": "6e4bb5a32c83b51d10f8abe3533b4607b55dc14ce079eefe3e69fbb1140658d2",
+      "sizeBytes": 38568,
+      "sha256": "ad0c8f7dc9437f2c597f505133933e379f0b205dd2dccd61aeac602bd5aaebff",
       "alternateIds": [
         1746027609
-      ]
+      ],
+      "album": "虚仮の一念海馬に託す - EP"
     },
     {
       "appleMusicId": 1469306713,
