@@ -2604,6 +2604,18 @@
       "sizeBytes": 48724,
       "sha256": "7b5defcb219bd039f4047f6cad8c77aa09992b7e13b7b94e0bc34b9100af8666",
       "album": "不可分割 (feat. Khusugtun) - Single"
+    },
+    {
+      "appleMusicId": 1606019187,
+      "artist": "Hu Wei Na",
+      "title": "We Don't Talk About Bruno",
+      "displayName": "We Don't Talk About Bruno - Hu Wei Na",
+      "path": "am-lyrics/Hu Wei Na - We Don't Talk About Bruno - 1606019187.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 70524,
+      "sha256": "293de6f8dfca7adcc368060b165689595c2dceec38fd03094e82cdd06ea69026",
+      "album": "魔法满屋 (电影原声带)"
     }
   ]
 }
