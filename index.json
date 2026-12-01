@@ -2643,6 +2643,18 @@
       "sizeBytes": 38447,
       "sha256": "174fb8d849e763386d8ca690f5ac6983c6f2e2a16e9474114b11876945f35845",
       "album": "Caffeine - Single"
+    },
+    {
+      "appleMusicId": 1697302916,
+      "artist": "illion",
+      "title": "GASSHOW",
+      "displayName": "GASSHOW - illion",
+      "path": "am-lyrics/illion - GASSHOW - 1697302916.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 29776,
+      "sha256": "b3f22365b20557fcff732be87ca44c8893d407648265b933a7dfa8d0d4031ab0",
+      "album": "UBU"
     }
   ]
 }
