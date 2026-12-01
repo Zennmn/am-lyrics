@@ -2631,6 +2631,18 @@
       "sizeBytes": 61897,
       "sha256": "11f9e85961f3b1d7b2e3ac50dfaba42aef48bbd420fccb77c4f5ce874933ed7b",
       "album": "大嫌い (feat. sanari) - Single"
+    },
+    {
+      "appleMusicId": 1684186213,
+      "artist": "DUSTCELL",
+      "title": "Caffeine",
+      "displayName": "Caffeine - DUSTCELL",
+      "path": "am-lyrics/DUSTCELL - Caffeine - 1684186213.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 38447,
+      "sha256": "174fb8d849e763386d8ca690f5ac6983c6f2e2a16e9474114b11876945f35845",
+      "album": "Caffeine - Single"
     }
   ]
 }
