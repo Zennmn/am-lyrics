@@ -425,11 +425,14 @@
       "path": "am-lyrics/Sasha Alex Sloan - Dancing With Your Ghost - 1469306713.ttml",
       "source": "manual",
       "enabled": true,
-      "sizeBytes": 19793,
-      "sha256": "e8215d34eaa000344bd8265cbffc58f0f19ccba32d092d68fa0e813c42a2cb1f",
+      "sizeBytes": 18654,
+      "sha256": "7f068e599c12802c01e36b36231a71b6731220aa7e1a12204cbf585e2d6a8ffc",
       "alternateIds": [
-        1483234832
-      ]
+        1483234832,
+        1565620165,
+        1566938429
+      ],
+      "album": "Decade of Summer: The 10s"
     },
     {
       "appleMusicId": 1649264715,
