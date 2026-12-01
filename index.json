@@ -2616,6 +2616,18 @@
       "sizeBytes": 70694,
       "sha256": "e6ebbe3a374b13601fc2b1e77259832bfdf9d725085c6dc86aeeaa5aaa49b361",
       "album": "魔法满屋 (电影原声带)"
+    },
+    {
+      "appleMusicId": 1537776643,
+      "artist": "當山 みれい",
+      "title": "大嫌い (feat. sanari)",
+      "displayName": "大嫌い (feat. sanari) - 當山 みれい",
+      "path": "am-lyrics/當山 みれい - 大嫌い (feat. sanari) - 1537776643.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 61897,
+      "sha256": "11f9e85961f3b1d7b2e3ac50dfaba42aef48bbd420fccb77c4f5ce874933ed7b",
+      "album": "大嫌い (feat. sanari) - Single"
     }
   ]
 }
