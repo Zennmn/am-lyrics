@@ -2655,6 +2655,18 @@
       "sizeBytes": 29776,
       "sha256": "b3f22365b20557fcff732be87ca44c8893d407648265b933a7dfa8d0d4031ab0",
       "album": "UBU"
+    },
+    {
+      "appleMusicId": 1458325835,
+      "artist": "登坂廣臣",
+      "title": "BLUE SAPPHIRE",
+      "displayName": "BLUE SAPPHIRE - 登坂廣臣",
+      "path": "am-lyrics/登坂廣臣 - BLUE SAPPHIRE - 1458325835.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 71791,
+      "sha256": "0c1a0a9a9519aff17b24f3667c3a07cb91d7bdf3897156d5a25b47163ef49737",
+      "album": "SUPERMOON - Single"
     }
   ]
 }
