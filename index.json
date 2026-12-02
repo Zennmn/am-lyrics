@@ -2667,6 +2667,18 @@
       "sizeBytes": 71791,
       "sha256": "0c1a0a9a9519aff17b24f3667c3a07cb91d7bdf3897156d5a25b47163ef49737",
       "album": "SUPERMOON - Single"
+    },
+    {
+      "appleMusicId": 1587649836,
+      "artist": "DUSTCELL",
+      "title": "albino",
+      "displayName": "albino - DUSTCELL",
+      "path": "am-lyrics/DUSTCELL - albino - 1587649836.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 37911,
+      "sha256": "ec35793ccaec5b42751eaee656ee8268b511d8ef995943645ed9e711acb02564",
+      "album": "自白"
     }
   ]
 }
