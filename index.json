@@ -2691,6 +2691,18 @@
       "sizeBytes": 52052,
       "sha256": "58fe7dc9892d21f74ae36c4dfac27f46a7d6eb08ead2103483aa374b4f7a1b6e",
       "album": "泡沫の夜 - Single"
+    },
+    {
+      "appleMusicId": 1466195961,
+      "artist": "HIROOMI TOSAKA",
+      "title": "BLUE SAPPHIRE ~劇場版「名探偵コナン 紺青の拳」ver.~",
+      "displayName": "BLUE SAPPHIRE ~劇場版「名探偵コナン 紺青の拳」ver.~ - HIROOMI TOSAKA",
+      "path": "am-lyrics/HIROOMI TOSAKA - BLUE SAPPHIRE ~劇場版「名探偵コナン 紺青の拳」ver.~ - 1466195961.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 71864,
+      "sha256": "283b98e7b2106d3eb27ffe678f95af7102b2191c19d1c2918d1d51a316e66d94",
+      "album": "BLUE SAPPHIRE ~劇場版「名探偵コナン 紺青の拳」ver.~ - Single"
     }
   ]
 }
