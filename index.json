@@ -2679,6 +2679,18 @@
       "sizeBytes": 37911,
       "sha256": "ec35793ccaec5b42751eaee656ee8268b511d8ef995943645ed9e711acb02564",
       "album": "自白"
+    },
+    {
+      "appleMusicId": 1576807694,
+      "artist": "nqrse",
+      "title": "泡沫の夜",
+      "displayName": "泡沫の夜 - nqrse",
+      "path": "am-lyrics/nqrse - 泡沫の夜 - 1576807694.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 52052,
+      "sha256": "58fe7dc9892d21f74ae36c4dfac27f46a7d6eb08ead2103483aa374b4f7a1b6e",
+      "album": "泡沫の夜 - Single"
     }
   ]
 }
