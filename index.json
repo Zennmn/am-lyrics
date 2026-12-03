@@ -2715,6 +2715,18 @@
       "sizeBytes": 44060,
       "sha256": "fc03d91009fb075cd2dfe2cf69a51adcfb83f2ccd6e4c689256fc5a183b6c67d",
       "album": "鬥牛要不要 (電視原聲帶)"
+    },
+    {
+      "appleMusicId": 1604111057,
+      "artist": "堂村璃羽",
+      "title": "冬夏橙 (feat. 平葵)",
+      "displayName": "冬夏橙 (feat. 平葵) - 堂村璃羽",
+      "path": "am-lyrics/堂村璃羽 - 冬夏橙 (feat. 平葵) - 1604111057.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 61477,
+      "sha256": "17b62e4efccefc07a0c0462227fe700ce07e96a90a269b448dfea0067e0949c3",
+      "album": "冬夏橙 (feat. 平葵) - Single"
     }
   ]
 }
