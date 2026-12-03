@@ -2703,6 +2703,18 @@
       "sizeBytes": 71864,
       "sha256": "283b98e7b2106d3eb27ffe678f95af7102b2191c19d1c2918d1d51a316e66d94",
       "album": "BLUE SAPPHIRE ~劇場版「名探偵コナン 紺青の拳」ver.~ - Single"
+    },
+    {
+      "appleMusicId": 597381025,
+      "artist": "S.H.E",
+      "title": "最近還好嗎",
+      "displayName": "最近還好嗎 - S.H.E",
+      "path": "am-lyrics/S.H.E - 最近還好嗎 - 597381025.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 44060,
+      "sha256": "fc03d91009fb075cd2dfe2cf69a51adcfb83f2ccd6e4c689256fc5a183b6c67d",
+      "album": "鬥牛要不要 (電視原聲帶)"
     }
   ]
 }
