@@ -683,9 +683,12 @@
       "path": "am-lyrics/林俊杰 - 无拘 - 1706145039.ttml",
       "source": "manual",
       "enabled": true,
-      "sizeBytes": 67938,
-      "sha256": "66bbc1271c898e65bb6aa996c857566325e3beee51b1f98e49741737336b44d6",
-      "album": "无拘 - Single"
+      "sizeBytes": 68731,
+      "sha256": "7c46f9901ae01e19b48b6f3f4d4c06a1cd179876461c80ff2d2ea9a23d53a810",
+      "album": "无拘 - Single",
+      "alternateIds": [
+        1814209165
+      ]
     },
     {
       "appleMusicId": 1440134065,
