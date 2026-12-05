@@ -2742,6 +2742,18 @@
       "sizeBytes": 40579,
       "sha256": "3b3bf4217597251fd30d4261b0344500c779aaa1d6a638d7b28a99093868d8ee",
       "album": "夜撫でるメノウ / 幽霊東京 - Single"
+    },
+    {
+      "appleMusicId": 1865336949,
+      "artist": "米白zzz",
+      "title": "橫豎撇點折",
+      "displayName": "橫豎撇點折 - 米白zzz",
+      "path": "am-lyrics/米白zzz - 橫豎撇點折 - 1865336949.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 44808,
+      "sha256": "e7266678ce0484f1aa29ea050b54738f7ff925fe9922a0bb85089040225ecd48",
+      "album": "嗶哩嗶哩拜年紀金曲回顧"
     }
   ]
 }
