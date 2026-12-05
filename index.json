@@ -2727,6 +2727,18 @@
       "sizeBytes": 61458,
       "sha256": "83dada23c419a1690e2db80ff1eb5c33f79674af5d2adee37d360a90eda8a52a",
       "album": "冬夏橙 (feat. 平葵) - Single"
+    },
+    {
+      "appleMusicId": 1584158554,
+      "artist": "Ayase",
+      "title": "夜撫でるメノウ",
+      "displayName": "夜撫でるメノウ - Ayase",
+      "path": "am-lyrics/Ayase - 夜撫でるメノウ - 1584158554.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 40579,
+      "sha256": "3b3bf4217597251fd30d4261b0344500c779aaa1d6a638d7b28a99093868d8ee",
+      "album": "夜撫でるメノウ / 幽霊東京 - Single"
     }
   ]
 }
