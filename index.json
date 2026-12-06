@@ -2754,6 +2754,18 @@
       "sizeBytes": 44808,
       "sha256": "e7266678ce0484f1aa29ea050b54738f7ff925fe9922a0bb85089040225ecd48",
       "album": "嗶哩嗶哩拜年紀金曲回顧"
+    },
+    {
+      "appleMusicId": 1808886417,
+      "artist": "제이플라",
+      "title": "Eastside",
+      "displayName": "Eastside - 제이플라",
+      "path": "am-lyrics/제이플라 - Eastside - 1808886417.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 28675,
+      "sha256": "dba6a2f8eba643b5d97989cd6cbf666163a21e767b90263b2ceb47a3eb8c2a3e",
+      "album": "Natural"
     }
   ]
 }
