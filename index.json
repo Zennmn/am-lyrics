@@ -2775,9 +2775,12 @@
       "path": "am-lyrics/鄧紫棋 - 孤獨 - 1534552421.ttml",
       "source": "manual",
       "enabled": true,
-      "sizeBytes": 37158,
-      "sha256": "e16ea74bbfc58d1ca5c5cdee4fc97b9827efc148cb182b4776ee3a3ef99702bf",
-      "album": "孤獨 - Single"
+      "sizeBytes": 39352,
+      "sha256": "f31206cb06cef540f8a1ace6e37754f53613506e53a4b7c0857cd2fca9b8f124",
+      "album": "孤獨 - Single",
+      "alternateIds": [
+        1534557596
+      ]
     }
   ]
 }
