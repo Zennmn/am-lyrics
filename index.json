@@ -526,14 +526,16 @@
       "path": "am-lyrics/OneRepublic - Feel Again - 1440862988.ttml",
       "source": "manual",
       "enabled": true,
-      "sizeBytes": 21043,
-      "sha256": "a4341385635efc9483b4d3cc86f950cce1de90d073460b0cb430d8c98463ed8b",
+      "sizeBytes": 23646,
+      "sha256": "1d6120d73e48fbfd36aeb2d43d089e40bcf43178dbaba62e9d70c58aaf87c883",
       "alternateIds": [
         1471704327,
         1440854629,
         1440854503,
         1471704228,
-        1471704811
+        1471704811,
+        1822898734,
+        1828817014
       ],
       "album": "Native"
     },
