@@ -2781,6 +2781,21 @@
       "alternateIds": [
         1534557596
       ]
+    },
+    {
+      "appleMusicId": 1815571488,
+      "artist": "제이플라",
+      "title": "Thank U, Next",
+      "displayName": "Thank U, Next - 제이플라",
+      "path": "am-lyrics/제이플라 - Thank U, Next - 1815571488.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 19795,
+      "sha256": "04b17fe12a1463b7fb2f65275f9181497a0e3e8504b68cf097e12b90b8470a88",
+      "album": "Thank U, Next - Single",
+      "alternateIds": [
+        1560371758
+      ]
     }
   ]
 }
