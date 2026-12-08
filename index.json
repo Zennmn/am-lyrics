@@ -2766,6 +2766,18 @@
       "sizeBytes": 28675,
       "sha256": "dba6a2f8eba643b5d97989cd6cbf666163a21e767b90263b2ceb47a3eb8c2a3e",
       "album": "Natural"
+    },
+    {
+      "appleMusicId": 1534552421,
+      "artist": "鄧紫棋",
+      "title": "孤獨",
+      "displayName": "孤獨 - 鄧紫棋",
+      "path": "am-lyrics/鄧紫棋 - 孤獨 - 1534552421.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 37158,
+      "sha256": "e16ea74bbfc58d1ca5c5cdee4fc97b9827efc148cb182b4776ee3a3ef99702bf",
+      "album": "孤獨 - Single"
     }
   ]
 }
