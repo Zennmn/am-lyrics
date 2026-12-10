@@ -2813,6 +2813,18 @@
       "alternateIds": [
         1864842190
       ]
+    },
+    {
+      "appleMusicId": 6841922744,
+      "artist": "Lilas Ikuta",
+      "title": "The New World",
+      "displayName": "The New World - Lilas Ikuta",
+      "path": "am-lyrics/Lilas Ikuta - The New World - 6841922744.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 47720,
+      "sha256": "6407c7189d868a2d8d3d691ef3e0b745353512d52a36b06d33622ff07acd25fe",
+      "album": "The New World - Single"
     }
   ]
 }
