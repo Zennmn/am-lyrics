@@ -2798,6 +2798,21 @@
       "alternateIds": [
         1560371758
       ]
+    },
+    {
+      "appleMusicId": 1864812640,
+      "artist": "鳴潮",
+      "title": "未竟之旅",
+      "displayName": "未竟之旅 - 鳴潮",
+      "path": "am-lyrics/鳴潮 - 未竟之旅 - 1864812640.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 19607,
+      "sha256": "e5c22c021ecf7431d8d52b45675e696a6e89e9fd192b4baddbb6174ae24e23ea",
+      "album": "冰原星炬(游戏《鸣潮》原声音乐)",
+      "alternateIds": [
+        1864842190
+      ]
     }
   ]
 }
