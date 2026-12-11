@@ -2852,6 +2852,18 @@
       "sizeBytes": 31917,
       "sha256": "7325dbb9d48ae985484309308c82f657f68281fce6aa78896cbb62e580d5be28",
       "album": "Everything's Alright - Single"
+    },
+    {
+      "appleMusicId": 6835328458,
+      "artist": "s0rrow",
+      "title": "unhappy",
+      "displayName": "unhappy - s0rrow",
+      "path": "am-lyrics/s0rrow - unhappy - 6835328458.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 12183,
+      "sha256": "d8a16d21369aedc27975e00a59f1aca38c74fd5a25e548b2ec1868d7b1d1b495",
+      "album": "unhappy - Single"
     }
   ]
 }
