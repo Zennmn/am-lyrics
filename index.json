@@ -2840,6 +2840,18 @@
       "alternateIds": [
         1874799709
       ]
+    },
+    {
+      "appleMusicId": 1573392238,
+      "artist": "澤田 かおり",
+      "title": "Everything's Alright",
+      "displayName": "Everything's Alright - 澤田 かおり",
+      "path": "am-lyrics/澤田 かおり - Everything's Alright - 1573392238.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 31917,
+      "sha256": "7325dbb9d48ae985484309308c82f657f68281fce6aa78896cbb62e580d5be28",
+      "album": "Everything's Alright - Single"
     }
   ]
 }
