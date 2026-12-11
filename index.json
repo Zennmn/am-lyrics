@@ -2825,6 +2825,21 @@
       "sizeBytes": 47720,
       "sha256": "6407c7189d868a2d8d3d691ef3e0b745353512d52a36b06d33622ff07acd25fe",
       "album": "The New World - Single"
+    },
+    {
+      "appleMusicId": 1874813114,
+      "artist": "鳴潮",
+      "title": "远航星的告别",
+      "displayName": "远航星的告别 - 鳴潮",
+      "path": "am-lyrics/鳴潮 - 远航星的告别 - 1874813114.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 19508,
+      "sha256": "5121b88e099b1c7713c9ce55f31bafbddd557e4f86765f903437fddaac158c9d",
+      "album": "星轨消逝之夜(游戏《鸣潮》原声音乐) - EP",
+      "alternateIds": [
+        1874799709
+      ]
     }
   ]
 }
