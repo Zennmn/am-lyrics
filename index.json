@@ -662,8 +662,9 @@
       "path": "am-lyrics/MIREI - 食えない - 1593531390.ttml",
       "source": "manual",
       "enabled": true,
-      "sizeBytes": 38908,
-      "sha256": "4046982196c3e7a02ed89f676a3c26ef369614f8d53371233036c2b8cf7a088b"
+      "sizeBytes": 40682,
+      "sha256": "13c0042e4b21f62853ed073b7e9e525cdaf5aad48dd9a5ae38b3a1549d39abc7",
+      "album": "食えない - Single"
     },
     {
       "appleMusicId": 1537779208,
