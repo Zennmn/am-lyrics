@@ -2881,6 +2881,18 @@
       "alternateIds": [
         6817314917
       ]
+    },
+    {
+      "appleMusicId": 6839938486,
+      "artist": "當山 みれい",
+      "title": "I'm home",
+      "displayName": "I'm home - 當山 みれい",
+      "path": "am-lyrics/當山 みれい - I'm home - 6839938486.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 50592,
+      "sha256": "45f0372a224053b00184cdec1d3bfa95a31c616d4e1566ab6406fe2469882076",
+      "album": "I'm home - Single"
     }
   ]
 }
