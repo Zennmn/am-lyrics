@@ -151,11 +151,12 @@
       "path": "am-lyrics/MIREI - 願い〜あの頃のキミへ〜 - 1538281338.ttml",
       "source": "manual",
       "enabled": true,
-      "sizeBytes": 85290,
-      "sha256": "9b9c426b87553e74e58848226b1e41e646f2c820423c275c545f87963ff125b7",
+      "sizeBytes": 87086,
+      "sha256": "78af7ac1aa81c4d3241413748274c4b0b26b0bba8ea75a554938dbcb7d0b30f9",
       "alternateIds": [
         1538283050
-      ]
+      ],
+      "album": "Answer"
     },
     {
       "appleMusicId": 1556607963,
