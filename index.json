@@ -2866,6 +2866,21 @@
       "sizeBytes": 12183,
       "sha256": "d8a16d21369aedc27975e00a59f1aca38c74fd5a25e548b2ec1868d7b1d1b495",
       "album": "unhappy - Single"
+    },
+    {
+      "appleMusicId": 6817316837,
+      "artist": "명조: 워더링 웨이브",
+      "title": "月声尽,心灯明",
+      "displayName": "月声尽,心灯明 - 명조: 워더링 웨이브",
+      "path": "am-lyrics/명조、 워더링 웨이브 - 月声尽,心灯明 - 6817316837.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 44601,
+      "sha256": "a591ade18cb3575acb66cd10045fca9b60b4ce16178fe921bd0ec9994b22b879",
+      "album": "梦枢心相由心生(游戏《鸣潮》原声音乐)",
+      "alternateIds": [
+        6817314917
+      ]
     }
   ]
 }
