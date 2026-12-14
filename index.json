@@ -2893,6 +2893,18 @@
       "sizeBytes": 50592,
       "sha256": "45f0372a224053b00184cdec1d3bfa95a31c616d4e1566ab6406fe2469882076",
       "album": "I'm home - Single"
+    },
+    {
+      "appleMusicId": 1579903905,
+      "artist": "方大同",
+      "title": "爱不来 (feat. MISS KO)",
+      "displayName": "爱不来 (feat. MISS KO) - 方大同",
+      "path": "am-lyrics/方大同 - 爱不来 (feat. MISS KO) - 1579903905.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 64388,
+      "sha256": "33e7d8b485d6be672cd961a62386ca927d4e8cf59abdbe63ed23ca4cdb2b46e8",
+      "album": "危險世界"
     }
   ]
 }
