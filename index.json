@@ -2917,6 +2917,18 @@
       "sizeBytes": 42011,
       "sha256": "2718c29761f13e57bf377b2a0ee3b088c2b182046460ee1a1c02ab1828401ce4",
       "album": "シノニムとヒポクリト"
+    },
+    {
+      "appleMusicId": 6821826248,
+      "artist": "Karry Wang",
+      "title": "Badi Badi",
+      "displayName": "Badi Badi - Karry Wang",
+      "path": "am-lyrics/Karry Wang - Badi Badi - 6821826248.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 66461,
+      "sha256": "3fe4c1bcca52b4692ca8f141b4fba12daa03788614721e4d173271e8d73bc661",
+      "album": "WJK"
     }
   ]
 }
