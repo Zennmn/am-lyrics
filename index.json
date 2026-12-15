@@ -2905,6 +2905,18 @@
       "sizeBytes": 64388,
       "sha256": "33e7d8b485d6be672cd961a62386ca927d4e8cf59abdbe63ed23ca4cdb2b46e8",
       "album": "危險世界"
+    },
+    {
+      "appleMusicId": 1023260646,
+      "artist": "ササノマリイ",
+      "title": "オノマトペメガネ",
+      "displayName": "オノマトペメガネ - ササノマリイ",
+      "path": "am-lyrics/ササノマリイ - オノマトペメガネ - 1023260646.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 42011,
+      "sha256": "2718c29761f13e57bf377b2a0ee3b088c2b182046460ee1a1c02ab1828401ce4",
+      "album": "シノニムとヒポクリト"
     }
   ]
 }
