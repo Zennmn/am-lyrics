@@ -2929,6 +2929,37 @@
       "sizeBytes": 66461,
       "sha256": "3fe4c1bcca52b4692ca8f141b4fba12daa03788614721e4d173271e8d73bc661",
       "album": "WJK"
+    },
+    {
+      "appleMusicId": 6797919981,
+      "artist": "KITSCHKRIEG, スケプタ & Blumengarten",
+      "title": "Gut Genug (with Skepta & Blumengarten)",
+      "displayName": "Gut Genug (with Skepta & Blumengarten) - KITSCHKRIEG, スケプタ & Blumengarten",
+      "path": "am-lyrics/KITSCHKRIEG, スケプタ & Blumengarten - Gut Genug (with Skepta & Blumengarten) - 6797919981.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 14029,
+      "sha256": "e26c778d42b709e5f589ef58bc6cfbc08f3815cc75278895335be5345d016937",
+      "album": "Gut Genug (with Skepta & Blumengarten) - Single",
+      "alternateIds": [
+        6793935543
+      ]
+    },
+    {
+      "appleMusicId": 6793935545,
+      "artist": "KITSCHKRIEG, Blumengarten & Shirin David",
+      "title": "Gut genug (mit Blumengarten & Shirin David)",
+      "displayName": "Gut genug (mit Blumengarten & Shirin David) - KITSCHKRIEG, Blumengarten & Shirin David",
+      "path": "am-lyrics/KITSCHKRIEG, Blumengarten & Shirin David - Gut genug (mit Blumengarten & Shirin David) - 6793935545.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 13421,
+      "sha256": "377d559f04b6b48aff5c0195175326eefae9046f13d689387888de99b32551ee",
+      "album": "Gut Genug (with Skepta & Blumengarten) - Single",
+      "alternateIds": [
+        1871520999,
+        1868726633
+      ]
     }
   ]
 }
