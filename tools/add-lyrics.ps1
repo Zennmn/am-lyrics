@@ -5,10 +5,13 @@ param(
     [Parameter(Mandatory = $true)][string]$TtmlPath,
     [string]$Album,
     [Parameter(Mandatory = $false)][long[]]$AlternateIds,
-    [switch]$SkipNextSteps
+    [switch]$SkipNextSteps,
+    [string[]]$Titles,
+    [string[]]$Artists
 )
 
 $ErrorActionPreference = 'Stop'
+. (Join-Path $PSScriptRoot 'lyrics-metadata.ps1')
 
 $repoRoot = Split-Path -Parent $PSScriptRoot
 $indexPath = Join-Path $repoRoot 'index.json'
@@ -41,6 +44,7 @@ if (([regex]::Matches($text, '<span')).Count -gt 65536) {
     throw '<span> 元素超过 65536 上限'
 }
 
+$meta = Get-TtmlNames (Read-TtmlXml $sourcePath)
 if (-not (Test-Path -LiteralPath $indexPath -PathType Leaf)) {
     throw "index.json 不存在: $indexPath"
 }
@@ -84,6 +88,8 @@ $entry = [ordered]@{
     appleMusicId = $AppleMusicId
     artist       = $Artist
     title        = $Title
+    titles       = Merge-LyricNames (@($Title) + $Titles + $meta.Titles)
+    artists      = Merge-LyricNames (@($Artist) + $Artists + $meta.Artists)
     displayName  = "$Title - $Artist"
     path         = "am-lyrics/$fileName"
     source       = 'manual'

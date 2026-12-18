@@ -12,6 +12,7 @@ param(
 )
 
 $ErrorActionPreference = 'Stop'
+. (Join-Path $PSScriptRoot 'lyrics-metadata.ps1')
 $repoRoot = Split-Path -Parent $PSScriptRoot
 $validator = Join-Path $PSScriptRoot 'validate_ttml.py'
 $upserter = Join-Path $PSScriptRoot 'upsert-lyrics.ps1'
@@ -56,18 +57,11 @@ function Get-TtmlUploadInfo {
         [bool]$Interactive
     )
 
-    # Read from a stream so percent-encoded-looking filenames stay literal paths.
-    $xml = [System.Xml.XmlDocument]::new()
-    $xml.XmlResolver = $null
-    $xmlStream = [IO.File]::OpenRead($SourcePath)
-    try {
-        $xml.Load($xmlStream)
-    } finally {
-        $xmlStream.Dispose()
-    }
-
-    $metaArtist = ''
-    $metaTitle = ''
+    $xml = Read-TtmlXml $SourcePath
+    $names = Get-TtmlNames $xml
+    # 沿用原先最后一个非空值作为默认显示名，同时保留全部名称。
+    $metaArtist = $names.Artists[-1]
+    $metaTitle = $names.Titles[-1]
     $metaAlbum = ''
     $metaIds = @()
     $ns = [System.Xml.XmlNamespaceManager]::new($xml.NameTable)
@@ -79,8 +73,6 @@ function Get-TtmlUploadInfo {
             $value = $meta.GetAttribute('value').Trim()
             if (-not $value) { continue }
             switch ($meta.GetAttribute('key')) {
-                'artists'   { $metaArtist = $value }
-                'musicName' { $metaTitle = $value }
                 'album'     { $metaAlbum = $value }
                 'appleMusicId' {
                     if ($metaIds -notcontains $value) { $metaIds += $value }
@@ -115,10 +107,10 @@ function Get-TtmlUploadInfo {
     if ($parts.Count -eq 3 -and $parts[2] -match '^[1-9][0-9]*$') {
         $fileArtist, $fileTitle, $fileId = $parts
     }
-    if ($fileArtist -and $metaArtist -and $fileArtist -ne $metaArtist) {
+    if ($fileArtist -and $metaArtist -and $fileArtist -ne $metaArtist -and $fileArtist -notin $names.Artists) {
         Write-Warning "文件名歌手「$fileArtist」与 TTML 内「$metaArtist」不同，请核对。"
     }
-    if ($fileTitle -and $metaTitle -and $fileTitle -ne $metaTitle) {
+    if ($fileTitle -and $metaTitle -and $fileTitle -ne $metaTitle -and $fileTitle -notin $names.Titles) {
         Write-Warning "文件名歌名「$fileTitle」与 TTML 内「$metaTitle」不同，请核对。"
     }
     if ($fileId -and $metaIds.Count -gt 0 -and $metaIds -notcontains $fileId) {
@@ -209,6 +201,8 @@ function Get-TtmlUploadInfo {
         Path = $SourcePath
         Artist = $artistName
         Title = $songTitle
+        Titles = Merge-LyricNames (@($songTitle) + $names.Titles)
+        Artists = Merge-LyricNames (@($artistName) + $names.Artists)
         Album = $albumName
         AppleMusicId = $id
         AlternateIds = @($embeddedAltIds)
@@ -362,6 +356,12 @@ Assert-RepositoryReady
 Write-Host "`n本批准备上传 $($records.Count) 个文件："
 foreach ($record in $records) {
     Write-Host "  $($record.Artist) - $($record.Title) ($($record.AppleMusicId))"
+    if ($record.Titles.Count -gt 1) {
+        Write-Host "    其他歌名：$(($record.Titles | Select-Object -Skip 1) -join '、')"
+    }
+    if ($record.Artists.Count -gt 1) {
+        Write-Host "    其他歌手名：$(($record.Artists | Select-Object -Skip 1) -join '、')"
+    }
     if ($record.Album) { Write-Host "    专辑：$($record.Album)" }
     Write-Host "    $($record.Path)"
     if ($record.AlternateIds.Count -gt 0) {
@@ -392,6 +392,8 @@ try {
             AppleMusicId = [long]$record.AppleMusicId
             Artist = [string]$record.Artist
             Title = [string]$record.Title
+            Titles = $record.Titles
+            Artists = $record.Artists
             TtmlPath = [string]$record.Path
             Interactive = -not $Yes
         }

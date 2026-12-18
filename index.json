@@ -6,6 +6,12 @@
       "appleMusicId": 1461280616,
       "artist": "OneRepublic",
       "title": "Good Life",
+      "titles": [
+        "Good Life"
+      ],
+      "artists": [
+        "OneRepublic"
+      ],
       "displayName": "Good Life - OneRepublic",
       "path": "am-lyrics/OneRepublic - Good Life - 1461280616.ttml",
       "source": "manual",
@@ -20,6 +26,12 @@
       "appleMusicId": 1445840922,
       "artist": "OneRepublic",
       "title": "Good Life",
+      "titles": [
+        "Good Life"
+      ],
+      "artists": [
+        "OneRepublic"
+      ],
       "displayName": "Good Life - OneRepublic",
       "path": "am-lyrics/OneRepublic - Good Life - 1445840922.ttml",
       "source": "manual",
@@ -31,6 +43,14 @@
       "appleMusicId": 1609445854,
       "artist": "八神纯子",
       "title": "みずいろの雨",
+      "titles": [
+        "みずいろの雨",
+        "Mizuiro No Ame"
+      ],
+      "artists": [
+        "八神纯子",
+        "JUNKO YAGAMI"
+      ],
       "displayName": "みずいろの雨 - 八神纯子",
       "path": "am-lyrics/八神纯子 - みずいろの雨 - 1609445854.ttml",
       "source": "manual",
@@ -46,6 +66,14 @@
       "appleMusicId": 1682332990,
       "artist": "MIREI",
       "title": "Lonely In Tokyo (Japanese version)",
+      "titles": [
+        "Lonely In Tokyo (Japanese version)",
+        "Lonely in Tokyo (Japanese ver.)"
+      ],
+      "artists": [
+        "MIREI",
+        "當山 みれい"
+      ],
       "displayName": "Lonely In Tokyo (Japanese version) - MIREI",
       "path": "am-lyrics/MIREI - Lonely In Tokyo (Japanese version) - 1682332990.ttml",
       "source": "manual",
@@ -61,6 +89,12 @@
       "appleMusicId": 1716254220,
       "artist": "YOASOBI",
       "title": "Biri-Biri",
+      "titles": [
+        "Biri-Biri"
+      ],
+      "artists": [
+        "YOASOBI"
+      ],
       "displayName": "Biri-Biri - YOASOBI",
       "path": "am-lyrics/YOASOBI - Biri-Biri - 1716254220.ttml",
       "source": "manual",
@@ -76,6 +110,12 @@
       "appleMusicId": 1633319441,
       "artist": "Will Stetson",
       "title": "God-Ish",
+      "titles": [
+        "God-Ish"
+      ],
+      "artists": [
+        "Will Stetson"
+      ],
       "displayName": "God-Ish - Will Stetson",
       "path": "am-lyrics/Will Stetson - God-Ish - 1633319441.ttml",
       "source": "manual",
@@ -88,6 +128,12 @@
       "appleMusicId": 1540623213,
       "artist": "Rainych",
       "title": "Blind Curve",
+      "titles": [
+        "Blind Curve"
+      ],
+      "artists": [
+        "Rainych"
+      ],
       "displayName": "Blind Curve - Rainych",
       "path": "am-lyrics/Rainych - Blind Curve - 1540623213.ttml",
       "source": "manual",
@@ -99,6 +145,13 @@
       "appleMusicId": 1413543583,
       "artist": "陈粒",
       "title": "易燃易爆炸",
+      "titles": [
+        "易燃易爆炸"
+      ],
+      "artists": [
+        "陈粒",
+        "Chen Li"
+      ],
       "displayName": "易燃易爆炸 - 陈粒",
       "path": "am-lyrics/陈粒 - 易燃易爆炸 - 1413543583.ttml",
       "source": "manual",
@@ -111,6 +164,13 @@
       "appleMusicId": 1413542873,
       "artist": "陈粒",
       "title": "如也",
+      "titles": [
+        "如也"
+      ],
+      "artists": [
+        "陈粒",
+        "Chen Li"
+      ],
       "displayName": "如也 - 陈粒",
       "path": "am-lyrics/陈粒 - 如也 - 1413542873.ttml",
       "source": "manual",
@@ -123,6 +183,12 @@
       "appleMusicId": 1538281340,
       "artist": "MIREI",
       "title": "First Heart Break",
+      "titles": [
+        "First Heart Break"
+      ],
+      "artists": [
+        "MIREI"
+      ],
       "displayName": "First Heart Break - MIREI",
       "path": "am-lyrics/MIREI - First Heart Break - 1538281340.ttml",
       "source": "manual",
@@ -135,6 +201,13 @@
       "appleMusicId": 1555193623,
       "artist": "MIREI",
       "title": "春夏秋冬 reprise",
+      "titles": [
+        "春夏秋冬 reprise",
+        "Shunkashuto (reprise)"
+      ],
+      "artists": [
+        "MIREI"
+      ],
       "displayName": "春夏秋冬 reprise - MIREI",
       "path": "am-lyrics/MIREI - 春夏秋冬 reprise - 1555193623.ttml",
       "source": "manual",
@@ -147,6 +220,14 @@
       "appleMusicId": 1538281338,
       "artist": "MIREI",
       "title": "願い〜あの頃のキミへ〜",
+      "titles": [
+        "願い〜あの頃のキミへ〜",
+        "Negai Anokorono Kimie"
+      ],
+      "artists": [
+        "MIREI",
+        "當山 みれい"
+      ],
       "displayName": "願い〜あの頃のキミへ〜 - MIREI",
       "path": "am-lyrics/MIREI - 願い〜あの頃のキミへ〜 - 1538281338.ttml",
       "source": "manual",
@@ -162,6 +243,15 @@
       "appleMusicId": 1556607963,
       "artist": "Rainych & evening cinema",
       "title": "RIDE ON TIME",
+      "titles": [
+        "RIDE ON TIME",
+        "ride on time"
+      ],
+      "artists": [
+        "Rainych & evening cinema",
+        "Rainych",
+        "evening cinema"
+      ],
       "displayName": "RIDE ON TIME - Rainych & evening cinema",
       "path": "am-lyrics/Rainych & evening cinema - RIDE ON TIME - 1556607963.ttml",
       "source": "manual",
@@ -174,6 +264,12 @@
       "appleMusicId": 1609932617,
       "artist": "ヒグチアイ",
       "title": "悪魔の子",
+      "titles": [
+        "悪魔の子"
+      ],
+      "artists": [
+        "ヒグチアイ"
+      ],
       "displayName": "悪魔の子 - ヒグチアイ",
       "path": "am-lyrics/ヒグチアイ - 悪魔の子 - 1609932617.ttml",
       "source": "manual",
@@ -190,6 +286,12 @@
       "appleMusicId": 1723221649,
       "artist": "Lil Uzi Vert",
       "title": "Red Moon",
+      "titles": [
+        "Red Moon"
+      ],
+      "artists": [
+        "Lil Uzi Vert"
+      ],
       "displayName": "Red Moon - Lil Uzi Vert",
       "path": "am-lyrics/Lil Uzi Vert - Red Moon - 1723221649.ttml",
       "source": "manual",
@@ -201,6 +303,13 @@
       "appleMusicId": 1538137547,
       "artist": "緑黄色社会",
       "title": "Mela!",
+      "titles": [
+        "Mela!"
+      ],
+      "artists": [
+        "緑黄色社会",
+        "Midori no Shakaiju"
+      ],
       "displayName": "Mela! - 緑黄色社会",
       "path": "am-lyrics/緑黄色社会 - Mela! - 1538137547.ttml",
       "source": "manual",
@@ -212,6 +321,13 @@
       "appleMusicId": 1531658816,
       "artist": "MIREI",
       "title": "Daimeiwakusei",
+      "titles": [
+        "Daimeiwakusei",
+        "Daimeiwakusei."
+      ],
+      "artists": [
+        "MIREI"
+      ],
       "displayName": "Daimeiwakusei. - MIREI",
       "path": "am-lyrics/MIREI - Daimeiwakusei - 1531658816.ttml",
       "source": "manual",
@@ -227,6 +343,13 @@
       "appleMusicId": 1537404923,
       "artist": "Miliyah",
       "title": "SAYONARAベイベー",
+      "titles": [
+        "SAYONARAベイベー",
+        "Sayonara Baby"
+      ],
+      "artists": [
+        "Miliyah"
+      ],
       "displayName": "SAYONARAベイベー - Miliyah",
       "path": "am-lyrics/Miliyah - SAYONARAベイベー - 1537404923.ttml",
       "source": "manual",
@@ -242,6 +365,15 @@
       "appleMusicId": 1659746896,
       "artist": "GenriX, CORBAL & Shiloh Dynasty",
       "title": "Novocaine",
+      "titles": [
+        "Novocaine"
+      ],
+      "artists": [
+        "GenriX, CORBAL & Shiloh Dynasty",
+        "GenriX",
+        "CORBAL",
+        "Shiloh Dynasty"
+      ],
       "displayName": "Novocaine - GenriX, CORBAL & Shiloh Dynasty",
       "path": "am-lyrics/GenriX, CORBAL & Shiloh Dynasty - Novocaine - 1659746896.ttml",
       "source": "manual",
@@ -253,6 +385,13 @@
       "appleMusicId": 1706433971,
       "artist": "OneRepublic",
       "title": "Counting Stars (2023 Version)",
+      "titles": [
+        "Counting Stars (2023 Version)"
+      ],
+      "artists": [
+        "OneRepublic",
+        "ワンリパブリック"
+      ],
       "displayName": "Counting Stars (2023 Version) - OneRepublic",
       "path": "am-lyrics/OneRepublic - Counting Stars (2023 Version) - 1706433971.ttml",
       "source": "manual",
@@ -265,6 +404,12 @@
       "appleMusicId": 1440827791,
       "artist": "Halsey",
       "title": "Gasoline",
+      "titles": [
+        "Gasoline"
+      ],
+      "artists": [
+        "Halsey"
+      ],
       "displayName": "Gasoline - Halsey",
       "path": "am-lyrics/Halsey - Gasoline - 1440827791.ttml",
       "source": "manual",
@@ -280,6 +425,13 @@
       "appleMusicId": 1756859961,
       "artist": "泽野弘之",
       "title": "Ivory Tower (feat. SennaRin)",
+      "titles": [
+        "Ivory Tower (feat. SennaRin)"
+      ],
+      "artists": [
+        "泽野弘之",
+        "Hiroyuki Sawano"
+      ],
       "displayName": "Ivory Tower (feat. SennaRin) - 泽野弘之",
       "path": "am-lyrics/泽野弘之 - Ivory Tower (feat. SennaRin) - 1756859961.ttml",
       "source": "manual",
@@ -292,6 +444,12 @@
       "appleMusicId": 1505586937,
       "artist": "Rainych",
       "title": "Say So (Japanese Version)",
+      "titles": [
+        "Say So (Japanese Version)"
+      ],
+      "artists": [
+        "Rainych"
+      ],
       "displayName": "Say So (Japanese Version) - Rainych",
       "path": "am-lyrics/Rainych - Say So (Japanese Version) - 1505586937.ttml",
       "source": "manual",
@@ -303,6 +461,14 @@
       "appleMusicId": 1559300640,
       "artist": "Jvzel & Neon Haze",
       "title": "Circus Minimus",
+      "titles": [
+        "Circus Minimus"
+      ],
+      "artists": [
+        "Jvzel & Neon Haze",
+        "Jvzel",
+        "Neon Haze"
+      ],
       "displayName": "Circus Minimus - Jvzel & Neon Haze",
       "path": "am-lyrics/Jvzel & Neon Haze - Circus Minimus - 1559300640.ttml",
       "source": "manual",
@@ -317,6 +483,13 @@
       "appleMusicId": 1537779205,
       "artist": "MIREI",
       "title": "ユキコイ",
+      "titles": [
+        "ユキコイ",
+        "Yukikoi"
+      ],
+      "artists": [
+        "MIREI"
+      ],
       "displayName": "ユキコイ - MIREI",
       "path": "am-lyrics/MIREI - ユキコイ - 1537779205.ttml",
       "source": "manual",
@@ -329,6 +502,12 @@
       "appleMusicId": 29276049,
       "artist": "Franz Ferdinand",
       "title": "This Fffire",
+      "titles": [
+        "This Fffire"
+      ],
+      "artists": [
+        "Franz Ferdinand"
+      ],
       "displayName": "This Fffire - Franz Ferdinand",
       "path": "am-lyrics/Franz Ferdinand - This Fffire - 29276049.ttml",
       "source": "manual",
@@ -341,6 +520,12 @@
       "appleMusicId": 1713845737,
       "artist": "Taylor Swift",
       "title": "Blank Space (Taylor's Version)",
+      "titles": [
+        "Blank Space (Taylor's Version)"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ],
       "displayName": "Blank Space (Taylor's Version) - Taylor Swift",
       "path": "am-lyrics/Taylor Swift - Blank Space (Taylor's Version) - 1713845737.ttml",
       "source": "manual",
@@ -356,6 +541,12 @@
       "appleMusicId": 1464108341,
       "artist": "ZUTOMAYO",
       "title": "Kan Saete Kuyashiiwa",
+      "titles": [
+        "Kan Saete Kuyashiiwa"
+      ],
+      "artists": [
+        "ZUTOMAYO"
+      ],
       "displayName": "Kan Saete Kuyashiiwa - ZUTOMAYO",
       "path": "am-lyrics/ZUTOMAYO - Kan Saete Kuyashiiwa - 1464108341.ttml",
       "source": "manual",
@@ -381,6 +572,12 @@
       "appleMusicId": 1522244028,
       "artist": "ZUTOMAYO",
       "title": "Milabo",
+      "titles": [
+        "Milabo"
+      ],
+      "artists": [
+        "ZUTOMAYO"
+      ],
       "displayName": "Milabo - ZUTOMAYO",
       "path": "am-lyrics/ZUTOMAYO - Milabo - 1522244028.ttml",
       "source": "manual",
@@ -396,6 +593,12 @@
       "appleMusicId": 1538283046,
       "artist": "MIREI",
       "title": "Lie",
+      "titles": [
+        "Lie"
+      ],
+      "artists": [
+        "MIREI"
+      ],
       "displayName": "Lie - MIREI",
       "path": "am-lyrics/MIREI - Lie - 1538283046.ttml",
       "source": "manual",
@@ -407,6 +610,14 @@
       "appleMusicId": 1770242100,
       "artist": "ZUTOMAYO",
       "title": "Truth in Lies",
+      "titles": [
+        "Truth in Lies",
+        "嘘じゃない"
+      ],
+      "artists": [
+        "ZUTOMAYO",
+        "ずっと真夜中でいいのに。"
+      ],
       "displayName": "Truth in Lies - ZUTOMAYO",
       "path": "am-lyrics/ZUTOMAYO - Truth in Lies - 1770242100.ttml",
       "source": "manual",
@@ -422,6 +633,13 @@
       "appleMusicId": 1469306713,
       "artist": "Sasha Alex Sloan",
       "title": "Dancing With Your Ghost",
+      "titles": [
+        "Dancing With Your Ghost"
+      ],
+      "artists": [
+        "Sasha Alex Sloan",
+        "Sasha Sloan"
+      ],
       "displayName": "Dancing With Your Ghost - Sasha Alex Sloan",
       "path": "am-lyrics/Sasha Alex Sloan - Dancing With Your Ghost - 1469306713.ttml",
       "source": "manual",
@@ -439,6 +657,12 @@
       "appleMusicId": 1649264715,
       "artist": "ZUTOMAYO",
       "title": "Time Left",
+      "titles": [
+        "Time Left"
+      ],
+      "artists": [
+        "ZUTOMAYO"
+      ],
       "displayName": "Time Left - ZUTOMAYO",
       "path": "am-lyrics/ZUTOMAYO - Time Left - 1649264715.ttml",
       "source": "manual",
@@ -458,6 +682,12 @@
       "appleMusicId": 1729853627,
       "artist": "ZUTOMAYO",
       "title": "Humanoid",
+      "titles": [
+        "Humanoid"
+      ],
+      "artists": [
+        "ZUTOMAYO"
+      ],
       "displayName": "Humanoid - ZUTOMAYO",
       "path": "am-lyrics/ZUTOMAYO - Humanoid - 1729853627.ttml",
       "source": "manual",
@@ -476,6 +706,12 @@
       "appleMusicId": 1538281341,
       "artist": "MIREI",
       "title": "Goodbye My Love",
+      "titles": [
+        "Goodbye My Love"
+      ],
+      "artists": [
+        "MIREI"
+      ],
       "displayName": "Goodbye My Love - MIREI",
       "path": "am-lyrics/MIREI - Goodbye My Love - 1538281341.ttml",
       "source": "manual",
@@ -487,6 +723,12 @@
       "appleMusicId": 1745488818,
       "artist": "Kocchi No Kento",
       "title": "Hai Yorokonde",
+      "titles": [
+        "Hai Yorokonde"
+      ],
+      "artists": [
+        "Kocchi No Kento"
+      ],
       "displayName": "Hai Yorokonde - Kocchi No Kento",
       "path": "am-lyrics/Kocchi No Kento - Hai Yorokonde - 1745488818.ttml",
       "source": "manual",
@@ -499,6 +741,12 @@
       "appleMusicId": 1729853527,
       "artist": "ZUTOMAYO",
       "title": "Kira Killer (feat. Mori Calliope)",
+      "titles": [
+        "Kira Killer (feat. Mori Calliope)"
+      ],
+      "artists": [
+        "ZUTOMAYO"
+      ],
       "displayName": "Kira Killer (feat. Mori Calliope) - ZUTOMAYO",
       "path": "am-lyrics/ZUTOMAYO - Kira Killer (feat. Mori Calliope) - 1729853527.ttml",
       "source": "manual",
@@ -523,6 +771,15 @@
       "appleMusicId": 1440862988,
       "artist": "OneRepublic",
       "title": "Feel Again",
+      "titles": [
+        "Feel Again",
+        "Feel Again (With Heartbeats)",
+        "フィール・アゲイン (ウィズ・ハートビーツ)"
+      ],
+      "artists": [
+        "OneRepublic",
+        "ワンリパブリック"
+      ],
       "displayName": "Feel Again - OneRepublic",
       "path": "am-lyrics/OneRepublic - Feel Again - 1440862988.ttml",
       "source": "manual",
@@ -544,6 +801,12 @@
       "appleMusicId": 1858846444,
       "artist": "Miki Matsubara",
       "title": "Mayonaka No Door ~Stay with Me",
+      "titles": [
+        "Mayonaka No Door ~Stay with Me"
+      ],
+      "artists": [
+        "Miki Matsubara"
+      ],
       "displayName": "Mayonaka No Door ~Stay with Me - Miki Matsubara",
       "path": "am-lyrics/Miki Matsubara - Mayonaka No Door ~Stay with Me - 1858846444.ttml",
       "source": "manual",
@@ -558,6 +821,12 @@
       "appleMusicId": 1631321136,
       "artist": "asmi",
       "title": "earth meal",
+      "titles": [
+        "earth meal"
+      ],
+      "artists": [
+        "asmi"
+      ],
       "displayName": "earth meal - asmi",
       "path": "am-lyrics/asmi - earth meal - 1631321136.ttml",
       "source": "manual",
@@ -570,6 +839,12 @@
       "appleMusicId": 1458638381,
       "artist": "Lil Nas X",
       "title": "Old Town Road (feat. Billy Ray Cyrus) [Remix]",
+      "titles": [
+        "Old Town Road (feat. Billy Ray Cyrus) [Remix]"
+      ],
+      "artists": [
+        "Lil Nas X"
+      ],
       "displayName": "Old Town Road (feat. Billy Ray Cyrus) [Remix] - Lil Nas X",
       "path": "am-lyrics/Lil Nas X - Old Town Road (feat. Billy Ray Cyrus) [Remix] - 1458638381.ttml",
       "source": "manual",
@@ -585,6 +860,12 @@
       "appleMusicId": 1440134010,
       "artist": "ZUTOMAYO",
       "title": "Byoushinwo Kamu",
+      "titles": [
+        "Byoushinwo Kamu"
+      ],
+      "artists": [
+        "ZUTOMAYO"
+      ],
       "displayName": "Byoushinwo Kamu - ZUTOMAYO",
       "path": "am-lyrics/ZUTOMAYO - Byoushinwo Kamu - 1440134010.ttml",
       "source": "manual",
@@ -600,6 +881,12 @@
       "appleMusicId": 1879820931,
       "artist": "Imagine Dragons",
       "title": "I’m So Sorry",
+      "titles": [
+        "I’m So Sorry"
+      ],
+      "artists": [
+        "Imagine Dragons"
+      ],
       "displayName": "I’m So Sorry - Imagine Dragons",
       "path": "am-lyrics/Imagine Dragons - I’m So Sorry - 1879820931.ttml",
       "source": "manual",
@@ -619,6 +906,12 @@
       "appleMusicId": 1811493448,
       "artist": "J.Fla",
       "title": "Are You My Villain",
+      "titles": [
+        "Are You My Villain"
+      ],
+      "artists": [
+        "J.Fla"
+      ],
       "displayName": "Are You My Villain - J.Fla",
       "path": "am-lyrics/J.Fla - Are You My Villain - 1811493448.ttml",
       "source": "manual",
@@ -630,6 +923,13 @@
       "appleMusicId": 1381916994,
       "artist": "OneRepublic",
       "title": "Start Again (feat. Logic)",
+      "titles": [
+        "Start Again (feat. Logic)"
+      ],
+      "artists": [
+        "OneRepublic",
+        "one republic"
+      ],
       "displayName": "Start Again (feat. Logic) - OneRepublic",
       "path": "am-lyrics/OneRepublic - Start Again (feat. Logic) - 1381916994.ttml",
       "source": "manual",
@@ -644,6 +944,13 @@
       "appleMusicId": 1538281339,
       "artist": "MIREI",
       "title": "光",
+      "titles": [
+        "光",
+        "Hikari"
+      ],
+      "artists": [
+        "MIREI"
+      ],
       "displayName": "光 - MIREI",
       "path": "am-lyrics/MIREI - 光 - 1538281339.ttml",
       "source": "manual",
@@ -659,6 +966,14 @@
       "appleMusicId": 1593531390,
       "artist": "MIREI",
       "title": "食えない",
+      "titles": [
+        "食えない",
+        "Kuenai"
+      ],
+      "artists": [
+        "MIREI",
+        "當山 みれい"
+      ],
       "displayName": "食えない - MIREI",
       "path": "am-lyrics/MIREI - 食えない - 1593531390.ttml",
       "source": "manual",
@@ -671,6 +986,13 @@
       "appleMusicId": 1537779208,
       "artist": "MIREI",
       "title": "Let Me Know",
+      "titles": [
+        "Let Me Know"
+      ],
+      "artists": [
+        "MIREI",
+        "當山 みれい"
+      ],
       "displayName": "Let Me Know - MIREI",
       "path": "am-lyrics/MIREI - Let Me Know - 1537779208.ttml",
       "source": "manual",
@@ -683,6 +1005,18 @@
       "appleMusicId": 1706145039,
       "artist": "林俊杰",
       "title": "无拘",
+      "titles": [
+        "无拘",
+        "無拘",
+        "Unchained"
+      ],
+      "artists": [
+        "林俊杰",
+        "JJ Lin",
+        "林俊傑",
+        "임준걸",
+        "JJ LIN"
+      ],
       "displayName": "无拘 - 林俊杰",
       "path": "am-lyrics/林俊杰 - 无拘 - 1706145039.ttml",
       "source": "manual",
@@ -698,6 +1032,12 @@
       "appleMusicId": 1440134065,
       "artist": "ZUTOMAYO",
       "title": "Kimigaite Mizuninaru",
+      "titles": [
+        "Kimigaite Mizuninaru"
+      ],
+      "artists": [
+        "ZUTOMAYO"
+      ],
       "displayName": "Kimigaite Mizuninaru - ZUTOMAYO",
       "path": "am-lyrics/ZUTOMAYO - Kimigaite Mizuninaru - 1440134065.ttml",
       "source": "manual",
@@ -710,6 +1050,12 @@
       "appleMusicId": 1520362749,
       "artist": "Galdive",
       "title": "Cloud",
+      "titles": [
+        "Cloud"
+      ],
+      "artists": [
+        "Galdive"
+      ],
       "displayName": "Cloud - Galdive",
       "path": "am-lyrics/Galdive - Cloud - 1520362749.ttml",
       "source": "manual",
@@ -725,6 +1071,13 @@
       "appleMusicId": 1534998916,
       "artist": "May'n",
       "title": "春夢",
+      "titles": [
+        "春夢",
+        "Syunmu"
+      ],
+      "artists": [
+        "May'n"
+      ],
       "displayName": "春夢 - May'n",
       "path": "am-lyrics/May'n - 春夢 - 1534998916.ttml",
       "source": "manual",
@@ -737,6 +1090,12 @@
       "appleMusicId": 1440830132,
       "artist": "Imagine Dragons",
       "title": "Demons",
+      "titles": [
+        "Demons"
+      ],
+      "artists": [
+        "Imagine Dragons"
+      ],
       "displayName": "Demons - Imagine Dragons",
       "path": "am-lyrics/Imagine Dragons - Demons - 1440830132.ttml",
       "source": "manual",
@@ -756,6 +1115,12 @@
       "appleMusicId": 1679278167,
       "artist": "YOASOBI",
       "title": "アイドル",
+      "titles": [
+        "アイドル"
+      ],
+      "artists": [
+        "YOASOBI"
+      ],
       "displayName": "アイドル - YOASOBI",
       "path": "am-lyrics/YOASOBI - アイドル - 1679278167.ttml",
       "source": "manual",
@@ -767,6 +1132,12 @@
       "appleMusicId": 1502298674,
       "artist": "OneRepublic",
       "title": "Run",
+      "titles": [
+        "Run"
+      ],
+      "artists": [
+        "OneRepublic"
+      ],
       "displayName": "Run - OneRepublic",
       "path": "am-lyrics/OneRepublic - Run - 1502298674.ttml",
       "source": "manual",
@@ -784,6 +1155,13 @@
       "appleMusicId": 1445840797,
       "artist": "OneRepublic",
       "title": "Secrets",
+      "titles": [
+        "Secrets",
+        "secrets"
+      ],
+      "artists": [
+        "OneRepublic"
+      ],
       "displayName": "Secrets - OneRepublic",
       "path": "am-lyrics/OneRepublic - Secrets - 1445840797.ttml",
       "source": "manual",
@@ -803,6 +1181,12 @@
       "appleMusicId": 6790708389,
       "artist": "s0rrow",
       "title": "unhappy",
+      "titles": [
+        "unhappy"
+      ],
+      "artists": [
+        "s0rrow"
+      ],
       "displayName": "unhappy - s0rrow",
       "path": "am-lyrics/s0rrow - unhappy - 6790708389.ttml",
       "source": "manual",
@@ -814,6 +1198,12 @@
       "appleMusicId": 1638045618,
       "artist": "YOASOBI",
       "title": "Moshimo inochiga egaketara",
+      "titles": [
+        "Moshimo inochiga egaketara"
+      ],
+      "artists": [
+        "YOASOBI"
+      ],
       "displayName": "Moshimo inochiga egaketara - YOASOBI",
       "path": "am-lyrics/YOASOBI - Moshimo inochiga egaketara - 1638045618.ttml",
       "source": "manual",
@@ -829,6 +1219,12 @@
       "appleMusicId": 6775750604,
       "artist": "YOASOBI",
       "title": "Orion",
+      "titles": [
+        "Orion"
+      ],
+      "artists": [
+        "YOASOBI"
+      ],
       "displayName": "Orion - YOASOBI",
       "path": "am-lyrics/YOASOBI - Orion - 6775750604.ttml",
       "source": "manual",
@@ -840,6 +1236,13 @@
       "appleMusicId": 1584159576,
       "artist": "Ayase",
       "title": "幽霊東京",
+      "titles": [
+        "幽霊東京",
+        "Yurei Tokyo"
+      ],
+      "artists": [
+        "Ayase"
+      ],
       "displayName": "幽霊東京 - Ayase",
       "path": "am-lyrics/Ayase - 幽霊東京 - 1584159576.ttml",
       "source": "manual",
@@ -852,6 +1255,12 @@
       "appleMusicId": 1588668629,
       "artist": "YOASOBI",
       "title": "Tsubame (feat. midories)",
+      "titles": [
+        "Tsubame (feat. midories)"
+      ],
+      "artists": [
+        "YOASOBI"
+      ],
       "displayName": "Tsubame (feat. midories) - YOASOBI",
       "path": "am-lyrics/YOASOBI - Tsubame (feat. midories) - 1588668629.ttml",
       "source": "manual",
@@ -866,6 +1275,14 @@
       "appleMusicId": 1615076981,
       "artist": "Marika／Nao'ymt",
       "title": "Lil' Goldfish",
+      "titles": [
+        "Lil' Goldfish",
+        "Lil’ Goldfish"
+      ],
+      "artists": [
+        "Marika／Nao'ymt",
+        "Nao'ymt & Marika"
+      ],
       "displayName": "Lil' Goldfish - Marika／Nao'ymt",
       "path": "am-lyrics/Marika／Nao'ymt - Lil' Goldfish - 1615076981.ttml",
       "source": "manual",
@@ -878,6 +1295,14 @@
       "appleMusicId": 6789678131,
       "artist": "鸣潮先约电台, jkinss & 薄荷Miint",
       "title": "玄翎谣",
+      "titles": [
+        "玄翎谣",
+        "Song of Xuanling"
+      ],
+      "artists": [
+        "鸣潮先约电台, jkinss & 薄荷Miint",
+        "Wuthering Waves, jkinss & 薄荷Miint"
+      ],
       "displayName": "玄翎谣 - 鸣潮先约电台, jkinss & 薄荷Miint",
       "path": "am-lyrics/鸣潮先约电台, jkinss & 薄荷Miint - 玄翎谣 - 6789678131.ttml",
       "source": "manual",
@@ -893,6 +1318,13 @@
       "appleMusicId": 1688968528,
       "artist": "ZUTOMAYO",
       "title": "Hanaichi Monnme",
+      "titles": [
+        "Hanaichi Monnme",
+        "花一匁"
+      ],
+      "artists": [
+        "ZUTOMAYO"
+      ],
       "displayName": "Hanaichi Monnme - ZUTOMAYO",
       "path": "am-lyrics/ZUTOMAYO - Hanaichi Monnme - 1688968528.ttml",
       "source": "manual",
@@ -905,6 +1337,12 @@
       "appleMusicId": 1570795403,
       "artist": "ZUTOMAYO",
       "title": "Inside Joke",
+      "titles": [
+        "Inside Joke"
+      ],
+      "artists": [
+        "ZUTOMAYO"
+      ],
       "displayName": "Inside Joke - ZUTOMAYO",
       "path": "am-lyrics/ZUTOMAYO - Inside Joke - 1570795403.ttml",
       "source": "manual",
@@ -917,6 +1355,12 @@
       "appleMusicId": 1441728853,
       "artist": "Alec Benjamin",
       "title": "Gotta Be a Reason",
+      "titles": [
+        "Gotta Be a Reason"
+      ],
+      "artists": [
+        "Alec Benjamin"
+      ],
       "displayName": "Gotta Be a Reason - Alec Benjamin",
       "path": "am-lyrics/Alec Benjamin - Gotta Be a Reason - 1441728853.ttml",
       "source": "manual",
@@ -928,6 +1372,12 @@
       "appleMusicId": 1816252354,
       "artist": "J.Fla",
       "title": "Stay",
+      "titles": [
+        "Stay"
+      ],
+      "artists": [
+        "J.Fla"
+      ],
       "displayName": "Stay - J.Fla",
       "path": "am-lyrics/J.Fla - Stay - 1816252354.ttml",
       "source": "manual",
@@ -944,6 +1394,12 @@
       "appleMusicId": 1081573445,
       "artist": "Lukas Graham",
       "title": "7 Years",
+      "titles": [
+        "7 Years"
+      ],
+      "artists": [
+        "Lukas Graham"
+      ],
       "displayName": "7 Years - Lukas Graham",
       "path": "am-lyrics/Lukas Graham - 7 Years - 1081573445.ttml",
       "source": "manual",
@@ -960,6 +1416,14 @@
       "appleMusicId": 1600659272,
       "artist": "緑黄色社会",
       "title": "ずっとずっとずっと",
+      "titles": [
+        "ずっとずっとずっと",
+        "Zutto Zutto Zutto"
+      ],
+      "artists": [
+        "緑黄色社会",
+        "Ryokuoushoku Shakai"
+      ],
       "displayName": "ずっとずっとずっと - 緑黄色社会",
       "path": "am-lyrics/緑黄色社会 - ずっとずっとずっと - 1600659272.ttml",
       "source": "manual",
@@ -972,6 +1436,12 @@
       "appleMusicId": 1721295079,
       "artist": "YOASOBI",
       "title": "HEART BEAT",
+      "titles": [
+        "HEART BEAT"
+      ],
+      "artists": [
+        "YOASOBI"
+      ],
       "displayName": "HEART BEAT - YOASOBI",
       "path": "am-lyrics/YOASOBI - HEART BEAT - 1721295079.ttml",
       "source": "manual",
@@ -984,6 +1454,12 @@
       "appleMusicId": 1445669315,
       "artist": "徐梦圆",
       "title": "藏",
+      "titles": [
+        "藏"
+      ],
+      "artists": [
+        "徐梦圆"
+      ],
       "displayName": "藏 - 徐梦圆",
       "path": "am-lyrics/徐梦圆 - 藏 - 1445669315.ttml",
       "source": "manual",
@@ -996,6 +1472,12 @@
       "appleMusicId": 1081573461,
       "artist": "Lukas Graham",
       "title": "Mama Said",
+      "titles": [
+        "Mama Said"
+      ],
+      "artists": [
+        "Lukas Graham"
+      ],
       "displayName": "Mama Said - Lukas Graham",
       "path": "am-lyrics/Lukas Graham - Mama Said - 1081573461.ttml",
       "source": "manual",
@@ -1007,6 +1489,13 @@
       "appleMusicId": 1795032540,
       "artist": "Michita",
       "title": "Cry For Me (feat. Ami)",
+      "titles": [
+        "Cry For Me (feat. Ami)",
+        "CRY FOR ME featuring AMI"
+      ],
+      "artists": [
+        "Michita"
+      ],
       "displayName": "Cry For Me (feat. Ami) - Michita",
       "path": "am-lyrics/Michita - Cry For Me (feat. Ami) - 1795032540.ttml",
       "source": "manual",
@@ -1022,6 +1511,12 @@
       "appleMusicId": 1401489355,
       "artist": "OneRepublic",
       "title": "Connection",
+      "titles": [
+        "Connection"
+      ],
+      "artists": [
+        "OneRepublic"
+      ],
       "displayName": "Connection - OneRepublic",
       "path": "am-lyrics/OneRepublic - Connection - 1401489355.ttml",
       "source": "manual",
@@ -1037,6 +1532,12 @@
       "appleMusicId": 1463236498,
       "artist": "OneRepublic",
       "title": "Rescue Me",
+      "titles": [
+        "Rescue Me"
+      ],
+      "artists": [
+        "OneRepublic"
+      ],
       "displayName": "Rescue Me - OneRepublic",
       "path": "am-lyrics/OneRepublic - Rescue Me - 1463236498.ttml",
       "source": "manual",
@@ -1049,6 +1550,12 @@
       "appleMusicId": 1441728727,
       "artist": "Alec Benjamin",
       "title": "Let Me Down Slowly",
+      "titles": [
+        "Let Me Down Slowly"
+      ],
+      "artists": [
+        "Alec Benjamin"
+      ],
       "displayName": "Let Me Down Slowly - Alec Benjamin",
       "path": "am-lyrics/Alec Benjamin - Let Me Down Slowly - 1441728727.ttml",
       "source": "manual",
@@ -1064,6 +1571,12 @@
       "appleMusicId": 1441728724,
       "artist": "Alec Benjamin",
       "title": "If We Have Each Other",
+      "titles": [
+        "If We Have Each Other"
+      ],
+      "artists": [
+        "Alec Benjamin"
+      ],
       "displayName": "If We Have Each Other - Alec Benjamin",
       "path": "am-lyrics/Alec Benjamin - If We Have Each Other - 1441728724.ttml",
       "source": "manual",
@@ -1075,6 +1588,12 @@
       "appleMusicId": 1808885814,
       "artist": "J.Fla",
       "title": "FRIENDS",
+      "titles": [
+        "FRIENDS"
+      ],
+      "artists": [
+        "J.Fla"
+      ],
       "displayName": "FRIENDS - J.Fla",
       "path": "am-lyrics/J.Fla - FRIENDS - 1808885814.ttml",
       "source": "manual",
@@ -1090,6 +1609,12 @@
       "appleMusicId": 1502298687,
       "artist": "OneRepublic",
       "title": "Wanted",
+      "titles": [
+        "Wanted"
+      ],
+      "artists": [
+        "OneRepublic"
+      ],
       "displayName": "Wanted - OneRepublic",
       "path": "am-lyrics/OneRepublic - Wanted - 1502298687.ttml",
       "source": "manual",
@@ -1106,6 +1631,14 @@
       "appleMusicId": 1536633324,
       "artist": "MIREI",
       "title": "iyaiiya",
+      "titles": [
+        "iyaiiya",
+        "いやいいや"
+      ],
+      "artists": [
+        "MIREI",
+        "當山 みれい"
+      ],
       "displayName": "iyaiiya - MIREI",
       "path": "am-lyrics/MIREI - iyaiiya - 1536633324.ttml",
       "source": "manual",
@@ -1121,6 +1654,12 @@
       "appleMusicId": 1437948996,
       "artist": "Imagine Dragons",
       "title": "Digital",
+      "titles": [
+        "Digital"
+      ],
+      "artists": [
+        "Imagine Dragons"
+      ],
       "displayName": "Digital - Imagine Dragons",
       "path": "am-lyrics/Imagine Dragons - Digital - 1437948996.ttml",
       "source": "manual",
@@ -1135,6 +1674,12 @@
       "appleMusicId": 1437948985,
       "artist": "Imagine Dragons",
       "title": "Cool Out",
+      "titles": [
+        "Cool Out"
+      ],
+      "artists": [
+        "Imagine Dragons"
+      ],
       "displayName": "Cool Out - Imagine Dragons",
       "path": "am-lyrics/Imagine Dragons - Cool Out - 1437948985.ttml",
       "source": "manual",
@@ -1149,6 +1694,12 @@
       "appleMusicId": 1437948983,
       "artist": "Imagine Dragons",
       "title": "Machine",
+      "titles": [
+        "Machine"
+      ],
+      "artists": [
+        "Imagine Dragons"
+      ],
       "displayName": "Machine - Imagine Dragons",
       "path": "am-lyrics/Imagine Dragons - Machine - 1437948983.ttml",
       "source": "manual",
@@ -1163,6 +1714,12 @@
       "appleMusicId": 1437948991,
       "artist": "Imagine Dragons",
       "title": "Zero (From \"Ralph Breaks the Internet\")",
+      "titles": [
+        "Zero (From \"Ralph Breaks the Internet\")"
+      ],
+      "artists": [
+        "Imagine Dragons"
+      ],
       "displayName": "Zero (From \"Ralph Breaks the Internet\") - Imagine Dragons",
       "path": "am-lyrics/Imagine Dragons - Zero (From 、Ralph Breaks the Internet、) - 1437948991.ttml",
       "source": "manual",
@@ -1178,6 +1735,12 @@
       "appleMusicId": 1437949212,
       "artist": "Imagine Dragons",
       "title": "Only",
+      "titles": [
+        "Only"
+      ],
+      "artists": [
+        "Imagine Dragons"
+      ],
       "displayName": "Only - Imagine Dragons",
       "path": "am-lyrics/Imagine Dragons - Only - 1437949212.ttml",
       "source": "manual",
@@ -1192,6 +1755,12 @@
       "appleMusicId": 1437949219,
       "artist": "Imagine Dragons",
       "title": "Birds",
+      "titles": [
+        "Birds"
+      ],
+      "artists": [
+        "Imagine Dragons"
+      ],
       "displayName": "Birds - Imagine Dragons",
       "path": "am-lyrics/Imagine Dragons - Birds - 1437949219.ttml",
       "source": "manual",
@@ -1206,6 +1775,12 @@
       "appleMusicId": 1437949214,
       "artist": "Imagine Dragons",
       "title": "Stuck",
+      "titles": [
+        "Stuck"
+      ],
+      "artists": [
+        "Imagine Dragons"
+      ],
       "displayName": "Stuck - Imagine Dragons",
       "path": "am-lyrics/Imagine Dragons - Stuck - 1437949214.ttml",
       "source": "manual",
@@ -1220,6 +1795,12 @@
       "appleMusicId": 1437949216,
       "artist": "Imagine Dragons",
       "title": "Love",
+      "titles": [
+        "Love"
+      ],
+      "artists": [
+        "Imagine Dragons"
+      ],
       "displayName": "Love - Imagine Dragons",
       "path": "am-lyrics/Imagine Dragons - Love - 1437949216.ttml",
       "source": "manual",
@@ -1235,6 +1816,12 @@
       "appleMusicId": 1437949222,
       "artist": "Imagine Dragons",
       "title": "Real Life",
+      "titles": [
+        "Real Life"
+      ],
+      "artists": [
+        "Imagine Dragons"
+      ],
       "displayName": "Real Life - Imagine Dragons",
       "path": "am-lyrics/Imagine Dragons - Real Life - 1437949222.ttml",
       "source": "manual",
@@ -1246,6 +1833,12 @@
       "appleMusicId": 1437948990,
       "artist": "Imagine Dragons",
       "title": "West Coast",
+      "titles": [
+        "West Coast"
+      ],
+      "artists": [
+        "Imagine Dragons"
+      ],
       "displayName": "West Coast - Imagine Dragons",
       "path": "am-lyrics/Imagine Dragons - West Coast - 1437948990.ttml",
       "source": "manual",
@@ -1260,6 +1853,12 @@
       "appleMusicId": 1437948981,
       "artist": "Imagine Dragons",
       "title": "Boomerang",
+      "titles": [
+        "Boomerang"
+      ],
+      "artists": [
+        "Imagine Dragons"
+      ],
       "displayName": "Boomerang - Imagine Dragons",
       "path": "am-lyrics/Imagine Dragons - Boomerang - 1437948981.ttml",
       "source": "manual",
@@ -1274,6 +1873,16 @@
       "appleMusicId": 1833385237,
       "artist": "无畏契约",
       "title": "TICKING AWAY",
+      "titles": [
+        "TICKING AWAY",
+        "Ticking Away"
+      ],
+      "artists": [
+        "无畏契约",
+        "VALORANT Music",
+        "Grabbitz",
+        "bbno"
+      ],
       "displayName": "TICKING AWAY - 无畏契约",
       "path": "am-lyrics/无畏契约 - TICKING AWAY - 1833385237.ttml",
       "source": "manual",
@@ -1290,6 +1899,14 @@
       "appleMusicId": 1832097286,
       "artist": "347aidan",
       "title": "Last Shot",
+      "titles": [
+        "Last Shot"
+      ],
+      "artists": [
+        "347aidan",
+        "VALORANT Music",
+        "templuv"
+      ],
       "displayName": "Last Shot - 347aidan",
       "path": "am-lyrics/347aidan - Last Shot - 1832097286.ttml",
       "source": "manual",
@@ -1301,6 +1918,12 @@
       "appleMusicId": 1577315032,
       "artist": "MIREI",
       "title": "またねがあれば",
+      "titles": [
+        "またねがあれば"
+      ],
+      "artists": [
+        "MIREI"
+      ],
       "displayName": "またねがあれば - MIREI",
       "path": "am-lyrics/MIREI - またねがあれば - 1577315032.ttml",
       "source": "manual",
@@ -1312,6 +1935,12 @@
       "appleMusicId": 1555193620,
       "artist": "MIREI",
       "title": "Wake Atte",
+      "titles": [
+        "Wake Atte"
+      ],
+      "artists": [
+        "MIREI"
+      ],
       "displayName": "Wake Atte - MIREI",
       "path": "am-lyrics/MIREI - Wake Atte - 1555193620.ttml",
       "source": "manual",
@@ -1323,6 +1952,12 @@
       "appleMusicId": 1555193628,
       "artist": "MIREI",
       "title": "Giai",
+      "titles": [
+        "Giai"
+      ],
+      "artists": [
+        "MIREI"
+      ],
       "displayName": "Giai - MIREI",
       "path": "am-lyrics/MIREI - Giai - 1555193628.ttml",
       "source": "manual",
@@ -1338,6 +1973,12 @@
       "appleMusicId": 1831861474,
       "artist": "K/DA, Madison Beer & i-dle",
       "title": "POP/STARS (feat. Jaira Burns & League of Legends Music)",
+      "titles": [
+        "POP/STARS (feat. Jaira Burns & League of Legends Music)"
+      ],
+      "artists": [
+        "K/DA, Madison Beer & i-dle"
+      ],
       "displayName": "POP/STARS (feat. Jaira Burns & League of Legends Music) - K/DA, Madison Beer & i-dle",
       "path": "am-lyrics/K、DA, Madison Beer & i-dle - POP、STARS (feat. Jaira Burns & League of Legends Music) - 1831861474.ttml",
       "source": "manual",
@@ -1350,6 +1991,12 @@
       "appleMusicId": 1547210425,
       "artist": "YOASOBI",
       "title": "Comet",
+      "titles": [
+        "Comet"
+      ],
+      "artists": [
+        "YOASOBI"
+      ],
       "displayName": "Comet - YOASOBI",
       "path": "am-lyrics/YOASOBI - Comet - 1547210425.ttml",
       "source": "manual",
@@ -1362,6 +2009,12 @@
       "appleMusicId": 1528119630,
       "artist": "YOASOBI",
       "title": "Gunjou",
+      "titles": [
+        "Gunjou"
+      ],
+      "artists": [
+        "YOASOBI"
+      ],
       "displayName": "Gunjou - YOASOBI",
       "path": "am-lyrics/YOASOBI - Gunjou - 1528119630.ttml",
       "source": "manual",
@@ -1374,6 +2027,12 @@
       "appleMusicId": 1544083979,
       "artist": "YOASOBI",
       "title": "Monster",
+      "titles": [
+        "Monster"
+      ],
+      "artists": [
+        "YOASOBI"
+      ],
       "displayName": "Monster - YOASOBI",
       "path": "am-lyrics/YOASOBI - Monster - 1544083979.ttml",
       "source": "manual",
@@ -1386,6 +2045,12 @@
       "appleMusicId": 1645308331,
       "artist": "YOASOBI",
       "title": "The Blessing",
+      "titles": [
+        "The Blessing"
+      ],
+      "artists": [
+        "YOASOBI"
+      ],
       "displayName": "The Blessing - YOASOBI",
       "path": "am-lyrics/YOASOBI - The Blessing - 1645308331.ttml",
       "source": "manual",
@@ -1398,6 +2063,12 @@
       "appleMusicId": 1490256995,
       "artist": "YOASOBI",
       "title": "夜に駆ける",
+      "titles": [
+        "夜に駆ける"
+      ],
+      "artists": [
+        "YOASOBI"
+      ],
       "displayName": "夜に駆ける - YOASOBI",
       "path": "am-lyrics/YOASOBI - 夜に駆ける - 1490256995.ttml",
       "source": "manual",
@@ -1410,6 +2081,12 @@
       "appleMusicId": 6817668876,
       "artist": "YOASOBI",
       "title": "The Bloom",
+      "titles": [
+        "The Bloom"
+      ],
+      "artists": [
+        "YOASOBI"
+      ],
       "displayName": "The Bloom - YOASOBI",
       "path": "am-lyrics/YOASOBI - The Bloom - 6817668876.ttml",
       "source": "manual",
@@ -1422,6 +2099,12 @@
       "appleMusicId": 1538283043,
       "artist": "MIREI",
       "title": "Dear My Boo",
+      "titles": [
+        "Dear My Boo"
+      ],
+      "artists": [
+        "MIREI"
+      ],
       "displayName": "Dear My Boo - MIREI",
       "path": "am-lyrics/MIREI - Dear My Boo - 1538283043.ttml",
       "source": "manual",
@@ -1434,6 +2117,12 @@
       "appleMusicId": 1538283044,
       "artist": "MIREI",
       "title": "P.S. Toushindai No Love Song",
+      "titles": [
+        "P.S. Toushindai No Love Song"
+      ],
+      "artists": [
+        "MIREI"
+      ],
       "displayName": "P.S. Toushindai No Love Song - MIREI",
       "path": "am-lyrics/MIREI - P.S. Toushindai No Love Song - 1538283044.ttml",
       "source": "manual",
@@ -1446,6 +2135,12 @@
       "appleMusicId": 1538283047,
       "artist": "MIREI",
       "title": "Tiger",
+      "titles": [
+        "Tiger"
+      ],
+      "artists": [
+        "MIREI"
+      ],
       "displayName": "Tiger - MIREI",
       "path": "am-lyrics/MIREI - Tiger - 1538283047.ttml",
       "source": "manual",
@@ -1458,6 +2153,12 @@
       "appleMusicId": 1538283048,
       "artist": "MIREI",
       "title": "By Your Side",
+      "titles": [
+        "By Your Side"
+      ],
+      "artists": [
+        "MIREI"
+      ],
       "displayName": "By Your Side - MIREI",
       "path": "am-lyrics/MIREI - By Your Side - 1538283048.ttml",
       "source": "manual",
@@ -1473,6 +2174,12 @@
       "appleMusicId": 1538283049,
       "artist": "MIREI",
       "title": "Neiro Regards",
+      "titles": [
+        "Neiro Regards"
+      ],
+      "artists": [
+        "MIREI"
+      ],
       "displayName": "Neiro Regards - MIREI",
       "path": "am-lyrics/MIREI - Neiro Regards - 1538283049.ttml",
       "source": "manual",
@@ -1485,6 +2192,12 @@
       "appleMusicId": 1538283051,
       "artist": "MIREI",
       "title": "Missing You",
+      "titles": [
+        "Missing You"
+      ],
+      "artists": [
+        "MIREI"
+      ],
       "displayName": "Missing You - MIREI",
       "path": "am-lyrics/MIREI - Missing You - 1538283051.ttml",
       "source": "manual",
@@ -1500,6 +2213,12 @@
       "appleMusicId": 1538283052,
       "artist": "MIREI",
       "title": "Kimi No Sukina Uta",
+      "titles": [
+        "Kimi No Sukina Uta"
+      ],
+      "artists": [
+        "MIREI"
+      ],
       "displayName": "Kimi No Sukina Uta - MIREI",
       "path": "am-lyrics/MIREI - Kimi No Sukina Uta - 1538283052.ttml",
       "source": "manual",
@@ -1512,6 +2231,12 @@
       "appleMusicId": 1538283053,
       "artist": "MIREI",
       "title": "Answer",
+      "titles": [
+        "Answer"
+      ],
+      "artists": [
+        "MIREI"
+      ],
       "displayName": "Answer - MIREI",
       "path": "am-lyrics/MIREI - Answer - 1538283053.ttml",
       "source": "manual",
@@ -1524,6 +2249,12 @@
       "appleMusicId": 1437948994,
       "artist": "Imagine Dragons",
       "title": "Bullet In a Gun",
+      "titles": [
+        "Bullet In a Gun"
+      ],
+      "artists": [
+        "Imagine Dragons"
+      ],
       "displayName": "Bullet In a Gun - Imagine Dragons",
       "path": "am-lyrics/Imagine Dragons - Bullet In a Gun - 1437948994.ttml",
       "source": "manual",
@@ -1538,6 +2269,12 @@
       "appleMusicId": 1437949221,
       "artist": "Imagine Dragons",
       "title": "Burn Out",
+      "titles": [
+        "Burn Out"
+      ],
+      "artists": [
+        "Imagine Dragons"
+      ],
       "displayName": "Burn Out - Imagine Dragons",
       "path": "am-lyrics/Imagine Dragons - Burn Out - 1437949221.ttml",
       "source": "manual",
@@ -1549,6 +2286,12 @@
       "appleMusicId": 1440840442,
       "artist": "Glass Animals",
       "title": "The Other Side of Paradise",
+      "titles": [
+        "The Other Side of Paradise"
+      ],
+      "artists": [
+        "Glass Animals"
+      ],
       "displayName": "The Other Side of Paradise - Glass Animals",
       "path": "am-lyrics/Glass Animals - The Other Side of Paradise - 1440840442.ttml",
       "source": "manual",
@@ -1564,6 +2307,12 @@
       "appleMusicId": 1625938409,
       "artist": "Walk Off the Earth & Tyler Shaw",
       "title": "Bet On Me (feat. Tyler Shaw)",
+      "titles": [
+        "Bet On Me (feat. Tyler Shaw)"
+      ],
+      "artists": [
+        "Walk Off the Earth & Tyler Shaw"
+      ],
       "displayName": "Bet On Me (feat. Tyler Shaw) - Walk Off the Earth & Tyler Shaw",
       "path": "am-lyrics/Walk Off the Earth & Tyler Shaw - Bet On Me (feat. Tyler Shaw) - 1625938409.ttml",
       "source": "manual",
@@ -1576,6 +2325,12 @@
       "appleMusicId": 1671948836,
       "artist": "Lilas",
       "title": "Tanpopo",
+      "titles": [
+        "Tanpopo"
+      ],
+      "artists": [
+        "Lilas"
+      ],
       "displayName": "Tanpopo - Lilas",
       "path": "am-lyrics/Lilas - Tanpopo - 1671948836.ttml",
       "source": "manual",
@@ -1588,6 +2343,12 @@
       "appleMusicId": 1554086499,
       "artist": "Lilas",
       "title": "Answer",
+      "titles": [
+        "Answer"
+      ],
+      "artists": [
+        "Lilas"
+      ],
       "album": "Answer - Single",
       "displayName": "Answer - Lilas",
       "path": "am-lyrics/Lilas - Answer - 1554086499.ttml",
@@ -1600,6 +2361,12 @@
       "appleMusicId": 1543594895,
       "artist": "Lilas",
       "title": "HIkari",
+      "titles": [
+        "HIkari"
+      ],
+      "artists": [
+        "Lilas"
+      ],
       "displayName": "HIkari - Lilas",
       "path": "am-lyrics/Lilas - HIkari - 1543594895.ttml",
       "source": "manual",
@@ -1612,6 +2379,12 @@
       "appleMusicId": 1671948838,
       "artist": "Lilas",
       "title": "JUMP",
+      "titles": [
+        "JUMP"
+      ],
+      "artists": [
+        "Lilas"
+      ],
       "displayName": "JUMP - Lilas",
       "path": "am-lyrics/Lilas - JUMP - 1671948838.ttml",
       "source": "manual",
@@ -1624,6 +2397,12 @@
       "appleMusicId": 1671948843,
       "artist": "Lilas",
       "title": "Kichijoji",
+      "titles": [
+        "Kichijoji"
+      ],
+      "artists": [
+        "Lilas"
+      ],
       "displayName": "Kichijoji - Lilas",
       "path": "am-lyrics/Lilas - Kichijoji - 1671948843.ttml",
       "source": "manual",
@@ -1636,6 +2415,12 @@
       "appleMusicId": 1671948834,
       "artist": "Lilas",
       "title": "Midnight Talk",
+      "titles": [
+        "Midnight Talk"
+      ],
+      "artists": [
+        "Lilas"
+      ],
       "displayName": "Midnight Talk - Lilas",
       "path": "am-lyrics/Lilas - Midnight Talk - 1671948834.ttml",
       "source": "manual",
@@ -1648,6 +2433,12 @@
       "appleMusicId": 1857886416,
       "artist": "Lilas",
       "title": "In Bloom",
+      "titles": [
+        "In Bloom"
+      ],
+      "artists": [
+        "Lilas"
+      ],
       "displayName": "In Bloom - Lilas",
       "path": "am-lyrics/Lilas - In Bloom - 1857886416.ttml",
       "source": "manual",
@@ -1660,6 +2451,12 @@
       "appleMusicId": 1671948401,
       "artist": "Lilas",
       "title": "Answer",
+      "titles": [
+        "Answer"
+      ],
+      "artists": [
+        "Lilas"
+      ],
       "album": "Sketch",
       "displayName": "Answer - Lilas",
       "path": "am-lyrics/Lilas - Answer - 1671948401.ttml",
@@ -1672,6 +2469,13 @@
       "appleMusicId": 1538281931,
       "artist": "MIREI",
       "title": "Dear My Boo",
+      "titles": [
+        "Dear My Boo"
+      ],
+      "artists": [
+        "MIREI",
+        "當山 みれい"
+      ],
       "displayName": "Dear My Boo - MIREI",
       "path": "am-lyrics/MIREI - Dear My Boo - 1538281931.ttml",
       "source": "manual",
@@ -1684,6 +2488,12 @@
       "appleMusicId": 1537764972,
       "artist": "MIREI",
       "title": "P.S. Toushindai No Love Song",
+      "titles": [
+        "P.S. Toushindai No Love Song"
+      ],
+      "artists": [
+        "MIREI"
+      ],
       "displayName": "P.S. Toushindai No Love Song - MIREI",
       "path": "am-lyrics/MIREI - P.S. Toushindai No Love Song - 1537764972.ttml",
       "source": "manual",
@@ -1696,6 +2506,12 @@
       "appleMusicId": 1472727605,
       "artist": "RADWIMPS",
       "title": "Is There Still Anything That Love Can Do?",
+      "titles": [
+        "Is There Still Anything That Love Can Do?"
+      ],
+      "artists": [
+        "RADWIMPS"
+      ],
       "displayName": "Is There Still Anything That Love Can Do? - RADWIMPS",
       "path": "am-lyrics/RADWIMPS - Is There Still Anything That Love Can Do、 - 1472727605.ttml",
       "source": "manual",
@@ -1711,6 +2527,12 @@
       "appleMusicId": 1651284059,
       "artist": "RADWIMPS",
       "title": "Suzume (feat. Toaka)",
+      "titles": [
+        "Suzume (feat. Toaka)"
+      ],
+      "artists": [
+        "RADWIMPS"
+      ],
       "displayName": "Suzume (feat. Toaka) - RADWIMPS",
       "path": "am-lyrics/RADWIMPS - Suzume (feat. Toaka) - 1651284059.ttml",
       "source": "manual",
@@ -1726,6 +2548,12 @@
       "appleMusicId": 1485833906,
       "artist": "RADWIMPS",
       "title": "Grand Escape (feat. Toko Miura)",
+      "titles": [
+        "Grand Escape (feat. Toko Miura)"
+      ],
+      "artists": [
+        "RADWIMPS"
+      ],
       "displayName": "Grand Escape (feat. Toko Miura) - RADWIMPS",
       "path": "am-lyrics/RADWIMPS - Grand Escape (feat. Toko Miura) - 1485833906.ttml",
       "source": "manual",
@@ -1738,6 +2566,12 @@
       "appleMusicId": 1472727596,
       "artist": "RADWIMPS",
       "title": "Grand Escape (Movie Edit) [feat. Toko Miura]",
+      "titles": [
+        "Grand Escape (Movie Edit) [feat. Toko Miura]"
+      ],
+      "artists": [
+        "RADWIMPS"
+      ],
       "displayName": "Grand Escape (Movie Edit) [feat. Toko Miura] - RADWIMPS",
       "path": "am-lyrics/RADWIMPS - Grand Escape (Movie Edit) [feat. Toko Miura] - 1472727596.ttml",
       "source": "manual",
@@ -1753,6 +2587,12 @@
       "appleMusicId": 1485833908,
       "artist": "RADWIMPS",
       "title": "Is There Still Anything That Love Can Do?",
+      "titles": [
+        "Is There Still Anything That Love Can Do?"
+      ],
+      "artists": [
+        "RADWIMPS"
+      ],
       "displayName": "Is There Still Anything That Love Can Do? - RADWIMPS",
       "path": "am-lyrics/RADWIMPS - Is There Still Anything That Love Can Do、 - 1485833908.ttml",
       "source": "manual",
@@ -1765,6 +2605,12 @@
       "appleMusicId": 1434005783,
       "artist": "RADWIMPS",
       "title": "Zenzenzense - Movie Ver.",
+      "titles": [
+        "Zenzenzense - Movie Ver."
+      ],
+      "artists": [
+        "RADWIMPS"
+      ],
       "displayName": "Zenzenzense - Movie Ver. - RADWIMPS",
       "path": "am-lyrics/RADWIMPS - Zenzenzense - Movie Ver - 1434005783.ttml",
       "source": "manual",
@@ -1780,6 +2626,12 @@
       "appleMusicId": 1434005924,
       "artist": "RADWIMPS",
       "title": "Sparkle - Movie Ver.",
+      "titles": [
+        "Sparkle - Movie Ver."
+      ],
+      "artists": [
+        "RADWIMPS"
+      ],
       "displayName": "Sparkle - Movie Ver. - RADWIMPS",
       "path": "am-lyrics/RADWIMPS - Sparkle - Movie Ver - 1434005924.ttml",
       "source": "manual",
@@ -1795,6 +2647,12 @@
       "appleMusicId": 1651284061,
       "artist": "RADWIMPS",
       "title": "Tamaki",
+      "titles": [
+        "Tamaki"
+      ],
+      "artists": [
+        "RADWIMPS"
+      ],
       "displayName": "Tamaki - RADWIMPS",
       "path": "am-lyrics/RADWIMPS - Tamaki - 1651284061.ttml",
       "source": "manual",
@@ -1810,6 +2668,12 @@
       "appleMusicId": 1647112151,
       "artist": "RADWIMPS",
       "title": "Suzume (feat. Toaka)",
+      "titles": [
+        "Suzume (feat. Toaka)"
+      ],
+      "artists": [
+        "RADWIMPS"
+      ],
       "displayName": "Suzume (feat. Toaka) - RADWIMPS",
       "path": "am-lyrics/RADWIMPS - Suzume (feat. Toaka) - 1647112151.ttml",
       "source": "manual",
@@ -1825,6 +2689,12 @@
       "appleMusicId": 1487534131,
       "artist": "Manaco",
       "title": "Aiodoru feat.217",
+      "titles": [
+        "Aiodoru feat.217"
+      ],
+      "artists": [
+        "Manaco"
+      ],
       "displayName": "Aiodoru feat.217 - Manaco",
       "path": "am-lyrics/Manaco - Aiodoru feat.217 - 1487534131.ttml",
       "source": "manual",
@@ -1837,6 +2707,12 @@
       "appleMusicId": 1568447034,
       "artist": "Ryokuoushoku Shakai",
       "title": "Zutto Zutto Zutto",
+      "titles": [
+        "Zutto Zutto Zutto"
+      ],
+      "artists": [
+        "Ryokuoushoku Shakai"
+      ],
       "displayName": "Zutto Zutto Zutto - Ryokuoushoku Shakai",
       "path": "am-lyrics/Ryokuoushoku Shakai - Zutto Zutto Zutto - 1568447034.ttml",
       "source": "manual",
@@ -1849,6 +2725,12 @@
       "appleMusicId": 1597080847,
       "artist": "JUVENILE",
       "title": "Kamone (feat. Natsumi)",
+      "titles": [
+        "Kamone (feat. Natsumi)"
+      ],
+      "artists": [
+        "JUVENILE"
+      ],
       "displayName": "Kamone (feat. Natsumi) - JUVENILE",
       "path": "am-lyrics/JUVENILE - Kamone (feat. Natsumi) - 1597080847.ttml",
       "source": "manual",
@@ -1861,6 +2743,12 @@
       "appleMusicId": 1677276654,
       "artist": "CHIAKI SATO",
       "title": "Hanagumori",
+      "titles": [
+        "Hanagumori"
+      ],
+      "artists": [
+        "CHIAKI SATO"
+      ],
       "displayName": "Hanagumori - CHIAKI SATO",
       "path": "am-lyrics/CHIAKI SATO - Hanagumori - 1677276654.ttml",
       "source": "manual",
@@ -1873,6 +2761,12 @@
       "appleMusicId": 1664696515,
       "artist": "CHIAKI SATO",
       "title": "Time Machine",
+      "titles": [
+        "Time Machine"
+      ],
+      "artists": [
+        "CHIAKI SATO"
+      ],
       "displayName": "Time Machine - CHIAKI SATO",
       "path": "am-lyrics/CHIAKI SATO - Time Machine - 1664696515.ttml",
       "source": "manual",
@@ -1885,6 +2779,12 @@
       "appleMusicId": 1122773680,
       "artist": "Coldplay",
       "title": "Viva La Vida",
+      "titles": [
+        "Viva La Vida"
+      ],
+      "artists": [
+        "Coldplay"
+      ],
       "displayName": "Viva La Vida - Coldplay",
       "path": "am-lyrics/Coldplay - Viva La Vida - 1122773680.ttml",
       "source": "manual",
@@ -1900,6 +2800,12 @@
       "appleMusicId": 1472495589,
       "artist": "Michael Schulte",
       "title": "All I Need",
+      "titles": [
+        "All I Need"
+      ],
+      "artists": [
+        "Michael Schulte"
+      ],
       "displayName": "All I Need - Michael Schulte",
       "path": "am-lyrics/Michael Schulte - All I Need - 1472495589.ttml",
       "source": "manual",
@@ -1916,6 +2822,12 @@
       "appleMusicId": 1555187732,
       "artist": "Charlotte Lawrence",
       "title": "Just the Same",
+      "titles": [
+        "Just the Same"
+      ],
+      "artists": [
+        "Charlotte Lawrence"
+      ],
       "displayName": "Just the Same - Charlotte Lawrence",
       "path": "am-lyrics/Charlotte Lawrence - Just the Same - 1555187732.ttml",
       "source": "manual",
@@ -1931,6 +2843,14 @@
       "appleMusicId": 1540793097,
       "artist": "Rosa Walton & Hallie Coggins",
       "title": "I Really Want to Stay At Your House",
+      "titles": [
+        "I Really Want to Stay At Your House"
+      ],
+      "artists": [
+        "Rosa Walton & Hallie Coggins",
+        "Rosa Walton",
+        "Hallie Coggins"
+      ],
       "displayName": "I Really Want to Stay At Your House - Rosa Walton & Hallie Coggins",
       "path": "am-lyrics/Rosa Walton & Hallie Coggins - I Really Want to Stay At Your House - 1540793097.ttml",
       "source": "manual",
@@ -1946,6 +2866,12 @@
       "appleMusicId": 1505498792,
       "artist": "Fujii Kaze",
       "title": "Shinunoga E-Wa",
+      "titles": [
+        "Shinunoga E-Wa"
+      ],
+      "artists": [
+        "Fujii Kaze"
+      ],
       "displayName": "Shinunoga E-Wa - Fujii Kaze",
       "path": "am-lyrics/Fujii Kaze - Shinunoga E-Wa - 1505498792.ttml",
       "source": "manual",
@@ -1961,6 +2887,12 @@
       "appleMusicId": 1841791887,
       "artist": "Chen Li",
       "title": "历历万乡",
+      "titles": [
+        "历历万乡"
+      ],
+      "artists": [
+        "Chen Li"
+      ],
       "displayName": "历历万乡 - Chen Li",
       "path": "am-lyrics/Chen Li - 历历万乡 - 1841791887.ttml",
       "source": "manual",
@@ -1973,6 +2905,12 @@
       "appleMusicId": 1661512334,
       "artist": "MIREI",
       "title": "^^",
+      "titles": [
+        "^^"
+      ],
+      "artists": [
+        "MIREI"
+      ],
       "displayName": "^^ - MIREI",
       "path": "am-lyrics/MIREI - ^^ - 1661512334.ttml",
       "source": "manual",
@@ -1985,6 +2923,12 @@
       "appleMusicId": 1536261607,
       "artist": "YOUYA",
       "title": "Mr. \"Broken Heart\"",
+      "titles": [
+        "Mr. \"Broken Heart\""
+      ],
+      "artists": [
+        "YOUYA"
+      ],
       "displayName": "Mr. \"Broken Heart\" - YOUYA",
       "path": "am-lyrics/YOUYA - Mr. 、Broken Heart、 - 1536261607.ttml",
       "source": "manual",
@@ -1997,6 +2941,12 @@
       "appleMusicId": 1834473567,
       "artist": "CaptainSparklez & TryHardNinja",
       "title": "Revenge",
+      "titles": [
+        "Revenge"
+      ],
+      "artists": [
+        "CaptainSparklez & TryHardNinja"
+      ],
       "displayName": "Revenge - CaptainSparklez & TryHardNinja",
       "path": "am-lyrics/CaptainSparklez & TryHardNinja - Revenge - 1834473567.ttml",
       "source": "manual",
@@ -2009,6 +2959,12 @@
       "appleMusicId": 1615315275,
       "artist": "CaptainSparklez & TryHardNinja",
       "title": "Fallen Kingdom",
+      "titles": [
+        "Fallen Kingdom"
+      ],
+      "artists": [
+        "CaptainSparklez & TryHardNinja"
+      ],
       "displayName": "Fallen Kingdom - CaptainSparklez & TryHardNinja",
       "path": "am-lyrics/CaptainSparklez & TryHardNinja - Fallen Kingdom - 1615315275.ttml",
       "source": "manual",
@@ -2021,6 +2977,12 @@
       "appleMusicId": 1428083880,
       "artist": "ZUTOMAYO",
       "title": "Byoushinwo Kamu",
+      "titles": [
+        "Byoushinwo Kamu"
+      ],
+      "artists": [
+        "ZUTOMAYO"
+      ],
       "displayName": "Byoushinwo Kamu - ZUTOMAYO",
       "path": "am-lyrics/ZUTOMAYO - Byoushinwo Kamu - 1428083880.ttml",
       "source": "manual",
@@ -2033,6 +2995,12 @@
       "appleMusicId": 1628728907,
       "artist": "LÜCY",
       "title": "isahini",
+      "titles": [
+        "isahini"
+      ],
+      "artists": [
+        "LÜCY"
+      ],
       "displayName": "isahini - LÜCY",
       "path": "am-lyrics/LÜCY - isahini - 1628728907.ttml",
       "source": "manual",
@@ -2045,6 +3013,12 @@
       "appleMusicId": 1440889785,
       "artist": "OneRepublic",
       "title": "Apologize",
+      "titles": [
+        "Apologize"
+      ],
+      "artists": [
+        "OneRepublic"
+      ],
       "displayName": "Apologize - OneRepublic",
       "path": "am-lyrics/OneRepublic - Apologize - 1440889785.ttml",
       "source": "manual",
@@ -2057,6 +3031,12 @@
       "appleMusicId": 635770202,
       "artist": "Eagles",
       "title": "Hotel California",
+      "titles": [
+        "Hotel California"
+      ],
+      "artists": [
+        "Eagles"
+      ],
       "displayName": "Hotel California - Eagles",
       "path": "am-lyrics/Eagles - Hotel California - 635770202.ttml",
       "source": "manual",
@@ -2069,6 +3049,13 @@
       "appleMusicId": 1503322249,
       "artist": "Cécile Corbel",
       "title": "Take Me Hand",
+      "titles": [
+        "Take Me Hand"
+      ],
+      "artists": [
+        "Cécile Corbel",
+        "DAISHI DANCE"
+      ],
       "displayName": "Take Me Hand - Cécile Corbel",
       "path": "am-lyrics/Cécile Corbel - Take Me Hand - 1503322249.ttml",
       "source": "manual",
@@ -2081,6 +3068,12 @@
       "appleMusicId": 1892123257,
       "artist": "Sam Tinnesz",
       "title": "Play with Fire (feat. Yacht Money)",
+      "titles": [
+        "Play with Fire (feat. Yacht Money)"
+      ],
+      "artists": [
+        "Sam Tinnesz"
+      ],
       "displayName": "Play with Fire (feat. Yacht Money) - Sam Tinnesz",
       "path": "am-lyrics/Sam Tinnesz - Play with Fire (feat. Yacht Money) - 1892123257.ttml",
       "source": "manual",
@@ -2093,6 +3086,12 @@
       "appleMusicId": 6831510081,
       "artist": "YOASOBI",
       "title": "KILLA",
+      "titles": [
+        "KILLA"
+      ],
+      "artists": [
+        "YOASOBI"
+      ],
       "displayName": "KILLA - YOASOBI",
       "path": "am-lyrics/YOASOBI - KILLA - 6831510081.ttml",
       "source": "manual",
@@ -2105,6 +3104,12 @@
       "appleMusicId": 1612464701,
       "artist": "Biteki Keikaku",
       "title": "Mada Asahaka (feat. WANUKA)",
+      "titles": [
+        "Mada Asahaka (feat. WANUKA)"
+      ],
+      "artists": [
+        "Biteki Keikaku"
+      ],
       "displayName": "Mada Asahaka (feat. WANUKA) - Biteki Keikaku",
       "path": "am-lyrics/Biteki Keikaku - Mada Asahaka (feat. WANUKA) - 1612464701.ttml",
       "source": "manual",
@@ -2117,6 +3122,12 @@
       "appleMusicId": 6827268685,
       "artist": "Lunak",
       "title": "Cherry Candy",
+      "titles": [
+        "Cherry Candy"
+      ],
+      "artists": [
+        "Lunak"
+      ],
       "displayName": "Cherry Candy - Lunak",
       "path": "am-lyrics/Lunak - Cherry Candy - 6827268685.ttml",
       "source": "manual",
@@ -2129,6 +3140,12 @@
       "appleMusicId": 1615585008,
       "artist": "Harry Styles",
       "title": "As It Was",
+      "titles": [
+        "As It Was"
+      ],
+      "artists": [
+        "Harry Styles"
+      ],
       "displayName": "As It Was - Harry Styles",
       "path": "am-lyrics/Harry Styles - As It Was - 1615585008.ttml",
       "source": "manual",
@@ -2141,6 +3158,17 @@
       "appleMusicId": 6832523356,
       "artist": "MIREI",
       "title": "Ex Nihilo",
+      "titles": [
+        "Ex Nihilo"
+      ],
+      "artists": [
+        "MIREI",
+        "HOYO-MiX",
+        "當山 みれい",
+        "当山真玲",
+        "當山みれい",
+        "当山美玲"
+      ],
       "displayName": "Ex Nihilo - MIREI",
       "path": "am-lyrics/MIREI - Ex Nihilo - 6832523356.ttml",
       "source": "manual",
@@ -2159,6 +3187,12 @@
       "appleMusicId": 1808886161,
       "artist": "J.Fla",
       "title": "Havana",
+      "titles": [
+        "Havana"
+      ],
+      "artists": [
+        "J.Fla"
+      ],
       "displayName": "Havana - J.Fla",
       "path": "am-lyrics/J.Fla - Havana - 1808886161.ttml",
       "source": "manual",
@@ -2171,6 +3205,12 @@
       "appleMusicId": 6832922819,
       "artist": "杨羊烊.",
       "title": "烂奇迹(不小心惹了上帝)",
+      "titles": [
+        "烂奇迹(不小心惹了上帝)"
+      ],
+      "artists": [
+        "杨羊烊."
+      ],
       "displayName": "烂奇迹(不小心惹了上帝) - 杨羊烊.",
       "path": "am-lyrics/杨羊烊 - 烂奇迹(不小心惹了上帝) - 6832922819.ttml",
       "source": "manual",
@@ -2183,6 +3223,12 @@
       "appleMusicId": 1617910506,
       "artist": "Imagine Dragons",
       "title": "Sharks",
+      "titles": [
+        "Sharks"
+      ],
+      "artists": [
+        "Imagine Dragons"
+      ],
       "displayName": "Sharks - Imagine Dragons",
       "path": "am-lyrics/Imagine Dragons - Sharks - 1617910506.ttml",
       "source": "manual",
@@ -2195,6 +3241,12 @@
       "appleMusicId": 1699560732,
       "artist": "Huazhou & 王胜娚",
       "title": "出山",
+      "titles": [
+        "出山"
+      ],
+      "artists": [
+        "Huazhou & 王胜娚"
+      ],
       "displayName": "出山 - Huazhou & 王胜娚",
       "path": "am-lyrics/Huazhou & 王胜娚 - 出山 - 1699560732.ttml",
       "source": "manual",
@@ -2207,6 +3259,12 @@
       "appleMusicId": 1193701440,
       "artist": "Ed Sheeran",
       "title": "New Man",
+      "titles": [
+        "New Man"
+      ],
+      "artists": [
+        "Ed Sheeran"
+      ],
       "displayName": "New Man - Ed Sheeran",
       "path": "am-lyrics/Ed Sheeran - New Man - 1193701440.ttml",
       "source": "manual",
@@ -2219,6 +3277,12 @@
       "appleMusicId": 1471491978,
       "artist": "Benjamin Ingrosso",
       "title": "Costa Rica",
+      "titles": [
+        "Costa Rica"
+      ],
+      "artists": [
+        "Benjamin Ingrosso"
+      ],
       "displayName": "Costa Rica - Benjamin Ingrosso",
       "path": "am-lyrics/Benjamin Ingrosso - Costa Rica - 1471491978.ttml",
       "source": "manual",
@@ -2231,6 +3295,12 @@
       "appleMusicId": 1770671793,
       "artist": "Elephante",
       "title": "Come Back For You (feat. Matluck)",
+      "titles": [
+        "Come Back For You (feat. Matluck)"
+      ],
+      "artists": [
+        "Elephante"
+      ],
       "displayName": "Come Back For You (feat. Matluck) - Elephante",
       "path": "am-lyrics/Elephante - Come Back For You (feat. Matluck) - 1770671793.ttml",
       "source": "manual",
@@ -2243,6 +3313,12 @@
       "appleMusicId": 1690015442,
       "artist": "CHIAKI SATO",
       "title": "SENKOUHANABI (feat. LILAS IKUTA)",
+      "titles": [
+        "SENKOUHANABI (feat. LILAS IKUTA)"
+      ],
+      "artists": [
+        "CHIAKI SATO"
+      ],
       "displayName": "SENKOUHANABI (feat. LILAS IKUTA) - CHIAKI SATO",
       "path": "am-lyrics/CHIAKI SATO - SENKOUHANABI (feat. LILAS IKUTA) - 1690015442.ttml",
       "source": "manual",
@@ -2255,6 +3331,12 @@
       "appleMusicId": 1491411574,
       "artist": "MIREI",
       "title": "Lonely in Tokyo",
+      "titles": [
+        "Lonely in Tokyo"
+      ],
+      "artists": [
+        "MIREI"
+      ],
       "displayName": "Lonely in Tokyo - MIREI",
       "path": "am-lyrics/MIREI - Lonely in Tokyo - 1491411574.ttml",
       "source": "manual",
@@ -2267,6 +3349,12 @@
       "appleMusicId": 1456989944,
       "artist": "YOH KAMIYAMA",
       "title": "Yellow",
+      "titles": [
+        "Yellow"
+      ],
+      "artists": [
+        "YOH KAMIYAMA"
+      ],
       "displayName": "Yellow - YOH KAMIYAMA",
       "path": "am-lyrics/YOH KAMIYAMA - Yellow - 1456989944.ttml",
       "source": "manual",
@@ -2279,6 +3367,12 @@
       "appleMusicId": 1618070119,
       "artist": "YOH KAMIYAMA",
       "title": "Seventeen",
+      "titles": [
+        "Seventeen"
+      ],
+      "artists": [
+        "YOH KAMIYAMA"
+      ],
       "displayName": "Seventeen - YOH KAMIYAMA",
       "path": "am-lyrics/YOH KAMIYAMA - Seventeen - 1618070119.ttml",
       "source": "manual",
@@ -2291,6 +3385,12 @@
       "appleMusicId": 1618070133,
       "artist": "YOH KAMIYAMA",
       "title": "CUT (CLOSET version)",
+      "titles": [
+        "CUT (CLOSET version)"
+      ],
+      "artists": [
+        "YOH KAMIYAMA"
+      ],
       "displayName": "CUT (CLOSET version) - YOH KAMIYAMA",
       "path": "am-lyrics/YOH KAMIYAMA - CUT (CLOSET version) - 1618070133.ttml",
       "source": "manual",
@@ -2303,6 +3403,12 @@
       "appleMusicId": 1618070118,
       "artist": "YOH KAMIYAMA",
       "title": "YELLOW (CLOSET version)",
+      "titles": [
+        "YELLOW (CLOSET version)"
+      ],
+      "artists": [
+        "YOH KAMIYAMA"
+      ],
       "displayName": "YELLOW (CLOSET version) - YOH KAMIYAMA",
       "path": "am-lyrics/YOH KAMIYAMA - YELLOW (CLOSET version) - 1618070118.ttml",
       "source": "manual",
@@ -2315,6 +3421,12 @@
       "appleMusicId": 1618070321,
       "artist": "YOH KAMIYAMA",
       "title": "Laundry",
+      "titles": [
+        "Laundry"
+      ],
+      "artists": [
+        "YOH KAMIYAMA"
+      ],
       "displayName": "Laundry - YOH KAMIYAMA",
       "path": "am-lyrics/YOH KAMIYAMA - Laundry - 1618070321.ttml",
       "source": "manual",
@@ -2327,6 +3439,12 @@
       "appleMusicId": 1618070121,
       "artist": "YOH KAMIYAMA",
       "title": "Irokousui",
+      "titles": [
+        "Irokousui"
+      ],
+      "artists": [
+        "YOH KAMIYAMA"
+      ],
       "displayName": "Irokousui - YOH KAMIYAMA",
       "path": "am-lyrics/YOH KAMIYAMA - Irokousui - 1618070121.ttml",
       "source": "manual",
@@ -2339,6 +3457,12 @@
       "appleMusicId": 1733110516,
       "artist": "mj apanay",
       "title": "Time Machine (feat. Aren Park)",
+      "titles": [
+        "Time Machine (feat. Aren Park)"
+      ],
+      "artists": [
+        "mj apanay"
+      ],
       "displayName": "Time Machine (feat. Aren Park) - mj apanay",
       "path": "am-lyrics/mj apanay - Time Machine (feat. Aren Park) - 1733110516.ttml",
       "source": "manual",
@@ -2351,6 +3475,12 @@
       "appleMusicId": 6788330051,
       "artist": "Renran",
       "title": "梦哑",
+      "titles": [
+        "梦哑"
+      ],
+      "artists": [
+        "Renran"
+      ],
       "displayName": "梦哑 - Renran",
       "path": "am-lyrics/Renran - 梦哑 - 6788330051.ttml",
       "source": "manual",
@@ -2363,6 +3493,14 @@
       "appleMusicId": 6810372452,
       "artist": "Renran & 刘兆宇",
       "title": "梦哑 (说唱版)",
+      "titles": [
+        "梦哑 (说唱版)"
+      ],
+      "artists": [
+        "Renran & 刘兆宇",
+        "Renran",
+        "刘兆宇"
+      ],
       "displayName": "梦哑 (说唱版) - Renran & 刘兆宇",
       "path": "am-lyrics/Renran & 刘兆宇 - 梦哑 (说唱版) - 6810372452.ttml",
       "source": "manual",
@@ -2375,6 +3513,12 @@
       "appleMusicId": 1691044822,
       "artist": "王力宏",
       "title": "我们的歌",
+      "titles": [
+        "我们的歌"
+      ],
+      "artists": [
+        "王力宏"
+      ],
       "displayName": "我们的歌 - 王力宏",
       "path": "am-lyrics/王力宏 - 我们的歌 - 1691044822.ttml",
       "source": "manual",
@@ -2387,6 +3531,12 @@
       "appleMusicId": 1605552326,
       "artist": "Toya Takase",
       "title": "Doushite (feat. Emi Noda)",
+      "titles": [
+        "Doushite (feat. Emi Noda)"
+      ],
+      "artists": [
+        "Toya Takase"
+      ],
       "displayName": "Doushite (feat. Emi Noda) - Toya Takase",
       "path": "am-lyrics/Toya Takase - Doushite (feat. Emi Noda) - 1605552326.ttml",
       "source": "manual",
@@ -2399,6 +3549,12 @@
       "appleMusicId": 1543710010,
       "artist": "shimamo",
       "title": "Nimensei Star Light",
+      "titles": [
+        "Nimensei Star Light"
+      ],
+      "artists": [
+        "shimamo"
+      ],
       "displayName": "Nimensei Star Light - shimamo",
       "path": "am-lyrics/shimamo - Nimensei Star Light - 1543710010.ttml",
       "source": "manual",
@@ -2411,6 +3567,12 @@
       "appleMusicId": 1822731824,
       "artist": "Mia Taylor (CV: Shu Uchida)",
       "title": "stars we chase",
+      "titles": [
+        "stars we chase"
+      ],
+      "artists": [
+        "Mia Taylor (CV: Shu Uchida)"
+      ],
       "displayName": "stars we chase - Mia Taylor (CV: Shu Uchida)",
       "path": "am-lyrics/Mia Taylor (CV、 Shu Uchida) - stars we chase - 1822731824.ttml",
       "source": "manual",
@@ -2423,6 +3585,12 @@
       "appleMusicId": 1536763396,
       "artist": "Haruna",
       "title": "Yoru Ni Ukabu",
+      "titles": [
+        "Yoru Ni Ukabu"
+      ],
+      "artists": [
+        "Haruna"
+      ],
       "displayName": "Yoru Ni Ukabu - Haruna",
       "path": "am-lyrics/Haruna - Yoru Ni Ukabu - 1536763396.ttml",
       "source": "manual",
@@ -2435,6 +3603,17 @@
       "appleMusicId": 1537806863,
       "artist": "Shoko Makinohara(CV:Inori Minase)",
       "title": "Fukashigi no KARTE",
+      "titles": [
+        "Fukashigi no KARTE"
+      ],
+      "artists": [
+        "Shoko Makinohara(CV:Inori Minase)",
+        "Mai Sakurajima(CV:Asami Seto)",
+        "Tomoe Koga(CV:Nao Toyama)",
+        "Rio Futaba(CV:Atsumi Tanezaki)",
+        "Nodoka Toyohama(CV:Maaya Uchida)",
+        "Kaede Azusagawa(CV:Yurika Kubo)"
+      ],
       "displayName": "Fukashigi no KARTE - Shoko Makinohara(CV:Inori Minase)",
       "path": "am-lyrics/Shoko Makinohara(CV、Inori Minase) - Fukashigi no KARTE - 1537806863.ttml",
       "source": "manual",
@@ -2447,6 +3626,20 @@
       "appleMusicId": 1715826481,
       "artist": "Shoko Makinohara(CV:Inori Minase)",
       "title": "Fukashigi no KARTE All Heroine Version",
+      "titles": [
+        "Fukashigi no KARTE All Heroine Version",
+        "不可思議のカルテ (All Heroine Ver.)"
+      ],
+      "artists": [
+        "Shoko Makinohara(CV:Inori Minase)",
+        "桜島麻衣(CV:瀬戸麻沙美)",
+        "古賀朋絵(CV:東山奈央)",
+        "双葉理央(CV:種﨑敦美)",
+        "豊浜のどか(CV:内田真礼)",
+        "梓川かえで(CV:久保ユリカ)",
+        "梓川花楓(CV:久保ユリカ)",
+        "牧之原翔子(CV:水瀬いのり)"
+      ],
       "displayName": "Fukashigi no KARTE All Heroine Version - Shoko Makinohara(CV:Inori Minase)",
       "path": "am-lyrics/Shoko Makinohara(CV、Inori Minase) - Fukashigi no KARTE All Heroine Version - 1715826481.ttml",
       "source": "manual",
@@ -2459,6 +3652,12 @@
       "appleMusicId": 1453285529,
       "artist": "Lucia",
       "title": "The Moon and Sixpence",
+      "titles": [
+        "The Moon and Sixpence"
+      ],
+      "artists": [
+        "Lucia"
+      ],
       "displayName": "The Moon and Sixpence - Lucia",
       "path": "am-lyrics/Lucia - The Moon and Sixpence - 1453285529.ttml",
       "source": "manual",
@@ -2471,6 +3670,12 @@
       "appleMusicId": 1449581370,
       "artist": "MIKOLAS",
       "title": "Abu Dhabi",
+      "titles": [
+        "Abu Dhabi"
+      ],
+      "artists": [
+        "MIKOLAS"
+      ],
       "displayName": "Abu Dhabi - MIKOLAS",
       "path": "am-lyrics/MIKOLAS - Abu Dhabi - 1449581370.ttml",
       "source": "manual",
@@ -2483,6 +3688,12 @@
       "appleMusicId": 1451473807,
       "artist": "CY8ER",
       "title": "マイライフ",
+      "titles": [
+        "マイライフ"
+      ],
+      "artists": [
+        "CY8ER"
+      ],
       "displayName": "マイライフ - CY8ER",
       "path": "am-lyrics/CY8ER - マイライフ - 1451473807.ttml",
       "source": "manual",
@@ -2495,6 +3706,12 @@
       "appleMusicId": 1687735013,
       "artist": "Juice WRLD",
       "title": "Wasted (feat. Lil Uzi Vert)",
+      "titles": [
+        "Wasted (feat. Lil Uzi Vert)"
+      ],
+      "artists": [
+        "Juice WRLD"
+      ],
       "displayName": "Wasted (feat. Lil Uzi Vert) - Juice WRLD",
       "path": "am-lyrics/Juice WRLD - Wasted (feat. Lil Uzi Vert) - 1687735013.ttml",
       "source": "manual",
@@ -2507,6 +3724,12 @@
       "appleMusicId": 1551586021,
       "artist": "Taichi Mukai",
       "title": "Reset",
+      "titles": [
+        "Reset"
+      ],
+      "artists": [
+        "Taichi Mukai"
+      ],
       "displayName": "Reset - Taichi Mukai",
       "path": "am-lyrics/Taichi Mukai - Reset - 1551586021.ttml",
       "source": "manual",
@@ -2519,6 +3742,12 @@
       "appleMusicId": 1520198760,
       "artist": "YOASOBI",
       "title": "Probably",
+      "titles": [
+        "Probably"
+      ],
+      "artists": [
+        "YOASOBI"
+      ],
       "displayName": "Probably - YOASOBI",
       "path": "am-lyrics/YOASOBI - Probably - 1520198760.ttml",
       "source": "manual",
@@ -2531,6 +3760,12 @@
       "appleMusicId": 1823924623,
       "artist": "tayori",
       "title": "A Little Bird Told Me",
+      "titles": [
+        "A Little Bird Told Me"
+      ],
+      "artists": [
+        "tayori"
+      ],
       "displayName": "A Little Bird Told Me - tayori",
       "path": "am-lyrics/tayori - A Little Bird Told Me - 1823924623.ttml",
       "source": "manual",
@@ -2543,6 +3778,14 @@
       "appleMusicId": 1538286503,
       "artist": "三月のパンタシア",
       "title": "パステルレイン",
+      "titles": [
+        "パステルレイン",
+        "Pastel Rain"
+      ],
+      "artists": [
+        "三月のパンタシア",
+        "Sangatsu no Phantasia"
+      ],
       "displayName": "パステルレイン - 三月のパンタシア",
       "path": "am-lyrics/三月のパンタシア - パステルレイン - 1538286503.ttml",
       "source": "manual",
@@ -2555,6 +3798,13 @@
       "appleMusicId": 1581082845,
       "artist": "PIKASONIC",
       "title": "追憶 (feat. nakotanmaru)",
+      "titles": [
+        "追憶 (feat. nakotanmaru)",
+        "Tsuioku (feat. Nakotanmaru)"
+      ],
+      "artists": [
+        "PIKASONIC"
+      ],
       "displayName": "追憶 (feat. nakotanmaru) - PIKASONIC",
       "path": "am-lyrics/PIKASONIC - 追憶 (feat. nakotanmaru) - 1581082845.ttml",
       "source": "manual",
@@ -2567,6 +3817,12 @@
       "appleMusicId": 1711222436,
       "artist": "ヤバス",
       "title": "ライアーメイデン (feat. りぃふ)",
+      "titles": [
+        "ライアーメイデン (feat. りぃふ)"
+      ],
+      "artists": [
+        "ヤバス"
+      ],
       "displayName": "ライアーメイデン (feat. りぃふ) - ヤバス",
       "path": "am-lyrics/ヤバス - ライアーメイデン (feat. りぃふ) - 1711222436.ttml",
       "source": "manual",
@@ -2579,6 +3835,13 @@
       "appleMusicId": 1738079980,
       "artist": "夜韻-Yoin-",
       "title": "Seafloor",
+      "titles": [
+        "Seafloor"
+      ],
+      "artists": [
+        "夜韻-Yoin-",
+        "Yoin"
+      ],
       "displayName": "Seafloor - 夜韻-Yoin-",
       "path": "am-lyrics/夜韻-Yoin- - Seafloor - 1738079980.ttml",
       "source": "manual",
@@ -2595,6 +3858,12 @@
       "appleMusicId": 1633272436,
       "artist": "DUSTCELL",
       "title": "Void",
+      "titles": [
+        "Void"
+      ],
+      "artists": [
+        "DUSTCELL"
+      ],
       "displayName": "Void - DUSTCELL",
       "path": "am-lyrics/DUSTCELL - Void - 1633272436.ttml",
       "source": "manual",
@@ -2607,6 +3876,16 @@
       "appleMusicId": 6790796747,
       "artist": "나메위",
       "title": "不可分割 (feat. Khusugtun)",
+      "titles": [
+        "不可分割 (feat. Khusugtun)",
+        "Inalienable (feat. Khusugtun)"
+      ],
+      "artists": [
+        "나메위",
+        "Namewee",
+        "黃明志",
+        "黄明志"
+      ],
       "displayName": "不可分割 (feat. Khusugtun) - 나메위",
       "path": "am-lyrics/나메위 - 不可分割 (feat. Khusugtun) - 6790796747.ttml",
       "source": "manual",
@@ -2619,6 +3898,26 @@
       "appleMusicId": 1606019187,
       "artist": "Hu Wei Na",
       "title": "We Don't Talk About Bruno",
+      "titles": [
+        "We Don't Talk About Bruno"
+      ],
+      "artists": [
+        "Hu Wei Na",
+        "Yu Haiying",
+        "Liu Shi Chao",
+        "Chen Wuer",
+        "Zhang Shencheng",
+        "Jalane Hu",
+        "Huang Yanan",
+        "Encanto - Cast",
+        "刘世超",
+        "陈无二",
+        "胡维纳",
+        "劉世超",
+        "陳無二",
+        "胡維納",
+        "Neeko"
+      ],
       "displayName": "We Don't Talk About Bruno - Hu Wei Na",
       "path": "am-lyrics/Hu Wei Na - We Don't Talk About Bruno - 1606019187.ttml",
       "source": "manual",
@@ -2631,6 +3930,14 @@
       "appleMusicId": 1537776643,
       "artist": "當山 みれい",
       "title": "大嫌い (feat. sanari)",
+      "titles": [
+        "大嫌い (feat. sanari)",
+        "Daikirai (feat. sanari)"
+      ],
+      "artists": [
+        "當山 みれい",
+        "MIREI"
+      ],
       "displayName": "大嫌い (feat. sanari) - 當山 みれい",
       "path": "am-lyrics/當山 みれい - 大嫌い (feat. sanari) - 1537776643.ttml",
       "source": "manual",
@@ -2643,6 +3950,12 @@
       "appleMusicId": 1684186213,
       "artist": "DUSTCELL",
       "title": "Caffeine",
+      "titles": [
+        "Caffeine"
+      ],
+      "artists": [
+        "DUSTCELL"
+      ],
       "displayName": "Caffeine - DUSTCELL",
       "path": "am-lyrics/DUSTCELL - Caffeine - 1684186213.ttml",
       "source": "manual",
@@ -2655,6 +3968,13 @@
       "appleMusicId": 1697302916,
       "artist": "illion",
       "title": "GASSHOW",
+      "titles": [
+        "GASSHOW",
+        "Gasshow"
+      ],
+      "artists": [
+        "illion"
+      ],
       "displayName": "GASSHOW - illion",
       "path": "am-lyrics/illion - GASSHOW - 1697302916.ttml",
       "source": "manual",
@@ -2667,6 +3987,13 @@
       "appleMusicId": 1458325835,
       "artist": "登坂廣臣",
       "title": "BLUE SAPPHIRE",
+      "titles": [
+        "BLUE SAPPHIRE"
+      ],
+      "artists": [
+        "登坂廣臣",
+        "HIROOMI TOSAKA"
+      ],
       "displayName": "BLUE SAPPHIRE - 登坂廣臣",
       "path": "am-lyrics/登坂廣臣 - BLUE SAPPHIRE - 1458325835.ttml",
       "source": "manual",
@@ -2679,6 +4006,12 @@
       "appleMusicId": 1587649836,
       "artist": "DUSTCELL",
       "title": "albino",
+      "titles": [
+        "albino"
+      ],
+      "artists": [
+        "DUSTCELL"
+      ],
       "displayName": "albino - DUSTCELL",
       "path": "am-lyrics/DUSTCELL - albino - 1587649836.ttml",
       "source": "manual",
@@ -2691,6 +4024,13 @@
       "appleMusicId": 1576807694,
       "artist": "nqrse",
       "title": "泡沫の夜",
+      "titles": [
+        "泡沫の夜",
+        "Utakata No Yoru"
+      ],
+      "artists": [
+        "nqrse"
+      ],
       "displayName": "泡沫の夜 - nqrse",
       "path": "am-lyrics/nqrse - 泡沫の夜 - 1576807694.ttml",
       "source": "manual",
@@ -2703,6 +4043,12 @@
       "appleMusicId": 1466195961,
       "artist": "HIROOMI TOSAKA",
       "title": "BLUE SAPPHIRE ~劇場版「名探偵コナン 紺青の拳」ver.~",
+      "titles": [
+        "BLUE SAPPHIRE ~劇場版「名探偵コナン 紺青の拳」ver.~"
+      ],
+      "artists": [
+        "HIROOMI TOSAKA"
+      ],
       "displayName": "BLUE SAPPHIRE ~劇場版「名探偵コナン 紺青の拳」ver.~ - HIROOMI TOSAKA",
       "path": "am-lyrics/HIROOMI TOSAKA - BLUE SAPPHIRE ~劇場版「名探偵コナン 紺青の拳」ver.~ - 1466195961.ttml",
       "source": "manual",
@@ -2715,6 +4061,13 @@
       "appleMusicId": 597381025,
       "artist": "S.H.E",
       "title": "最近還好嗎",
+      "titles": [
+        "最近還好嗎",
+        "最近还好吗"
+      ],
+      "artists": [
+        "S.H.E"
+      ],
       "displayName": "最近還好嗎 - S.H.E",
       "path": "am-lyrics/S.H.E - 最近還好嗎 - 597381025.ttml",
       "source": "manual",
@@ -2727,6 +4080,14 @@
       "appleMusicId": 1604111057,
       "artist": "堂村璃羽",
       "title": "冬夏橙 (feat. 平葵)",
+      "titles": [
+        "冬夏橙 (feat. 平葵)",
+        "Decid (Uous) [feat. Aoi Taira]"
+      ],
+      "artists": [
+        "堂村璃羽",
+        "Riu Domura"
+      ],
       "displayName": "冬夏橙 (feat. 平葵) - 堂村璃羽",
       "path": "am-lyrics/堂村璃羽 - 冬夏橙 (feat. 平葵) - 1604111057.ttml",
       "source": "manual",
@@ -2739,6 +4100,13 @@
       "appleMusicId": 1584158554,
       "artist": "Ayase",
       "title": "夜撫でるメノウ",
+      "titles": [
+        "夜撫でるメノウ",
+        "Yorunaderu Menou"
+      ],
+      "artists": [
+        "Ayase"
+      ],
       "displayName": "夜撫でるメノウ - Ayase",
       "path": "am-lyrics/Ayase - 夜撫でるメノウ - 1584158554.ttml",
       "source": "manual",
@@ -2751,6 +4119,13 @@
       "appleMusicId": 1865336949,
       "artist": "米白zzz",
       "title": "橫豎撇點折",
+      "titles": [
+        "橫豎撇點折",
+        "横竖撇点折"
+      ],
+      "artists": [
+        "米白zzz"
+      ],
       "displayName": "橫豎撇點折 - 米白zzz",
       "path": "am-lyrics/米白zzz - 橫豎撇點折 - 1865336949.ttml",
       "source": "manual",
@@ -2763,6 +4138,13 @@
       "appleMusicId": 1808886417,
       "artist": "제이플라",
       "title": "Eastside",
+      "titles": [
+        "Eastside"
+      ],
+      "artists": [
+        "제이플라",
+        "J.Fla"
+      ],
       "displayName": "Eastside - 제이플라",
       "path": "am-lyrics/제이플라 - Eastside - 1808886417.ttml",
       "source": "manual",
@@ -2775,6 +4157,17 @@
       "appleMusicId": 1534552421,
       "artist": "鄧紫棋",
       "title": "孤獨",
+      "titles": [
+        "孤獨",
+        "Loneliness",
+        "孤独"
+      ],
+      "artists": [
+        "鄧紫棋",
+        "G.E.M.",
+        "邓紫棋",
+        "G.E.M.邓紫棋"
+      ],
       "displayName": "孤獨 - 鄧紫棋",
       "path": "am-lyrics/鄧紫棋 - 孤獨 - 1534552421.ttml",
       "source": "manual",
@@ -2790,6 +4183,13 @@
       "appleMusicId": 1815571488,
       "artist": "제이플라",
       "title": "Thank U, Next",
+      "titles": [
+        "Thank U, Next"
+      ],
+      "artists": [
+        "제이플라",
+        "J.Fla"
+      ],
       "displayName": "Thank U, Next - 제이플라",
       "path": "am-lyrics/제이플라 - Thank U, Next - 1815571488.ttml",
       "source": "manual",
@@ -2805,6 +4205,19 @@
       "appleMusicId": 1864812640,
       "artist": "鳴潮",
       "title": "未竟之旅",
+      "titles": [
+        "未竟之旅",
+        "Unfinished Journey"
+      ],
+      "artists": [
+        "鳴潮",
+        "Wuthering Waves",
+        "jkinss",
+        "Skywalker",
+        "鸣潮先约电台",
+        "鳴潮先約電台",
+        "명조: 워더링 웨이브"
+      ],
       "displayName": "未竟之旅 - 鳴潮",
       "path": "am-lyrics/鳴潮 - 未竟之旅 - 1864812640.ttml",
       "source": "manual",
@@ -2820,6 +4233,14 @@
       "appleMusicId": 6841922744,
       "artist": "Lilas Ikuta",
       "title": "The New World",
+      "titles": [
+        "The New World"
+      ],
+      "artists": [
+        "Lilas Ikuta",
+        "Lilas",
+        "幾田りら"
+      ],
       "displayName": "The New World - Lilas Ikuta",
       "path": "am-lyrics/Lilas Ikuta - The New World - 6841922744.ttml",
       "source": "manual",
@@ -2832,6 +4253,21 @@
       "appleMusicId": 1874813114,
       "artist": "鳴潮",
       "title": "远航星的告别",
+      "titles": [
+        "远航星的告别",
+        "Voyaging Star's Farewell"
+      ],
+      "artists": [
+        "鳴潮",
+        "Wuthering Waves",
+        "jixwang",
+        "Tarokiki",
+        "Emi Evans",
+        "鸣潮先约电台",
+        "鳴潮先約電台",
+        "JixWang",
+        "명조: 워더링 웨이브"
+      ],
       "displayName": "远航星的告别 - 鳴潮",
       "path": "am-lyrics/鳴潮 - 远航星的告别 - 1874813114.ttml",
       "source": "manual",
@@ -2847,6 +4283,17 @@
       "appleMusicId": 1573392238,
       "artist": "澤田 かおり",
       "title": "Everything's Alright",
+      "titles": [
+        "Everything's Alright"
+      ],
+      "artists": [
+        "澤田 かおり",
+        "Monster Siren Records",
+        "DJ OKAWARI",
+        "Kaori Sawada",
+        "塞壬唱片-MSR",
+        "泽田かおり"
+      ],
       "displayName": "Everything's Alright - 澤田 かおり",
       "path": "am-lyrics/澤田 かおり - Everything's Alright - 1573392238.ttml",
       "source": "manual",
@@ -2859,6 +4306,12 @@
       "appleMusicId": 6835328458,
       "artist": "s0rrow",
       "title": "unhappy",
+      "titles": [
+        "unhappy"
+      ],
+      "artists": [
+        "s0rrow"
+      ],
       "displayName": "unhappy - s0rrow",
       "path": "am-lyrics/s0rrow - unhappy - 6835328458.ttml",
       "source": "manual",
@@ -2871,6 +4324,20 @@
       "appleMusicId": 6817316837,
       "artist": "명조: 워더링 웨이브",
       "title": "月声尽,心灯明",
+      "titles": [
+        "月声尽,心灯明",
+        "Moon's Voice Ends, Heart's Light Shines"
+      ],
+      "artists": [
+        "명조: 워더링 웨이브",
+        "Wuthering Waves",
+        "jixwang",
+        "Cassie Wei",
+        "鸣潮先约电台",
+        "鳴潮先約電台",
+        "JixWang",
+        "鳴潮"
+      ],
       "displayName": "月声尽,心灯明 - 명조: 워더링 웨이브",
       "path": "am-lyrics/명조、 워더링 웨이브 - 月声尽,心灯明 - 6817316837.ttml",
       "source": "manual",
@@ -2886,6 +4353,13 @@
       "appleMusicId": 6839938486,
       "artist": "當山 みれい",
       "title": "I'm home",
+      "titles": [
+        "I'm home"
+      ],
+      "artists": [
+        "當山 みれい",
+        "MIREI"
+      ],
       "displayName": "I'm home - 當山 みれい",
       "path": "am-lyrics/當山 みれい - I'm home - 6839938486.ttml",
       "source": "manual",
@@ -2898,6 +4372,14 @@
       "appleMusicId": 1579903905,
       "artist": "方大同",
       "title": "爱不来 (feat. MISS KO)",
+      "titles": [
+        "爱不来 (feat. MISS KO)",
+        "愛不來 (feat. MISS KO)"
+      ],
+      "artists": [
+        "方大同",
+        "Khalil Fong"
+      ],
       "displayName": "爱不来 (feat. MISS KO) - 方大同",
       "path": "am-lyrics/方大同 - 爱不来 (feat. MISS KO) - 1579903905.ttml",
       "source": "manual",
@@ -2910,6 +4392,13 @@
       "appleMusicId": 1023260646,
       "artist": "ササノマリイ",
       "title": "オノマトペメガネ",
+      "titles": [
+        "オノマトペメガネ",
+        "Onomatopemegane"
+      ],
+      "artists": [
+        "ササノマリイ"
+      ],
       "displayName": "オノマトペメガネ - ササノマリイ",
       "path": "am-lyrics/ササノマリイ - オノマトペメガネ - 1023260646.ttml",
       "source": "manual",
@@ -2922,6 +4411,12 @@
       "appleMusicId": 6821826248,
       "artist": "Karry Wang",
       "title": "Badi Badi",
+      "titles": [
+        "Badi Badi"
+      ],
+      "artists": [
+        "Karry Wang"
+      ],
       "displayName": "Badi Badi - Karry Wang",
       "path": "am-lyrics/Karry Wang - Badi Badi - 6821826248.ttml",
       "source": "manual",
@@ -2934,6 +4429,16 @@
       "appleMusicId": 6797919981,
       "artist": "KITSCHKRIEG, スケプタ & Blumengarten",
       "title": "Gut Genug (with Skepta & Blumengarten)",
+      "titles": [
+        "Gut Genug (with Skepta & Blumengarten)"
+      ],
+      "artists": [
+        "KITSCHKRIEG, スケプタ & Blumengarten",
+        "KITSCHKRIEG",
+        "Blumengarten",
+        "Skepta",
+        "スケプタ"
+      ],
       "displayName": "Gut Genug (with Skepta & Blumengarten) - KITSCHKRIEG, スケプタ & Blumengarten",
       "path": "am-lyrics/KITSCHKRIEG, スケプタ & Blumengarten - Gut Genug (with Skepta & Blumengarten) - 6797919981.ttml",
       "source": "manual",
@@ -2949,6 +4454,16 @@
       "appleMusicId": 6793935545,
       "artist": "KITSCHKRIEG, Blumengarten & Shirin David",
       "title": "Gut genug (mit Blumengarten & Shirin David)",
+      "titles": [
+        "Gut genug (mit Blumengarten & Shirin David)",
+        "Gut Genug (mit Blumengarten & Shirin David)"
+      ],
+      "artists": [
+        "KITSCHKRIEG, Blumengarten & Shirin David",
+        "KITSCHKRIEG",
+        "Blumengarten",
+        "Shirin David"
+      ],
       "displayName": "Gut genug (mit Blumengarten & Shirin David) - KITSCHKRIEG, Blumengarten & Shirin David",
       "path": "am-lyrics/KITSCHKRIEG, Blumengarten & Shirin David - Gut genug (mit Blumengarten & Shirin David) - 6793935545.ttml",
       "source": "manual",

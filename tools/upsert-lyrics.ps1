@@ -6,10 +6,13 @@ param(
     [string]$Album,
     [long[]]$AlternateIds,
     [long]$TargetAppleMusicId,
-    [switch]$Interactive
+    [switch]$Interactive,
+    [string[]]$Titles,
+    [string[]]$Artists
 )
 
 $ErrorActionPreference = 'Stop'
+. (Join-Path $PSScriptRoot 'lyrics-metadata.ps1')
 $repoRoot = Split-Path -Parent $PSScriptRoot
 $indexPath = Join-Path $repoRoot 'index.json'
 $lyricsDir = Join-Path $repoRoot 'am-lyrics'
@@ -87,16 +90,7 @@ function Get-TimingSignature([string]$TtmlPath) {
     return Get-Sha256 $signature
 }
 
-function Get-TtmlAlbum([string]$TtmlPath) {
-    $xml = [System.Xml.XmlDocument]::new()
-    $xml.XmlResolver = $null
-    $stream = [IO.File]::OpenRead($TtmlPath)
-    try {
-        $xml.Load($stream)
-    } finally {
-        $stream.Dispose()
-    }
-
+function Get-TtmlAlbum([xml]$xml) {
     foreach ($meta in $xml.SelectNodes('//*[local-name()="meta"]')) {
         if ($meta.GetAttribute('key') -eq 'album') {
             $value = $meta.GetAttribute('value').Trim()
@@ -134,12 +128,20 @@ function Get-LyricContentSignature([string]$TtmlPath) {
     return Get-Sha256 $content
 }
 
-function Same-Song($entry, [string]$artistName, [string]$songTitle) {
-    $form = [Text.NormalizationForm]::FormC
-    $entryArtist = ([string]$entry.artist).Trim().Normalize($form)
-    $entryTitle = ([string]$entry.title).Trim().Normalize($form)
-    return ($entryArtist -eq $artistName.Trim().Normalize($form)) -and
-           ($entryTitle -eq $songTitle.Trim().Normalize($form))
+function Test-NameOverlap([string[]]$Existing, [string[]]$Incoming) {
+    foreach ($name in $Existing) {
+        if ([string]::IsNullOrWhiteSpace($name)) { continue }
+        $normalized = $name.Trim().Normalize()
+        foreach ($candidate in $Incoming) {
+            if ($normalized -eq $candidate.Normalize()) { return $true }
+        }
+    }
+    return $false
+}
+
+function Same-Song($entry, [string[]]$artistNames, [string[]]$songTitles) {
+    return (Test-NameOverlap (@($entry.title) + $entry.titles) $songTitles) -and
+           (Test-NameOverlap (@($entry.artist) + $entry.artists) $artistNames)
 }
 
 function Get-LyricPath($entry) {
@@ -158,7 +160,7 @@ function Get-EntryAlbum($entry) {
 
     $entryPath = Get-LyricPath $entry
     if (Test-Path -LiteralPath $entryPath -PathType Leaf) {
-        return Get-TtmlAlbum $entryPath
+        return Get-TtmlAlbum (Read-TtmlXml $entryPath)
     }
     return ''
 }
@@ -175,7 +177,11 @@ function Same-Album([string]$left, [string]$right) {
 
 $sourceSha = Get-Sha256 $sourceBytes
 $sourceTimingSignature = Get-TimingSignature $sourcePath
-$Album = if ([string]::IsNullOrWhiteSpace($Album)) { Get-TtmlAlbum $sourcePath } else { $Album.Trim() }
+$sourceXml = Read-TtmlXml $sourcePath
+$meta = Get-TtmlNames $sourceXml
+$Titles = Merge-LyricNames (@($Title) + $Titles + $meta.Titles)
+$Artists = Merge-LyricNames (@($Artist) + $Artists + $meta.Artists)
+$Album = if ([string]::IsNullOrWhiteSpace($Album)) { Get-TtmlAlbum $sourceXml } else { $Album.Trim() }
 $index = Get-Content -LiteralPath $indexPath -Raw -Encoding UTF8 | ConvertFrom-Json
 $idOwners = @($index.entries | Where-Object {
     [long]$_.appleMusicId -eq $AppleMusicId -or @($_.alternateIds) -contains $AppleMusicId
@@ -192,47 +198,19 @@ if ($idMatched) {
     if ($TargetAppleMusicId -gt 0 -and $TargetAppleMusicId -ne [long]$target.appleMusicId) {
         throw "ID $AppleMusicId 已属于主 ID $($target.appleMusicId)，不能指定到 $TargetAppleMusicId"
     }
-    if (-not (Same-Song $target $Artist $Title)) {
+    if (-not (Same-Song $target $Artists $Titles)) {
         Write-Warning "ID $AppleMusicId 已属于「$($target.artist) - $($target.title)」；沿用索引中的歌手和歌名，继续更新歌词。"
     }
-    $Artist = [string]$target.artist
-    $Title = [string]$target.title
 } else {
-    $sameNames = @($index.entries | Where-Object { Same-Song $_ $Artist $Title })
-    if ($TargetAppleMusicId -eq 0 -and $sameNames.Count -gt 0 -and $Album) {
-        $sameAlbum = @()
-        $unknownAlbum = @()
-        foreach ($candidate in $sameNames) {
-            $candidateAlbum = Get-EntryAlbum $candidate
-            if (-not $candidateAlbum) {
-                $unknownAlbum += $candidate
-            } elseif (Same-Album $candidateAlbum $Album) {
-                $sameAlbum += $candidate
-            }
-        }
-        if ($sameAlbum.Count -gt 0) {
-            $sameNames = $sameAlbum
-        } elseif ($unknownAlbum.Count -gt 0) {
-            $sameNames = $unknownAlbum
-        } else {
-            $sameNames = @()
-            $separateVersion = $true
-        }
-    }
-    if ($TargetAppleMusicId -eq 0 -and $sameNames.Count -gt 0 -and $sourceTimingSignature) {
-        $sameTimeline = @()
-        foreach ($candidate in $sameNames) {
-            $candidateTimingSignature = Get-TimingSignature (Get-LyricPath $candidate)
-            if ($candidateTimingSignature -and $candidateTimingSignature -eq $sourceTimingSignature) {
-                $sameTimeline += $candidate
-            }
-        }
-        if ($sameTimeline.Count -eq 0) {
-            $sameNames = @()
-            $separateVersion = $true
-        } else {
-            $sameNames = $sameTimeline
-        }
+    $sameNames = @($index.entries | Where-Object { Same-Song $_ $Artists $Titles })
+    if ($sameNames.Count -gt 0) {
+        # 指定主 ID 也只能在专辑和时间轴均匹配的候选中选择。
+        $sameNames = @($sameNames | Where-Object {
+            $Album -and $sourceTimingSignature -and
+            (Same-Album (Get-EntryAlbum $_) $Album) -and
+            (Get-TimingSignature (Get-LyricPath $_)) -eq $sourceTimingSignature
+        })
+        $separateVersion = $sameNames.Count -eq 0
     }
     if ($sameNames.Count -eq 1) {
         $target = $sameNames[0]
@@ -260,7 +238,7 @@ if ($idMatched) {
         }
         $target = $selected[0]
     } elseif ($TargetAppleMusicId -gt 0) {
-        throw "未找到匹配「$Artist - $Title」的主 ID $TargetAppleMusicId"
+        throw "未找到歌手、歌名、专辑和时间轴均匹配「$Artist - $Title」的主 ID $TargetAppleMusicId"
     }
 }
 
@@ -271,6 +249,7 @@ foreach ($alt in $AlternateIds) {
 if (-not $target) {
     $argsForAdd = @{
         AppleMusicId = $AppleMusicId; Artist = $Artist; Title = $Title
+        Titles = $Titles; Artists = $Artists
         TtmlPath = $sourcePath; SkipNextSteps = $true
     }
     if ($Album) { $argsForAdd.Album = $Album }
@@ -282,7 +261,7 @@ if (-not $target) {
     if ($newEntry.Count -ne 1) { throw "无法找到新添加的 ID: $AppleMusicId" }
 
     if ($separateVersion) {
-        Write-Host '检测到同歌手、同歌名的专辑或时间轴不同，已作为独立版本添加。'
+        Write-Host '同歌手、同歌名的专辑或时间轴不同或缺失，已作为独立版本添加。'
     }
     return [pscustomobject]@{
         Action = if ($separateVersion) { 'added-version' } else { 'added' }
@@ -338,6 +317,25 @@ foreach ($alt in $requestedIds) {
     if ($owners.Count -eq 0) { $newAltIds += [long]$alt }
 }
 
+$existingMeta = Get-TtmlNames (Read-TtmlXml $dest)
+$mergedNames = [ordered]@{
+    titles  = Merge-LyricNames (@($target.title) + $target.titles + $existingMeta.Titles + $Titles)
+    artists = Merge-LyricNames (@($target.artist) + $target.artists + $existingMeta.Artists + $Artists)
+}
+$namesUpdated = $false
+foreach ($field in $mergedNames.Keys) {
+    if ($target.$field -is [array] -and
+        [Linq.Enumerable]::SequenceEqual([string[]]$target.$field, $mergedNames[$field])) {
+        continue
+    }
+    if ($target.PSObject.Properties[$field]) {
+        $target.$field = $mergedNames[$field]
+    } else {
+        $target | Add-Member -NotePropertyName $field -NotePropertyValue $mergedNames[$field]
+    }
+    $namesUpdated = $true
+}
+
 $contentUpdated = $false
 if ($idMatched) {
     if ($sourceSha -ne $existingSha -or $sourceSha -ne [string]$target.sha256 -or
@@ -360,7 +358,7 @@ if ($newAltIds.Count -gt 0) {
     }
 }
 
-if (-not $contentUpdated -and $newAltIds.Count -eq 0 -and -not $albumUpdated) {
+if (-not $contentUpdated -and $newAltIds.Count -eq 0 -and -not $albumUpdated -and -not $namesUpdated) {
     Write-Host "歌词和索引已是最新，无需上传：$($target.path)"
     return [pscustomobject]@{
         Action = 'unchanged'; Changed = $false; Path = [string]$target.path
@@ -383,7 +381,7 @@ switch ($action) {
     'alternate'             { Write-Host "已给 $($target.path) 追加备用 ID: $($newAltIds -join ', ')" }
     'updated'               { Write-Host "已覆盖歌词并更新大小和哈希: $($target.path)" }
     'updated-and-alternate' { Write-Host "已覆盖歌词并追加备用 ID: $($target.path)" }
-    'metadata-updated'      { Write-Host "已更新索引中的专辑信息: $($target.path)" }
+    'metadata-updated'      { Write-Host "已更新索引中的歌曲元数据: $($target.path)" }
 }
 return [pscustomobject]@{
     Action = $action; Changed = $true; Path = [string]$target.path

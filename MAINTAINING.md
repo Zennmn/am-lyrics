@@ -29,7 +29,11 @@
 
 同一 Apple Music ID 不能重复出现在本批多个文件的主 ID 或备用 ID 中；遇到重复时，脚本会提示并停止。
 
-批量和单文件上传都沿用同一套重复上传规则：歌手和歌名相同的新 ID 若专辑不同，或时间轴不同，会新建独立条目和歌词文件；只有专辑与时间轴都相同，才加入对应条目的 `alternateIds`。已有主 ID 或备用 ID 对应的歌词内容不同时会覆盖原文件并重算大小和哈希，内容相同则跳过；修改时间轴不会拆分已有备用 ID。即使上传文件里的歌手名或歌名与已匹配的 ID 不同，也按索引记录更新。同名条目有多条时，脚本会按专辑和时间轴匹配，仍无法确定时请指定目标主 ID。旧索引条目缺少 `album` 时，脚本会从对应 TTML 读取。当前 AM++ 同时匹配主 ID 和 `alternateIds`，同一条目的 ID 共用一份歌词。
+批量和单文件上传都沿用同一套规则。上传前，汇总会列出本次投稿的其他歌名和歌手名，请一并核对。
+
+- 遇到新 ID，投稿和索引条目至少要有一个共同歌名、一个共同歌手名，才会继续比对专辑和时间轴。只有两者都能确认相同，才会自动追加到 `alternateIds`，否则单独收录。旧条目缺少 `album` 时会回读 TTML。仍有多个候选时，可用 `-TargetAppleMusicId` 指定其中一个主 ID。
+- 命中已有主 ID 或备用 ID 时，歌词文件有变化就覆盖并重算大小和哈希。修改时间轴不会拆分已有备用 ID。同一条目的 ID 共用一份歌词。
+- 两种合并都会保留原有 `artist`、`title`、`displayName` 和文件名，把新名称追加到 `titles`、`artists`。即使歌词文件没有变化，也会保存新增的名称。
 
 只想更新工作区、不自动提交推送时，继续使用底层脚本：
 
@@ -40,7 +44,7 @@
 
 脚本会自动：校验 TTML 和 ID 重复（含备用 ID）、按 `歌手 - 歌名 - AppleMusicID.ttml` 命名、复制文件、计算 `sizeBytes`/`sha256` 并追加到 `index.json`。`-Album` 可选；使用 `upload-lyrics.ps1` 时，专辑会从 TTML 的 AMLL 元数据读取，也可通过 `-Album` 覆盖。可选 `-AlternateIds` 收录其他地区 ID，逗号分隔。
 
-`add-lyrics.ps1` 只修改工作区，不会提交。
+`add-lyrics.ps1` 只新增条目。需要自动匹配已有条目时，使用 `upsert-lyrics.ps1`。两者都只修改工作区，都会读取 TTML 中全部 `amll:meta` 的 `musicName` 和 `artists`，也可以用 `-Titles @("其他歌名", "译名") -Artists @("其他歌手名")` 补充名称。
 
 ## 三、手动上传（不用脚本时）
 
@@ -57,6 +61,8 @@ am-lyrics/歌手 - 歌名 - AppleMusicID.ttml
   "appleMusicId": 123456789,
   "artist": "歌手名",
   "title": "歌名",
+  "titles": ["歌名", "其他歌名"],
+  "artists": ["歌手名"],
   "album": "专辑名",
   "displayName": "歌名 - 歌手名",
   "path": "am-lyrics/歌手名 - 歌名 - 123456789.ttml",
@@ -68,9 +74,15 @@ am-lyrics/歌手 - 歌名 - AppleMusicID.ttml
 }
 ```
 
-（可选）`album`：专辑名；新条目优先从 TTML 元数据读取，旧条目缺失时可由工具回读 TTML。
+| 条目字段 | 类型 | 维护规则 |
+| --- | --- | --- |
+| `title`、`artist` | 字符串 | 保留原有显示名称，供旧客户端使用 |
+| `titles` | 非空字符串数组 | 首项为 `title`，收录所有平级歌名，包括各地区投稿和 TTML 的 `musicName` |
+| `artists` | 非空字符串数组 | 首项为 `artist`，收录所有平级歌手名，包括各地区投稿和 TTML 的 `artists` |
 
-（可选）`alternateIds`：同一专辑、同一时间轴录音在其他地区的 Apple Music ID 数组，主 ID 仍是 `appleMusicId`（文件名用主 ID）。
+每个名称去掉首尾空白，跳过空串，按首次出现的顺序去重。只有一个名称也要写成数组，例如 `["歌手名"]`。保留以前投稿带来的名称，即使当前 TTML 中没有这些名称。
+
+可选字段 `album` 记录专辑名，`alternateIds` 记录同一专辑、同一时间轴录音在其他地区的 Apple Music ID 数组。文件名仍使用主 ID `appleMusicId`。
 
 3. 计算实际大小和哈希：
 
@@ -104,7 +116,23 @@ foreach ($entry in @($index.entries)) {
 $dups = @($allIds | Group-Object | Where-Object Count -gt 1)
 if ($dups.Count -eq 0) { "ID 唯一（含 alternateIds）" } else { $dups }
 
-# 3. 查看本次改动
+# 3. 检查平级名称，单元素也必须是数组
+foreach ($entry in $index.entries) {
+    foreach ($field in 'title', 'artist') {
+        $names = $entry."${field}s"
+        $seen = [Collections.Generic.HashSet[string]]::new([StringComparer]::Ordinal)
+        if ($names -isnot [array] -or !$names.Count -or $names[0] -cne $entry.$field.Trim()) {
+            throw "$($entry.appleMusicId) 的 ${field}s 缺少数组或首项与主名称不符"
+        }
+        foreach ($name in $names) {
+            if ($name -isnot [string] -or !$name -or $name -cne $name.Trim() -or !$seen.Add($name)) {
+                throw "$($entry.appleMusicId) 的 ${field}s 含无效或重复名称"
+            }
+        }
+    }
+}
+
+# 4. 查看本次改动
 git diff
 ```
 
