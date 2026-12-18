@@ -4318,6 +4318,22 @@
       "sizeBytes": 15122,
       "sha256": "4567a9fe2ec06756416949bc5391cd148743aaf1d5bfe90856313e3b85b4c706",
       "album": "Gut Genug (with Skepta & Blumengarten) - Single"
+    },
+    {
+      "appleMusicIds": [],
+      "titles": [
+        "童话镇"
+      ],
+      "artists": [
+        "陈一发儿"
+      ],
+      "displayName": "童话镇 - 陈一发儿",
+      "path": "am-lyrics/陈一发儿 - 童话镇.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 24520,
+      "sha256": "45a492c95674dd0d94ba2221dcc3bfa7dd39986bc644a2017a6ff8a349320aca",
+      "album": "童话镇"
     }
   ]
 }
