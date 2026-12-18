@@ -1,10 +1,10 @@
 param(
-    [Parameter(Mandatory = $true)][long]$AppleMusicId,
+    [ValidatePattern('^[0-9]+\z', ErrorMessage = 'Apple Music ID 必须为正整数')]$AppleMusicId = 0,
     [Parameter(Mandatory = $true)][string]$Artist,
     [Parameter(Mandatory = $true)][string]$Title,
     [Parameter(Mandatory = $true)][string]$TtmlPath,
     [string]$Album,
-    [Parameter(Mandatory = $false)][long[]]$AlternateIds,
+    [ValidatePattern('^[0-9]+\z', ErrorMessage = 'Apple Music ID 必须为正整数')]$AlternateIds = @(),
     [switch]$SkipNextSteps,
     [string[]]$Titles,
     [string[]]$Artists
@@ -12,12 +12,17 @@ param(
 
 $ErrorActionPreference = 'Stop'
 . (Join-Path $PSScriptRoot 'lyrics-metadata.ps1')
+# 先验证原始输入，避免 PowerShell 将小数舍入为另一个 ID。
+$AppleMusicId = [long]$AppleMusicId
+$AlternateIds = [long[]]$AlternateIds
 
 $repoRoot = Split-Path -Parent $PSScriptRoot
-$indexPath = Join-Path $repoRoot 'index.json'
 $lyricsDir = Join-Path $repoRoot 'am-lyrics'
-if ($null -eq $AlternateIds) { $AlternateIds = @() }
-if ($AppleMusicId -le 0) { throw "Apple Music ID 必须为正整数: $AppleMusicId" }
+if ($AppleMusicId -eq 0 -and $PSBoundParameters.ContainsKey('AlternateIds')) {
+    throw '无 Apple Music ID 时不能指定 -AlternateIds'
+}
+$Artist = $Artist.Trim()
+$Title = $Title.Trim()
 if ([string]::IsNullOrWhiteSpace($Artist) -or [string]::IsNullOrWhiteSpace($Title)) {
     throw '歌手和歌名不能为空'
 }
@@ -45,22 +50,14 @@ if (([regex]::Matches($text, '<span')).Count -gt 65536) {
 }
 
 $meta = Get-TtmlNames (Read-TtmlXml $sourcePath)
-if (-not (Test-Path -LiteralPath $indexPath -PathType Leaf)) {
-    throw "index.json 不存在: $indexPath"
-}
-$index = Get-Content -LiteralPath $indexPath -Raw -Encoding UTF8 | ConvertFrom-Json
-$allIds = @($index.entries.appleMusicId)
-foreach ($entry in @($index.entries)) {
-    if ($entry.alternateIds) { $allIds += @($entry.alternateIds) }
-}
-if ($allIds -contains $AppleMusicId) {
-    throw "Apple Music ID $AppleMusicId 已存在于 index.json（含备用 ID）"
-}
-foreach ($alt in @($AlternateIds)) {
-    if ($alt -le 0) { throw "备用 ID 必须为正整数: $alt" }
-    if ($alt -eq $AppleMusicId) { throw "备用 ID 不能与主 ID 相同: $alt" }
-    if ($allIds -contains $alt) { throw "备用 ID $alt 已存在于 index.json" }
-    $allIds += $alt
+$index = Read-LyricIndex
+$ids = @()
+if ($AppleMusicId) { $ids = @($AppleMusicId) + $AlternateIds }
+foreach ($id in $ids) {
+    if ($id -le 0) { throw "Apple Music ID 必须为正整数: $id" }
+    foreach ($existing in $index.entries) {
+        if ($existing.appleMusicIds -contains $id) { throw "Apple Music ID $id 已存在于 $($existing.path)" }
+    }
 }
 
 function Clean-Name([string]$value) {
@@ -69,10 +66,18 @@ function Clean-Name([string]$value) {
 
 $safeArtist = Clean-Name $Artist
 $safeTitle = Clean-Name $Title
-$fileName = "$safeArtist - $safeTitle - $AppleMusicId.ttml"
-$dest = Join-Path $lyricsDir $fileName
-if ((Test-Path -LiteralPath $dest) -and $sourcePath -ne $dest) {
-    throw "目标文件已存在: $fileName"
+if (-not $safeArtist -or -not $safeTitle) { throw '歌手或歌名无法用于文件名' }
+$baseName = "$safeArtist - $safeTitle"
+$suffix = if ($AppleMusicId) { " - $AppleMusicId" } else { '' }
+$number = 1
+while ($true) {
+    $fileName = "$baseName$suffix.ttml"
+    $dest = Join-Path $lyricsDir $fileName
+    if ($index.entries.path -notcontains "am-lyrics/$fileName" -and
+        ($sourcePath -eq $dest -or -not (Test-Path -LiteralPath $dest))) { break }
+    if ($AppleMusicId) { throw "目标文件已存在: $fileName" }
+    $number++
+    $suffix = " ($number)"
 }
 
 if ($sourcePath -ne $dest) {
@@ -85,9 +90,7 @@ $sha = [System.BitConverter]::ToString(
 ).Replace('-', '').ToLowerInvariant()
 
 $entry = [ordered]@{
-    appleMusicId = $AppleMusicId
-    artist       = $Artist
-    title        = $Title
+    appleMusicIds = $ids
     titles       = Merge-LyricNames (@($Title) + $Titles + $meta.Titles)
     artists      = Merge-LyricNames (@($Artist) + $Artists + $meta.Artists)
     displayName  = "$Title - $Artist"
@@ -100,15 +103,9 @@ $entry = [ordered]@{
 if (-not [string]::IsNullOrWhiteSpace($Album)) {
     $entry.album = $Album.Trim()
 }
-if (@($AlternateIds).Count -gt 0) {
-    $entry.alternateIds = @($AlternateIds)
-}
-$index.entries = @($index.entries) + [pscustomobject]$entry
-[System.IO.File]::WriteAllText(
-    $indexPath,
-    ($index | ConvertTo-Json -Depth 5),
-    [System.Text.UTF8Encoding]::new($false)
-)
+$entry = [pscustomobject]$entry
+$index.entries += $entry
+Write-LyricIndex $index
 
 Write-Host "已添加歌词文件: $fileName"
 Write-Host "sizeBytes=$($finalBytes.Length)"
@@ -116,3 +113,4 @@ Write-Host "sha256=$sha"
 if (-not $SkipNextSteps) {
     Write-Host "请运行 git diff 核对后提交推送。"
 }
+return $entry

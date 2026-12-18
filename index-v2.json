@@ -1,0 +1,4323 @@
+{
+  "version": 2,
+  "entries": [
+    {
+      "appleMusicIds": [
+        1461280616,
+        1446021775
+      ],
+      "titles": [
+        "Good Life"
+      ],
+      "artists": [
+        "OneRepublic"
+      ],
+      "displayName": "Good Life - OneRepublic",
+      "path": "am-lyrics/OneRepublic - Good Life - 1461280616.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 29686,
+      "sha256": "642225b6672af83b0f24b1132bd88623a3ca15d18a04fe1157b6c6d503d1b6bb"
+    },
+    {
+      "appleMusicIds": [
+        1445840922
+      ],
+      "titles": [
+        "Good Life"
+      ],
+      "artists": [
+        "OneRepublic"
+      ],
+      "displayName": "Good Life - OneRepublic",
+      "path": "am-lyrics/OneRepublic - Good Life - 1445840922.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 29883,
+      "sha256": "1f8afcbbc73ea5524083d9bdb108c95fd67873feea9dbed96ace360afdebeb9e"
+    },
+    {
+      "appleMusicIds": [
+        1609445854,
+        74877644
+      ],
+      "titles": [
+        "みずいろの雨",
+        "Mizuiro No Ame"
+      ],
+      "artists": [
+        "八神纯子",
+        "JUNKO YAGAMI"
+      ],
+      "displayName": "みずいろの雨 - 八神纯子",
+      "path": "am-lyrics/八神纯子 - みずいろの雨 - 1609445854.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 29447,
+      "sha256": "94d192e79383b99dff05163806d5c3417142345aa87442dd2bea271f58508ecf",
+      "album": "Sugao No Watashi"
+    },
+    {
+      "appleMusicIds": [
+        1682332990,
+        1685146835
+      ],
+      "titles": [
+        "Lonely In Tokyo (Japanese version)",
+        "Lonely in Tokyo (Japanese ver.)"
+      ],
+      "artists": [
+        "MIREI",
+        "當山 みれい"
+      ],
+      "displayName": "Lonely In Tokyo (Japanese version) - MIREI",
+      "path": "am-lyrics/MIREI - Lonely In Tokyo (Japanese version) - 1682332990.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 49106,
+      "sha256": "6db68e268e1284488bdc93ca9403f7bc555e9dd5b5634f3cf9217fc6913954c5",
+      "album": "Lonely In Tokyo (JPN)"
+    },
+    {
+      "appleMusicIds": [
+        1716254220,
+        6775750940
+      ],
+      "titles": [
+        "Biri-Biri"
+      ],
+      "artists": [
+        "YOASOBI"
+      ],
+      "displayName": "Biri-Biri - YOASOBI",
+      "path": "am-lyrics/YOASOBI - Biri-Biri - 1716254220.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 39520,
+      "sha256": "ef96419299083d07ff0c196dc0b37485c2b930b8afdc1eea3dd7997d274882fa",
+      "album": "Biri-Biri - Single"
+    },
+    {
+      "appleMusicIds": [
+        1633319441
+      ],
+      "titles": [
+        "God-Ish"
+      ],
+      "artists": [
+        "Will Stetson"
+      ],
+      "displayName": "God-Ish - Will Stetson",
+      "path": "am-lyrics/Will Stetson - God-Ish - 1633319441.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 49512,
+      "sha256": "5ba0ca7eafb3ab2868b94a7832361306712cf58d07c1a079a8cb5971e35349e2",
+      "album": "God-Ish - Single"
+    },
+    {
+      "appleMusicIds": [
+        1540623213
+      ],
+      "titles": [
+        "Blind Curve"
+      ],
+      "artists": [
+        "Rainych"
+      ],
+      "displayName": "Blind Curve - Rainych",
+      "path": "am-lyrics/Rainych - Blind Curve - 1540623213.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 37935,
+      "sha256": "dadf31d4f5df95bc11e183c3b5f6749a28a9a414a6703bc43d15c50b3dce304d"
+    },
+    {
+      "appleMusicIds": [
+        1413543583
+      ],
+      "titles": [
+        "易燃易爆炸"
+      ],
+      "artists": [
+        "陈粒",
+        "Chen Li"
+      ],
+      "displayName": "易燃易爆炸 - 陈粒",
+      "path": "am-lyrics/陈粒 - 易燃易爆炸 - 1413543583.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 35933,
+      "sha256": "9176d3977774084d5e49c2e69177c34bab20dac75831b9e6d25bc170ffe0020f",
+      "album": "如也"
+    },
+    {
+      "appleMusicIds": [
+        1413542873
+      ],
+      "titles": [
+        "如也"
+      ],
+      "artists": [
+        "陈粒",
+        "Chen Li"
+      ],
+      "displayName": "如也 - 陈粒",
+      "path": "am-lyrics/陈粒 - 如也 - 1413542873.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 27814,
+      "sha256": "abdee4be3f982eacb710dbca38cd0bcbb6cd116e1c7bba5b4f029eb4cc20727a",
+      "album": "如也"
+    },
+    {
+      "appleMusicIds": [
+        1538281340
+      ],
+      "titles": [
+        "First Heart Break"
+      ],
+      "artists": [
+        "MIREI"
+      ],
+      "displayName": "First Heart Break - MIREI",
+      "path": "am-lyrics/MIREI - First Heart Break - 1538281340.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 49721,
+      "sha256": "cefe92497bb758a62b3f05df65f29092a787bb55469b7d9c5f158e5406e052f6",
+      "album": "Negai EP"
+    },
+    {
+      "appleMusicIds": [
+        1555193623
+      ],
+      "titles": [
+        "春夏秋冬 reprise",
+        "Shunkashuto (reprise)"
+      ],
+      "artists": [
+        "MIREI"
+      ],
+      "displayName": "春夏秋冬 reprise - MIREI",
+      "path": "am-lyrics/MIREI - 春夏秋冬 reprise - 1555193623.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 79278,
+      "sha256": "d65319cea123ec43d91522f422e4548f7eebd01324ae34048c89cc24e9a11430",
+      "album": "still"
+    },
+    {
+      "appleMusicIds": [
+        1538281338,
+        1538283050
+      ],
+      "titles": [
+        "願い〜あの頃のキミへ〜",
+        "Negai Anokorono Kimie"
+      ],
+      "artists": [
+        "MIREI",
+        "當山 みれい"
+      ],
+      "displayName": "願い〜あの頃のキミへ〜 - MIREI",
+      "path": "am-lyrics/MIREI - 願い〜あの頃のキミへ〜 - 1538281338.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 87086,
+      "sha256": "78af7ac1aa81c4d3241413748274c4b0b26b0bba8ea75a554938dbcb7d0b30f9",
+      "album": "Answer"
+    },
+    {
+      "appleMusicIds": [
+        1556607963
+      ],
+      "titles": [
+        "RIDE ON TIME",
+        "ride on time"
+      ],
+      "artists": [
+        "Rainych & evening cinema",
+        "Rainych",
+        "evening cinema"
+      ],
+      "displayName": "RIDE ON TIME - Rainych & evening cinema",
+      "path": "am-lyrics/Rainych & evening cinema - RIDE ON TIME - 1556607963.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 42405,
+      "sha256": "fdfd47ddaa3a42024f9f91f81c876f84f926a806a3128bf6584bd9dbba16ba00",
+      "album": "RIDE ON TIME - Single"
+    },
+    {
+      "appleMusicIds": [
+        1609932617,
+        1601391184,
+        1713134402
+      ],
+      "titles": [
+        "悪魔の子"
+      ],
+      "artists": [
+        "ヒグチアイ"
+      ],
+      "displayName": "悪魔の子 - ヒグチアイ",
+      "path": "am-lyrics/ヒグチアイ - 悪魔の子 - 1609932617.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 24963,
+      "sha256": "5dfc03e7cc4d2fba606a1dfba0b89bbe227848a373f3f94bbbd4e9c1bb4f8816",
+      "album": "悪魔の子 - Single"
+    },
+    {
+      "appleMusicIds": [
+        1723221649
+      ],
+      "titles": [
+        "Red Moon"
+      ],
+      "artists": [
+        "Lil Uzi Vert"
+      ],
+      "displayName": "Red Moon - Lil Uzi Vert",
+      "path": "am-lyrics/Lil Uzi Vert - Red Moon - 1723221649.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 28726,
+      "sha256": "f8041c09cb3535ba940ac0e89a0fe0bdce8bdbff68a512b680f727613a0962e2"
+    },
+    {
+      "appleMusicIds": [
+        1538137547
+      ],
+      "titles": [
+        "Mela!"
+      ],
+      "artists": [
+        "緑黄色社会",
+        "Midori no Shakaiju"
+      ],
+      "displayName": "Mela! - 緑黄色社会",
+      "path": "am-lyrics/緑黄色社会 - Mela! - 1538137547.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 30148,
+      "sha256": "d5eaeea7eb631efb1775397c52ecaeea3368ca5239bc7ac1882459b9554dc45c"
+    },
+    {
+      "appleMusicIds": [
+        1531658816,
+        1555193626
+      ],
+      "titles": [
+        "Daimeiwakusei",
+        "Daimeiwakusei."
+      ],
+      "artists": [
+        "MIREI"
+      ],
+      "displayName": "Daimeiwakusei. - MIREI",
+      "path": "am-lyrics/MIREI - Daimeiwakusei - 1531658816.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 42929,
+      "sha256": "f7c4f6eec3782afc13bc8eda5d3ac2d9ea675bc99a54cdaee271b9cc3206bcf7",
+      "album": "Daimeiwakusei. - Single"
+    },
+    {
+      "appleMusicIds": [
+        1537404923,
+        1538459720,
+        1537516461
+      ],
+      "titles": [
+        "SAYONARAベイベー",
+        "Sayonara Baby"
+      ],
+      "artists": [
+        "Miliyah"
+      ],
+      "displayName": "SAYONARAベイベー - Miliyah",
+      "path": "am-lyrics/Miliyah - SAYONARAベイベー - 1537404923.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 68572,
+      "sha256": "a68ed68e54b95a29bb5ccaedf69bb274b74a0baccefd9e3f8c6d0892efaa4998"
+    },
+    {
+      "appleMusicIds": [
+        1659746896
+      ],
+      "titles": [
+        "Novocaine"
+      ],
+      "artists": [
+        "GenriX, CORBAL & Shiloh Dynasty",
+        "GenriX",
+        "CORBAL",
+        "Shiloh Dynasty"
+      ],
+      "displayName": "Novocaine - GenriX, CORBAL & Shiloh Dynasty",
+      "path": "am-lyrics/GenriX, CORBAL & Shiloh Dynasty - Novocaine - 1659746896.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 21575,
+      "sha256": "c18fece8a0c316f5b3e6f464afafc95bdbef9bfb0a74e2916b3f4c841214dad1"
+    },
+    {
+      "appleMusicIds": [
+        1706433971
+      ],
+      "titles": [
+        "Counting Stars (2023 Version)"
+      ],
+      "artists": [
+        "OneRepublic",
+        "ワンリパブリック"
+      ],
+      "displayName": "Counting Stars (2023 Version) - OneRepublic",
+      "path": "am-lyrics/OneRepublic - Counting Stars (2023 Version) - 1706433971.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 36107,
+      "sha256": "57b8dd327569e8ee0798a4f244732b141f5792e08ec4907e6636c71d08aca6ae",
+      "album": "Counting Stars (2023 Version) - Single"
+    },
+    {
+      "appleMusicIds": [
+        1440827791,
+        1844250985
+      ],
+      "titles": [
+        "Gasoline"
+      ],
+      "artists": [
+        "Halsey"
+      ],
+      "displayName": "Gasoline - Halsey",
+      "path": "am-lyrics/Halsey - Gasoline - 1440827791.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 20329,
+      "sha256": "6420bd2543079bf7ae6d1f2b1db5d4cadf1ecff671b323655d8d81e00747f496",
+      "album": "BADLANDS (Deluxe Edition)"
+    },
+    {
+      "appleMusicIds": [
+        1756859961
+      ],
+      "titles": [
+        "Ivory Tower (feat. SennaRin)"
+      ],
+      "artists": [
+        "泽野弘之",
+        "Hiroyuki Sawano"
+      ],
+      "displayName": "Ivory Tower (feat. SennaRin) - 泽野弘之",
+      "path": "am-lyrics/泽野弘之 - Ivory Tower (feat. SennaRin) - 1756859961.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 32752,
+      "sha256": "703a3f284aecf0eefecfc071db4fe6ae0fb8dbaefdd5eb854126d2d67b84c003",
+      "album": "Ryuzoku -The Blazing Dawn- (Original Soundtrack Vol.1)"
+    },
+    {
+      "appleMusicIds": [
+        1505586937
+      ],
+      "titles": [
+        "Say So (Japanese Version)"
+      ],
+      "artists": [
+        "Rainych"
+      ],
+      "displayName": "Say So (Japanese Version) - Rainych",
+      "path": "am-lyrics/Rainych - Say So (Japanese Version) - 1505586937.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 55405,
+      "sha256": "4149c92daffa717e6be4b2d3276abcd3712f8f14c6e69defa7b994702b3e832b"
+    },
+    {
+      "appleMusicIds": [
+        1559300640,
+        1558985237
+      ],
+      "titles": [
+        "Circus Minimus"
+      ],
+      "artists": [
+        "Jvzel & Neon Haze",
+        "Jvzel",
+        "Neon Haze"
+      ],
+      "displayName": "Circus Minimus - Jvzel & Neon Haze",
+      "path": "am-lyrics/Jvzel & Neon Haze - Circus Minimus - 1559300640.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 23265,
+      "sha256": "738ce0615a5887c8237177645d55070ea9593dc1e749668d29ba491c2ab6f9fe"
+    },
+    {
+      "appleMusicIds": [
+        1537779205
+      ],
+      "titles": [
+        "ユキコイ",
+        "Yukikoi"
+      ],
+      "artists": [
+        "MIREI"
+      ],
+      "displayName": "ユキコイ - MIREI",
+      "path": "am-lyrics/MIREI - ユキコイ - 1537779205.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 41770,
+      "sha256": "9411d1d2c61e7eba0f93cdfcfad7ee0873fd3523260fc4aff3c87b47ad3acf89",
+      "album": "Playlist - EP"
+    },
+    {
+      "appleMusicIds": [
+        29276049
+      ],
+      "titles": [
+        "This Fffire"
+      ],
+      "artists": [
+        "Franz Ferdinand"
+      ],
+      "displayName": "This Fffire - Franz Ferdinand",
+      "path": "am-lyrics/Franz Ferdinand - This Fffire - 29276049.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 16752,
+      "sha256": "d26dfca658e2c963a576f665107b1d0bd41fa23f83f127ad676b8393262affe6",
+      "album": "This Fffire - Single"
+    },
+    {
+      "appleMusicIds": [
+        1713845737,
+        1708308993
+      ],
+      "titles": [
+        "Blank Space (Taylor's Version)"
+      ],
+      "artists": [
+        "Taylor Swift"
+      ],
+      "displayName": "Blank Space (Taylor's Version) - Taylor Swift",
+      "path": "am-lyrics/Taylor Swift - Blank Space (Taylor's Version) - 1713845737.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 39542,
+      "sha256": "46939645e2e8bc81e2739ea6faf58b8b354c92a01bf62598ad584242f6dd816d",
+      "album": "1989 (Taylor's Version) [Deluxe]"
+    },
+    {
+      "appleMusicIds": [
+        1464108341,
+        1481464101,
+        1749173523,
+        1749173201,
+        1582222267,
+        1619144241,
+        1729853321,
+        1582222079,
+        1619144273,
+        1582224763,
+        1582226556,
+        1582226683,
+        1620160134
+      ],
+      "titles": [
+        "Kan Saete Kuyashiiwa"
+      ],
+      "artists": [
+        "ZUTOMAYO"
+      ],
+      "displayName": "Kan Saete Kuyashiiwa - ZUTOMAYO",
+      "path": "am-lyrics/ZUTOMAYO - Kan Saete Kuyashiiwa - 1464108341.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 43289,
+      "sha256": "1cb2ed5d937cc8b228ac7d76900a1fcbbaee26cb3a986789a02991517f576638"
+    },
+    {
+      "appleMusicIds": [
+        1522244028,
+        1548835931
+      ],
+      "titles": [
+        "Milabo"
+      ],
+      "artists": [
+        "ZUTOMAYO"
+      ],
+      "displayName": "Milabo - ZUTOMAYO",
+      "path": "am-lyrics/ZUTOMAYO - Milabo - 1522244028.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 51988,
+      "sha256": "d4bc2fe38c0c927692a977454bd628ecdc3281e5a3f2df7318b75b82e00bd53a",
+      "album": "Hogarakana Hifutote Fufuku - EP"
+    },
+    {
+      "appleMusicIds": [
+        1538283046
+      ],
+      "titles": [
+        "Lie"
+      ],
+      "artists": [
+        "MIREI"
+      ],
+      "displayName": "Lie - MIREI",
+      "path": "am-lyrics/MIREI - Lie - 1538283046.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 44433,
+      "sha256": "bdd3747fd332a6db24e0f175d0513c2df5e2aeae4a53412abcd5b9078a4226cc"
+    },
+    {
+      "appleMusicIds": [
+        1770242100,
+        1746027609
+      ],
+      "titles": [
+        "Truth in Lies",
+        "嘘じゃない"
+      ],
+      "artists": [
+        "ZUTOMAYO",
+        "ずっと真夜中でいいのに。"
+      ],
+      "displayName": "Truth in Lies - ZUTOMAYO",
+      "path": "am-lyrics/ZUTOMAYO - Truth in Lies - 1770242100.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 38568,
+      "sha256": "ad0c8f7dc9437f2c597f505133933e379f0b205dd2dccd61aeac602bd5aaebff",
+      "album": "虚仮の一念海馬に託す - EP"
+    },
+    {
+      "appleMusicIds": [
+        1469306713,
+        1483234832,
+        1565620165,
+        1566938429
+      ],
+      "titles": [
+        "Dancing With Your Ghost"
+      ],
+      "artists": [
+        "Sasha Alex Sloan",
+        "Sasha Sloan"
+      ],
+      "displayName": "Dancing With Your Ghost - Sasha Alex Sloan",
+      "path": "am-lyrics/Sasha Alex Sloan - Dancing With Your Ghost - 1469306713.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 18654,
+      "sha256": "7f068e599c12802c01e36b36231a71b6731220aa7e1a12204cbf585e2d6a8ffc",
+      "album": "Decade of Summer: The 10s"
+    },
+    {
+      "appleMusicIds": [
+        1649264715,
+        1688968529,
+        1729853085,
+        1883661916,
+        1749173516,
+        1749173191
+      ],
+      "titles": [
+        "Time Left"
+      ],
+      "artists": [
+        "ZUTOMAYO"
+      ],
+      "displayName": "Time Left - ZUTOMAYO",
+      "path": "am-lyrics/ZUTOMAYO - Time Left - 1649264715.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 48419,
+      "sha256": "a07b69c74a81105377e7f198918c1e21e03c53db9c1e7fc5741a3b74b0d5c760",
+      "album": "Time Left - Single"
+    },
+    {
+      "appleMusicIds": [
+        1729853627,
+        1481464171,
+        1440134014,
+        1749173748,
+        1749174007
+      ],
+      "titles": [
+        "Humanoid"
+      ],
+      "artists": [
+        "ZUTOMAYO"
+      ],
+      "displayName": "Humanoid - ZUTOMAYO",
+      "path": "am-lyrics/ZUTOMAYO - Humanoid - 1729853627.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 70152,
+      "sha256": "db2bb0d15723d3c1039edfec2a0e4129ec9d61df8c01521eec78dde83670d719",
+      "album": "Hisohiso Banashi"
+    },
+    {
+      "appleMusicIds": [
+        1538281341
+      ],
+      "titles": [
+        "Goodbye My Love"
+      ],
+      "artists": [
+        "MIREI"
+      ],
+      "displayName": "Goodbye My Love - MIREI",
+      "path": "am-lyrics/MIREI - Goodbye My Love - 1538281341.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 50032,
+      "sha256": "c0a116e76c2ee10a37793f219d4fe9ed4b10cfde042be84294e9fb5b29eb2ebb"
+    },
+    {
+      "appleMusicIds": [
+        1745488818
+      ],
+      "titles": [
+        "Hai Yorokonde"
+      ],
+      "artists": [
+        "Kocchi No Kento"
+      ],
+      "displayName": "Hai Yorokonde - Kocchi No Kento",
+      "path": "am-lyrics/Kocchi No Kento - Hai Yorokonde - 1745488818.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 42709,
+      "sha256": "61dfd205517b663992cff8adabb1858f8de133efb2d4772d1e1a415a9e576437",
+      "album": "Hai Yorokonde - Single"
+    },
+    {
+      "appleMusicIds": [
+        1729853527,
+        1657388658,
+        1688968536,
+        1674676310,
+        1678197486,
+        1713626717,
+        1694794583,
+        1742856128,
+        1737877620,
+        1883661913,
+        1749173720,
+        1749173993
+      ],
+      "titles": [
+        "Kira Killer (feat. Mori Calliope)"
+      ],
+      "artists": [
+        "ZUTOMAYO"
+      ],
+      "displayName": "Kira Killer (feat. Mori Calliope) - ZUTOMAYO",
+      "path": "am-lyrics/ZUTOMAYO - Kira Killer (feat. Mori Calliope) - 1729853527.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 64226,
+      "sha256": "98fa21c4dc2370e1bc35f15040f3e19cc1ea900286a3801c3f623c76df703d6c"
+    },
+    {
+      "appleMusicIds": [
+        1440862988,
+        1471704327,
+        1440854629,
+        1440854503,
+        1471704228,
+        1471704811,
+        1822898734,
+        1828817014
+      ],
+      "titles": [
+        "Feel Again",
+        "Feel Again (With Heartbeats)",
+        "フィール・アゲイン (ウィズ・ハートビーツ)"
+      ],
+      "artists": [
+        "OneRepublic",
+        "ワンリパブリック"
+      ],
+      "displayName": "Feel Again - OneRepublic",
+      "path": "am-lyrics/OneRepublic - Feel Again - 1440862988.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 23646,
+      "sha256": "1d6120d73e48fbfd36aeb2d43d089e40bcf43178dbaba62e9d70c58aaf87c883",
+      "album": "Native"
+    },
+    {
+      "appleMusicIds": [
+        1858846444,
+        1858846510
+      ],
+      "titles": [
+        "Mayonaka No Door ~Stay with Me"
+      ],
+      "artists": [
+        "Miki Matsubara"
+      ],
+      "displayName": "Mayonaka No Door ~Stay with Me - Miki Matsubara",
+      "path": "am-lyrics/Miki Matsubara - Mayonaka No Door ~Stay with Me - 1858846444.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 30954,
+      "sha256": "a63eee7f126e0b46db6c62d6720720ff0b63f474c83910c9394e7b0fd931659b"
+    },
+    {
+      "appleMusicIds": [
+        1631321136
+      ],
+      "titles": [
+        "earth meal"
+      ],
+      "artists": [
+        "asmi"
+      ],
+      "displayName": "earth meal - asmi",
+      "path": "am-lyrics/asmi - earth meal - 1631321136.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 67192,
+      "sha256": "04c87cead2780f7ae7afac1b0b945016efb5b920f8783301c000888752cb1cfc",
+      "album": "earth meal - Single"
+    },
+    {
+      "appleMusicIds": [
+        1458638381,
+        1468166326,
+        1469482639
+      ],
+      "titles": [
+        "Old Town Road (feat. Billy Ray Cyrus) [Remix]"
+      ],
+      "artists": [
+        "Lil Nas X"
+      ],
+      "displayName": "Old Town Road (feat. Billy Ray Cyrus) [Remix] - Lil Nas X",
+      "path": "am-lyrics/Lil Nas X - Old Town Road (feat. Billy Ray Cyrus) [Remix] - 1458638381.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 21860,
+      "sha256": "82d2a4875f4cdcd567c7a15e7343f3a3750624b998f896aa2d6b000ce1f9c7a3"
+    },
+    {
+      "appleMusicIds": [
+        1440134010,
+        1481464176
+      ],
+      "titles": [
+        "Byoushinwo Kamu"
+      ],
+      "artists": [
+        "ZUTOMAYO"
+      ],
+      "displayName": "Byoushinwo Kamu - ZUTOMAYO",
+      "path": "am-lyrics/ZUTOMAYO - Byoushinwo Kamu - 1440134010.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 56561,
+      "sha256": "3595cfd122dbfc37abf32694e3294466b7de01df4a3f84a271dd7e212d75f6a0",
+      "album": "Tadashii Itsuwarikarano Kishou - EP"
+    },
+    {
+      "appleMusicIds": [
+        1879820931,
+        1440831215,
+        1445867313,
+        1682141726,
+        1710028848,
+        1442719456
+      ],
+      "titles": [
+        "I’m So Sorry"
+      ],
+      "artists": [
+        "Imagine Dragons"
+      ],
+      "displayName": "I’m So Sorry - Imagine Dragons",
+      "path": "am-lyrics/Imagine Dragons - I’m So Sorry - 1879820931.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 25549,
+      "sha256": "d5a19f3012f87aee420cec8244e802c52d14142ef0ade7cc1be83273284bcf3a",
+      "album": "Smoke + Mirrors (Deluxe)"
+    },
+    {
+      "appleMusicIds": [
+        1811493448
+      ],
+      "titles": [
+        "Are You My Villain"
+      ],
+      "artists": [
+        "J.Fla"
+      ],
+      "displayName": "Are You My Villain - J.Fla",
+      "path": "am-lyrics/J.Fla - Are You My Villain - 1811493448.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 26239,
+      "sha256": "94f4d8a2140928545704ff1bbae7756bd3bc86f202e8cf5e0ec963ce576eefb9"
+    },
+    {
+      "appleMusicIds": [
+        1381916994,
+        1632497615
+      ],
+      "titles": [
+        "Start Again (feat. Logic)"
+      ],
+      "artists": [
+        "OneRepublic",
+        "one republic"
+      ],
+      "displayName": "Start Again (feat. Logic) - OneRepublic",
+      "path": "am-lyrics/OneRepublic - Start Again (feat. Logic) - 1381916994.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 28769,
+      "sha256": "46f91b7cb94c3a73f798b07e5e6644cb3bac589c8c8798337b5ee5cff59cb0a0"
+    },
+    {
+      "appleMusicIds": [
+        1538281339,
+        1538283045
+      ],
+      "titles": [
+        "光",
+        "Hikari"
+      ],
+      "artists": [
+        "MIREI"
+      ],
+      "displayName": "光 - MIREI",
+      "path": "am-lyrics/MIREI - 光 - 1538281339.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 44255,
+      "sha256": "19a4d204b35a3311c57b035676e5eb5a94dc151fb817c7586f785931e8b48938",
+      "album": "Negai EP"
+    },
+    {
+      "appleMusicIds": [
+        1593531390
+      ],
+      "titles": [
+        "食えない",
+        "Kuenai"
+      ],
+      "artists": [
+        "MIREI",
+        "當山 みれい"
+      ],
+      "displayName": "食えない - MIREI",
+      "path": "am-lyrics/MIREI - 食えない - 1593531390.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 40682,
+      "sha256": "13c0042e4b21f62853ed073b7e9e525cdaf5aad48dd9a5ae38b3a1549d39abc7",
+      "album": "食えない - Single"
+    },
+    {
+      "appleMusicIds": [
+        1537779208
+      ],
+      "titles": [
+        "Let Me Know"
+      ],
+      "artists": [
+        "MIREI",
+        "當山 みれい"
+      ],
+      "displayName": "Let Me Know - MIREI",
+      "path": "am-lyrics/MIREI - Let Me Know - 1537779208.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 47530,
+      "sha256": "51410073785bd563cef69039c072700fd1a46819e7484fc6e0462f7d78ff1d8b",
+      "album": "Playlist - EP"
+    },
+    {
+      "appleMusicIds": [
+        1706145039,
+        1814209165
+      ],
+      "titles": [
+        "无拘",
+        "無拘",
+        "Unchained"
+      ],
+      "artists": [
+        "林俊杰",
+        "JJ Lin",
+        "林俊傑",
+        "임준걸",
+        "JJ LIN"
+      ],
+      "displayName": "无拘 - 林俊杰",
+      "path": "am-lyrics/林俊杰 - 无拘 - 1706145039.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 68731,
+      "sha256": "7c46f9901ae01e19b48b6f3f4d4c06a1cd179876461c80ff2d2ea9a23d53a810",
+      "album": "无拘 - Single"
+    },
+    {
+      "appleMusicIds": [
+        1440134065
+      ],
+      "titles": [
+        "Kimigaite Mizuninaru"
+      ],
+      "artists": [
+        "ZUTOMAYO"
+      ],
+      "displayName": "Kimigaite Mizuninaru - ZUTOMAYO",
+      "path": "am-lyrics/ZUTOMAYO - Kimigaite Mizuninaru - 1440134065.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 56882,
+      "sha256": "5ad2295b4d7683d129acb695dfac2fcdd4386205a680069f15421c27d38e402b",
+      "album": "Tadashii Itsuwarikarano Kishou - EP"
+    },
+    {
+      "appleMusicIds": [
+        1520362749,
+        1485424431
+      ],
+      "titles": [
+        "Cloud"
+      ],
+      "artists": [
+        "Galdive"
+      ],
+      "displayName": "Cloud - Galdive",
+      "path": "am-lyrics/Galdive - Cloud - 1520362749.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 24017,
+      "sha256": "f52dc032e7aaca4db5733581988ef118436a516add51bb0316edb9bf09adc51b",
+      "album": "Cloud - Single"
+    },
+    {
+      "appleMusicIds": [
+        1534998916
+      ],
+      "titles": [
+        "春夢",
+        "Syunmu"
+      ],
+      "artists": [
+        "May'n"
+      ],
+      "displayName": "春夢 - May'n",
+      "path": "am-lyrics/May'n - 春夢 - 1534998916.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 43493,
+      "sha256": "41c77544a3855c18145766b6b5fd782acf9bd0afb3730115c36f550d96d03172",
+      "album": "15Colors -Nu Skool- - EP"
+    },
+    {
+      "appleMusicIds": [
+        1440830132,
+        1440873339,
+        1440855802,
+        1445011675,
+        1641822171,
+        1440860495,
+        1440855940
+      ],
+      "titles": [
+        "Demons"
+      ],
+      "artists": [
+        "Imagine Dragons"
+      ],
+      "displayName": "Demons - Imagine Dragons",
+      "path": "am-lyrics/Imagine Dragons - Demons - 1440830132.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 23502,
+      "sha256": "216a5aff57ee38308de6ff27943e7f937b00824efed65b0d67791dc4faef68bd"
+    },
+    {
+      "appleMusicIds": [
+        1679278167
+      ],
+      "titles": [
+        "アイドル"
+      ],
+      "artists": [
+        "YOASOBI"
+      ],
+      "displayName": "アイドル - YOASOBI",
+      "path": "am-lyrics/YOASOBI - アイドル - 1679278167.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 48492,
+      "sha256": "cd973fadc721a9d3940e161c65556f6c703ac5411532cfc082e0274421ffc4c2"
+    },
+    {
+      "appleMusicIds": [
+        1502298674,
+        1828512574,
+        1572015476,
+        1822898493,
+        1595671090
+      ],
+      "titles": [
+        "Run"
+      ],
+      "artists": [
+        "OneRepublic"
+      ],
+      "displayName": "Run - OneRepublic",
+      "path": "am-lyrics/OneRepublic - Run - 1502298674.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 31269,
+      "sha256": "2791669548b5eae37db5c0a7ef4033b7340d6dd93f3f5836f672a46798a1880b"
+    },
+    {
+      "appleMusicIds": [
+        1445840797,
+        1461280403,
+        1440734639,
+        1569487261,
+        1822898491,
+        6776896699,
+        1669823897
+      ],
+      "titles": [
+        "Secrets",
+        "secrets"
+      ],
+      "artists": [
+        "OneRepublic"
+      ],
+      "displayName": "Secrets - OneRepublic",
+      "path": "am-lyrics/OneRepublic - Secrets - 1445840797.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 27479,
+      "sha256": "0b0ca2666b1cb7360f06f832e69f8b0c8b35ac81cbdc53f64bbc049a61487113"
+    },
+    {
+      "appleMusicIds": [
+        6790708389
+      ],
+      "titles": [
+        "unhappy"
+      ],
+      "artists": [
+        "s0rrow"
+      ],
+      "displayName": "unhappy - s0rrow",
+      "path": "am-lyrics/s0rrow - unhappy - 6790708389.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 11976,
+      "sha256": "37d6bd65734b15f714134616e0c576bcc272f97380b9c52227a1fa24f472c872"
+    },
+    {
+      "appleMusicIds": [
+        1638045618,
+        1593439946,
+        1593438809
+      ],
+      "titles": [
+        "Moshimo inochiga egaketara"
+      ],
+      "artists": [
+        "YOASOBI"
+      ],
+      "displayName": "Moshimo inochiga egaketara - YOASOBI",
+      "path": "am-lyrics/YOASOBI - Moshimo inochiga egaketara - 1638045618.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 42422,
+      "sha256": "36c7d54377252b20a182ea73dcd5b0e2d7bba5a3526e23df17020b664a647f46"
+    },
+    {
+      "appleMusicIds": [
+        6775750604
+      ],
+      "titles": [
+        "Orion"
+      ],
+      "artists": [
+        "YOASOBI"
+      ],
+      "displayName": "Orion - YOASOBI",
+      "path": "am-lyrics/YOASOBI - Orion - 6775750604.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 53268,
+      "sha256": "fb397338b47d5999852da861e83dd7b83b6c3295becd80204e394451c01c0da4"
+    },
+    {
+      "appleMusicIds": [
+        1584159576
+      ],
+      "titles": [
+        "幽霊東京",
+        "Yurei Tokyo"
+      ],
+      "artists": [
+        "Ayase"
+      ],
+      "displayName": "幽霊東京 - Ayase",
+      "path": "am-lyrics/Ayase - 幽霊東京 - 1584159576.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 51547,
+      "sha256": "26c3288645e839c71c6c4bc035c71162506779615e0a4168e64589703c1195f9",
+      "album": "Yorunaderu Menou / Yurei Tokyo - Single"
+    },
+    {
+      "appleMusicIds": [
+        1588668629,
+        1593439703
+      ],
+      "titles": [
+        "Tsubame (feat. midories)"
+      ],
+      "artists": [
+        "YOASOBI"
+      ],
+      "displayName": "Tsubame (feat. midories) - YOASOBI",
+      "path": "am-lyrics/YOASOBI - Tsubame (feat. midories) - 1588668629.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 24211,
+      "sha256": "afacd520af74dca91125811b684b3612973e79b9da12b6be000c0b8eebd5ccc1"
+    },
+    {
+      "appleMusicIds": [
+        1615076981
+      ],
+      "titles": [
+        "Lil' Goldfish",
+        "Lil’ Goldfish"
+      ],
+      "artists": [
+        "Marika／Nao'ymt",
+        "Nao'ymt & Marika"
+      ],
+      "displayName": "Lil' Goldfish - Marika／Nao'ymt",
+      "path": "am-lyrics/Marika／Nao'ymt - Lil' Goldfish - 1615076981.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 74011,
+      "sha256": "525709fe8ad2c0d78c98e0e1dc7cb29dcb4aa6d4b1934706d2c39fe64763bebc",
+      "album": "Nao’ymt wit’ - 1st Season -"
+    },
+    {
+      "appleMusicIds": [
+        6789678131,
+        6789684026
+      ],
+      "titles": [
+        "玄翎谣",
+        "Song of Xuanling"
+      ],
+      "artists": [
+        "鸣潮先约电台, jkinss & 薄荷Miint",
+        "Wuthering Waves, jkinss & 薄荷Miint"
+      ],
+      "displayName": "玄翎谣 - 鸣潮先约电台, jkinss & 薄荷Miint",
+      "path": "am-lyrics/鸣潮先约电台, jkinss & 薄荷Miint - 玄翎谣 - 6789678131.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 38148,
+      "sha256": "4bbf61bf17a22ad06a801472c2dcb699a02985150192923fa318fd0c764275ce",
+      "album": "万声弥新(游戏《鸣潮》原声音乐)"
+    },
+    {
+      "appleMusicIds": [
+        1688968528
+      ],
+      "titles": [
+        "Hanaichi Monnme",
+        "花一匁"
+      ],
+      "artists": [
+        "ZUTOMAYO"
+      ],
+      "displayName": "Hanaichi Monnme - ZUTOMAYO",
+      "path": "am-lyrics/ZUTOMAYO - Hanaichi Monnme - 1688968528.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 47297,
+      "sha256": "55560df68c7754d3da486cdd04d8a280f4b8891b0976cdbf1a5376fe823c8951",
+      "album": "沈香学"
+    },
+    {
+      "appleMusicIds": [
+        1570795403
+      ],
+      "titles": [
+        "Inside Joke"
+      ],
+      "artists": [
+        "ZUTOMAYO"
+      ],
+      "displayName": "Inside Joke - ZUTOMAYO",
+      "path": "am-lyrics/ZUTOMAYO - Inside Joke - 1570795403.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 65362,
+      "sha256": "15a078a6fb738855af5f4016a38dcd7f264f9a385a5dfdf060949e4fba99b163",
+      "album": "Inside Joke - Single"
+    },
+    {
+      "appleMusicIds": [
+        1441728853
+      ],
+      "titles": [
+        "Gotta Be a Reason"
+      ],
+      "artists": [
+        "Alec Benjamin"
+      ],
+      "displayName": "Gotta Be a Reason - Alec Benjamin",
+      "path": "am-lyrics/Alec Benjamin - Gotta Be a Reason - 1441728853.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 27818,
+      "sha256": "31aa2fe5eae58190b7a75c74cadea851df524f7d34c3a2552f3fc10ab97b7aae"
+    },
+    {
+      "appleMusicIds": [
+        1816252354,
+        1364030570,
+        1809159717,
+        1808910589
+      ],
+      "titles": [
+        "Stay"
+      ],
+      "artists": [
+        "J.Fla"
+      ],
+      "displayName": "Stay - J.Fla",
+      "path": "am-lyrics/J.Fla - Stay - 1816252354.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 17559,
+      "sha256": "6c00d6086b7dae93dc3500836b372677754f3ba20ee0dc514c483149a8039dec"
+    },
+    {
+      "appleMusicIds": [
+        1081573445,
+        1440826018,
+        1051172233,
+        1443090703
+      ],
+      "titles": [
+        "7 Years"
+      ],
+      "artists": [
+        "Lukas Graham"
+      ],
+      "displayName": "7 Years - Lukas Graham",
+      "path": "am-lyrics/Lukas Graham - 7 Years - 1081573445.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 30109,
+      "sha256": "c36191850edcd03334c75d60005fada7d310fed50e0fc0046ea7fc4c36b393e4"
+    },
+    {
+      "appleMusicIds": [
+        1600659272
+      ],
+      "titles": [
+        "ずっとずっとずっと",
+        "Zutto Zutto Zutto"
+      ],
+      "artists": [
+        "緑黄色社会",
+        "Ryokuoushoku Shakai"
+      ],
+      "displayName": "ずっとずっとずっと - 緑黄色社会",
+      "path": "am-lyrics/緑黄色社会 - ずっとずっとずっと - 1600659272.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 58239,
+      "sha256": "0fb9559a37d66ee558eff4b7e5a3c8252236427757e794b163c5173dfd7f113d",
+      "album": "Actor"
+    },
+    {
+      "appleMusicIds": [
+        1721295079
+      ],
+      "titles": [
+        "HEART BEAT"
+      ],
+      "artists": [
+        "YOASOBI"
+      ],
+      "displayName": "HEART BEAT - YOASOBI",
+      "path": "am-lyrics/YOASOBI - HEART BEAT - 1721295079.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 91147,
+      "sha256": "9f4094bdc66eed4deee553875189a0de6548e950fa62bbda2a6d9cc40acb701d",
+      "album": "HEART BEAT"
+    },
+    {
+      "appleMusicIds": [
+        1445669315
+      ],
+      "titles": [
+        "藏"
+      ],
+      "artists": [
+        "徐梦圆"
+      ],
+      "displayName": "藏 - 徐梦圆",
+      "path": "am-lyrics/徐梦圆 - 藏 - 1445669315.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 41737,
+      "sha256": "9d02f300cb0793022fc5beee11d094245259f4b9b3fd6e76934c616442daf347",
+      "album": "徐梦圆"
+    },
+    {
+      "appleMusicIds": [
+        1081573461
+      ],
+      "titles": [
+        "Mama Said"
+      ],
+      "artists": [
+        "Lukas Graham"
+      ],
+      "displayName": "Mama Said - Lukas Graham",
+      "path": "am-lyrics/Lukas Graham - Mama Said - 1081573461.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 33630,
+      "sha256": "60df21f2f573050663ca082c2e6011e7da0136812e14e48ed1fcffc5cc676782"
+    },
+    {
+      "appleMusicIds": [
+        1795032540,
+        675919330
+      ],
+      "titles": [
+        "Cry For Me (feat. Ami)",
+        "CRY FOR ME featuring AMI"
+      ],
+      "artists": [
+        "Michita"
+      ],
+      "displayName": "Cry For Me (feat. Ami) - Michita",
+      "path": "am-lyrics/Michita - Cry For Me (feat. Ami) - 1795032540.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 35007,
+      "sha256": "11dfe9a42588ddd04b2f4e844fab4d82c5890f728dbe601ba5391b67dd813c30",
+      "album": "Pureness"
+    },
+    {
+      "appleMusicIds": [
+        1401489355,
+        1721405387
+      ],
+      "titles": [
+        "Connection"
+      ],
+      "artists": [
+        "OneRepublic"
+      ],
+      "displayName": "Connection - OneRepublic",
+      "path": "am-lyrics/OneRepublic - Connection - 1401489355.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 26758,
+      "sha256": "34eec9fc837eb752a5ba90fe55f26eda026490fe2f8317f795443af4dbf106bf",
+      "album": "Connection - Single"
+    },
+    {
+      "appleMusicIds": [
+        1463236498
+      ],
+      "titles": [
+        "Rescue Me"
+      ],
+      "artists": [
+        "OneRepublic"
+      ],
+      "displayName": "Rescue Me - OneRepublic",
+      "path": "am-lyrics/OneRepublic - Rescue Me - 1463236498.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 31433,
+      "sha256": "31437784b1f5e75af4a9a5eced55cdb72422be656f3150829b3495bfa2b3f853",
+      "album": "Rescue Me - Single"
+    },
+    {
+      "appleMusicIds": [
+        1441728727,
+        1386999451
+      ],
+      "titles": [
+        "Let Me Down Slowly"
+      ],
+      "artists": [
+        "Alec Benjamin"
+      ],
+      "displayName": "Let Me Down Slowly - Alec Benjamin",
+      "path": "am-lyrics/Alec Benjamin - Let Me Down Slowly - 1441728727.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 27969,
+      "sha256": "219f8763e08811e2bd5be2ce1b2f974d8595da0e348a1e4913114eb86749e980",
+      "album": "Narrated for You"
+    },
+    {
+      "appleMusicIds": [
+        1441728724
+      ],
+      "titles": [
+        "If We Have Each Other"
+      ],
+      "artists": [
+        "Alec Benjamin"
+      ],
+      "displayName": "If We Have Each Other - Alec Benjamin",
+      "path": "am-lyrics/Alec Benjamin - If We Have Each Other - 1441728724.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 35511,
+      "sha256": "a2889abfab7b48239715583eaff226fd54c277d69a4869c1f691f771336f81f8"
+    },
+    {
+      "appleMusicIds": [
+        1808885814,
+        1808909873
+      ],
+      "titles": [
+        "FRIENDS"
+      ],
+      "artists": [
+        "J.Fla"
+      ],
+      "displayName": "FRIENDS - J.Fla",
+      "path": "am-lyrics/J.Fla - FRIENDS - 1808885814.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 21099,
+      "sha256": "22a8ee451775b9436038a6f85fcbfad1ca716b343d9a154943a84804312a4c79",
+      "album": "FRIENDS - Single"
+    },
+    {
+      "appleMusicIds": [
+        1502298687,
+        1828512794,
+        1478231272
+      ],
+      "titles": [
+        "Wanted"
+      ],
+      "artists": [
+        "OneRepublic"
+      ],
+      "displayName": "Wanted - OneRepublic",
+      "path": "am-lyrics/OneRepublic - Wanted - 1502298687.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 20927,
+      "sha256": "ef664999e59caa38fcf249284ee6eb0b8eb9b3b9fe4242734a3443fd5fff37d7",
+      "album": "Human (Deluxe)"
+    },
+    {
+      "appleMusicIds": [
+        1536633324,
+        1555193624
+      ],
+      "titles": [
+        "iyaiiya",
+        "いやいいや"
+      ],
+      "artists": [
+        "MIREI",
+        "當山 みれい"
+      ],
+      "displayName": "iyaiiya - MIREI",
+      "path": "am-lyrics/MIREI - iyaiiya - 1536633324.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 62685,
+      "sha256": "a8df8e3e3756cc4284a9512273602b4b2732668dc013d6973849d4b210a0e923",
+      "album": "still"
+    },
+    {
+      "appleMusicIds": [
+        1437948996,
+        1437948602
+      ],
+      "titles": [
+        "Digital"
+      ],
+      "artists": [
+        "Imagine Dragons"
+      ],
+      "displayName": "Digital - Imagine Dragons",
+      "path": "am-lyrics/Imagine Dragons - Digital - 1437948996.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 30499,
+      "sha256": "a01f4339b9e21ae0c937cb92de8613569769ed102639693708e4bd6e2040c31a"
+    },
+    {
+      "appleMusicIds": [
+        1437948985,
+        1437948597
+      ],
+      "titles": [
+        "Cool Out"
+      ],
+      "artists": [
+        "Imagine Dragons"
+      ],
+      "displayName": "Cool Out - Imagine Dragons",
+      "path": "am-lyrics/Imagine Dragons - Cool Out - 1437948985.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 26617,
+      "sha256": "18f3715545a335d04fccc872b407e069ab0ca4b8505facefbfbd4c0ef42d02e6"
+    },
+    {
+      "appleMusicIds": [
+        1437948983,
+        1437948596
+      ],
+      "titles": [
+        "Machine"
+      ],
+      "artists": [
+        "Imagine Dragons"
+      ],
+      "displayName": "Machine - Imagine Dragons",
+      "path": "am-lyrics/Imagine Dragons - Machine - 1437948983.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 22798,
+      "sha256": "d6b6c30d6cd9972ccc2fa46ea63dd84ec2da0aea85a37932ef9c72bd7cc2c4c3"
+    },
+    {
+      "appleMusicIds": [
+        1437948991,
+        1436064499,
+        1437948600
+      ],
+      "titles": [
+        "Zero (From \"Ralph Breaks the Internet\")"
+      ],
+      "artists": [
+        "Imagine Dragons"
+      ],
+      "displayName": "Zero (From \"Ralph Breaks the Internet\") - Imagine Dragons",
+      "path": "am-lyrics/Imagine Dragons - Zero (From 、Ralph Breaks the Internet、) - 1437948991.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 36771,
+      "sha256": "00ec0e60b661ea2e6be978bcd2794b0890a88f0bd74051d8771a7157d211dee1"
+    },
+    {
+      "appleMusicIds": [
+        1437949212,
+        1437948603
+      ],
+      "titles": [
+        "Only"
+      ],
+      "artists": [
+        "Imagine Dragons"
+      ],
+      "displayName": "Only - Imagine Dragons",
+      "path": "am-lyrics/Imagine Dragons - Only - 1437949212.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 24703,
+      "sha256": "1eaeb9d76eb317c8d0334812ce97d3766632cade5914ad3c3d8c719bde611d85"
+    },
+    {
+      "appleMusicIds": [
+        1437949219,
+        1879821181
+      ],
+      "titles": [
+        "Birds"
+      ],
+      "artists": [
+        "Imagine Dragons"
+      ],
+      "displayName": "Birds - Imagine Dragons",
+      "path": "am-lyrics/Imagine Dragons - Birds - 1437949219.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 21665,
+      "sha256": "09d8286136c6ed0e30c146c2176cc61d21847e91c73c9bbb7050443b7bbbc14e"
+    },
+    {
+      "appleMusicIds": [
+        1437949214,
+        1437948604
+      ],
+      "titles": [
+        "Stuck"
+      ],
+      "artists": [
+        "Imagine Dragons"
+      ],
+      "displayName": "Stuck - Imagine Dragons",
+      "path": "am-lyrics/Imagine Dragons - Stuck - 1437949214.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 23673,
+      "sha256": "25c2ae1e14d6668a0a3c559f7759588f2eac68722b3dd11643d3ed5e521ef5e3"
+    },
+    {
+      "appleMusicIds": [
+        1437949216,
+        1437948605
+      ],
+      "titles": [
+        "Love"
+      ],
+      "artists": [
+        "Imagine Dragons"
+      ],
+      "displayName": "Love - Imagine Dragons",
+      "path": "am-lyrics/Imagine Dragons - Love - 1437949216.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 32665,
+      "sha256": "a647c38496c815bbb9770c35720e3fa0bafa49f220b4539731fa8da2f0dff375",
+      "album": "Origins (Deluxe Edition)"
+    },
+    {
+      "appleMusicIds": [
+        1437949222
+      ],
+      "titles": [
+        "Real Life"
+      ],
+      "artists": [
+        "Imagine Dragons"
+      ],
+      "displayName": "Real Life - Imagine Dragons",
+      "path": "am-lyrics/Imagine Dragons - Real Life - 1437949222.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 19542,
+      "sha256": "1111e645f443272cd6aa987fa65a49d55ca2daa1fb5860282ceb380ba0c8fd3a"
+    },
+    {
+      "appleMusicIds": [
+        1437948990,
+        1437948599
+      ],
+      "titles": [
+        "West Coast"
+      ],
+      "artists": [
+        "Imagine Dragons"
+      ],
+      "displayName": "West Coast - Imagine Dragons",
+      "path": "am-lyrics/Imagine Dragons - West Coast - 1437948990.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 24584,
+      "sha256": "ede14378548510f27dc8e2a4bb8453f37dddd33660f2f74c7de1d59d9996fea2"
+    },
+    {
+      "appleMusicIds": [
+        1437948981,
+        1437948595
+      ],
+      "titles": [
+        "Boomerang"
+      ],
+      "artists": [
+        "Imagine Dragons"
+      ],
+      "displayName": "Boomerang - Imagine Dragons",
+      "path": "am-lyrics/Imagine Dragons - Boomerang - 1437948981.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 24528,
+      "sha256": "cf154594208703ffa0a14820185a8faacb0dd04fb4073f9a52e51b9d8b24b3fc"
+    },
+    {
+      "appleMusicIds": [
+        1833385237,
+        1833385238,
+        1833132370
+      ],
+      "titles": [
+        "TICKING AWAY",
+        "Ticking Away"
+      ],
+      "artists": [
+        "无畏契约",
+        "VALORANT Music",
+        "Grabbitz",
+        "bbno"
+      ],
+      "displayName": "TICKING AWAY - 无畏契约",
+      "path": "am-lyrics/无畏契约 - TICKING AWAY - 1833385237.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 22581,
+      "sha256": "106461d1887d03121096c030f5496d056247b461f6dbddd8f39f1970d673e836",
+      "album": "Ticking Away - Single"
+    },
+    {
+      "appleMusicIds": [
+        1832097286
+      ],
+      "titles": [
+        "Last Shot"
+      ],
+      "artists": [
+        "347aidan",
+        "VALORANT Music",
+        "templuv"
+      ],
+      "displayName": "Last Shot - 347aidan",
+      "path": "am-lyrics/347aidan - Last Shot - 1832097286.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 27516,
+      "sha256": "295029c91332553d7a06576c7da12a4ea9a295cca6c1ed6ee5178e23dea245b1"
+    },
+    {
+      "appleMusicIds": [
+        1577315032
+      ],
+      "titles": [
+        "またねがあれば"
+      ],
+      "artists": [
+        "MIREI"
+      ],
+      "displayName": "またねがあれば - MIREI",
+      "path": "am-lyrics/MIREI - またねがあれば - 1577315032.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 88214,
+      "sha256": "9eaa4416fb91c0fe04d0f22b5b44df72456586cb796e5c7e3d3053498f087c03"
+    },
+    {
+      "appleMusicIds": [
+        1555193620
+      ],
+      "titles": [
+        "Wake Atte"
+      ],
+      "artists": [
+        "MIREI"
+      ],
+      "displayName": "Wake Atte - MIREI",
+      "path": "am-lyrics/MIREI - Wake Atte - 1555193620.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 55968,
+      "sha256": "8b48e6d56c7562e866b726de3a55acf26faf57259e99319b3223ce3b75ce9d91"
+    },
+    {
+      "appleMusicIds": [
+        1555193628,
+        1534682814
+      ],
+      "titles": [
+        "Giai"
+      ],
+      "artists": [
+        "MIREI"
+      ],
+      "displayName": "Giai - MIREI",
+      "path": "am-lyrics/MIREI - Giai - 1555193628.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 72559,
+      "sha256": "2bab7ca007778d8a0bd4b85fd45d66cbd2aa75e03117d58ed2e8c5946547aae0",
+      "album": "Giai - Single"
+    },
+    {
+      "appleMusicIds": [
+        1831861474
+      ],
+      "titles": [
+        "POP/STARS (feat. Jaira Burns & League of Legends Music)"
+      ],
+      "artists": [
+        "K/DA, Madison Beer & i-dle"
+      ],
+      "displayName": "POP/STARS (feat. Jaira Burns & League of Legends Music) - K/DA, Madison Beer & i-dle",
+      "path": "am-lyrics/K、DA, Madison Beer & i-dle - POP、STARS (feat. Jaira Burns & League of Legends Music) - 1831861474.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 71274,
+      "sha256": "ad74cbe044c4c3b88f72d30c175fd7232fc1200775b2e03a17169cdd55aad1a2",
+      "album": "POP/STARS (feat. Jaira Burns & League of Legends Music) - Single"
+    },
+    {
+      "appleMusicIds": [
+        1547210425
+      ],
+      "titles": [
+        "Comet"
+      ],
+      "artists": [
+        "YOASOBI"
+      ],
+      "displayName": "Comet - YOASOBI",
+      "path": "am-lyrics/YOASOBI - Comet - 1547210425.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 26084,
+      "sha256": "1b41ef95484a1b1e254014eda10a4740fd1f3ec2f870946bc06ab9bf87ad6cb0",
+      "album": "Comet - Single"
+    },
+    {
+      "appleMusicIds": [
+        1528119630
+      ],
+      "titles": [
+        "Gunjou"
+      ],
+      "artists": [
+        "YOASOBI"
+      ],
+      "displayName": "Gunjou - YOASOBI",
+      "path": "am-lyrics/YOASOBI - Gunjou - 1528119630.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 48976,
+      "sha256": "43ba0a51e45cc742b4e7fa2782ceb11c2857253bfff60b76a79c123d1ab6cf12",
+      "album": "Gunjou - Single"
+    },
+    {
+      "appleMusicIds": [
+        1544083979
+      ],
+      "titles": [
+        "Monster"
+      ],
+      "artists": [
+        "YOASOBI"
+      ],
+      "displayName": "Monster - YOASOBI",
+      "path": "am-lyrics/YOASOBI - Monster - 1544083979.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 32737,
+      "sha256": "042b443b5235348773535a256dafbf698f5f640e6bbfe216770d9a040fd1852f",
+      "album": "Monster - Single"
+    },
+    {
+      "appleMusicIds": [
+        1645308331
+      ],
+      "titles": [
+        "The Blessing"
+      ],
+      "artists": [
+        "YOASOBI"
+      ],
+      "displayName": "The Blessing - YOASOBI",
+      "path": "am-lyrics/YOASOBI - The Blessing - 1645308331.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 38779,
+      "sha256": "884bad9a52e87ba752216567cb47409b87341cdb9293628d8ef71fe97fb0f34d",
+      "album": "The Blessing - Single"
+    },
+    {
+      "appleMusicIds": [
+        1490256995
+      ],
+      "titles": [
+        "夜に駆ける"
+      ],
+      "artists": [
+        "YOASOBI"
+      ],
+      "displayName": "夜に駆ける - YOASOBI",
+      "path": "am-lyrics/YOASOBI - 夜に駆ける - 1490256995.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 48140,
+      "sha256": "1ce7fa779f409fd9d960c49d6d376d35ebbe71596c060cc71385a847436e25e6",
+      "album": "夜に駆ける - Single"
+    },
+    {
+      "appleMusicIds": [
+        6817668876
+      ],
+      "titles": [
+        "The Bloom"
+      ],
+      "artists": [
+        "YOASOBI"
+      ],
+      "displayName": "The Bloom - YOASOBI",
+      "path": "am-lyrics/YOASOBI - The Bloom - 6817668876.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 52675,
+      "sha256": "09d38e6d488295c4664b389226bd991b1c5dac8a5aa6bbd6cc5b7430cd0a3fdf",
+      "album": "The Bloom - Single"
+    },
+    {
+      "appleMusicIds": [
+        1538283043
+      ],
+      "titles": [
+        "Dear My Boo"
+      ],
+      "artists": [
+        "MIREI"
+      ],
+      "displayName": "Dear My Boo - MIREI",
+      "path": "am-lyrics/MIREI - Dear My Boo - 1538283043.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 59288,
+      "sha256": "3cd784100b49ef6ac9e3957b5ead7a8928f9024f4b3dd8901702df6a3ee1cb52",
+      "album": "Answer"
+    },
+    {
+      "appleMusicIds": [
+        1538283044
+      ],
+      "titles": [
+        "P.S. Toushindai No Love Song"
+      ],
+      "artists": [
+        "MIREI"
+      ],
+      "displayName": "P.S. Toushindai No Love Song - MIREI",
+      "path": "am-lyrics/MIREI - P.S. Toushindai No Love Song - 1538283044.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 74179,
+      "sha256": "41ede23ab024d2499355c5300f1f5c9cdb4d354dec0d9b524b2cc8b752210696",
+      "album": "Answer"
+    },
+    {
+      "appleMusicIds": [
+        1538283047
+      ],
+      "titles": [
+        "Tiger"
+      ],
+      "artists": [
+        "MIREI"
+      ],
+      "displayName": "Tiger - MIREI",
+      "path": "am-lyrics/MIREI - Tiger - 1538283047.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 58591,
+      "sha256": "0a46fb1ae12cb63c00c4731e003421b3f64703b349af6897a8b95a73168eb00f",
+      "album": "Answer"
+    },
+    {
+      "appleMusicIds": [
+        1538283048,
+        1538279587
+      ],
+      "titles": [
+        "By Your Side"
+      ],
+      "artists": [
+        "MIREI"
+      ],
+      "displayName": "By Your Side - MIREI",
+      "path": "am-lyrics/MIREI - By Your Side - 1538283048.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 53346,
+      "sha256": "3808948e609f8e5bc6ecc815870e9b13a5505998a0f98773f542b6be81733f3c",
+      "album": "Answer"
+    },
+    {
+      "appleMusicIds": [
+        1538283049
+      ],
+      "titles": [
+        "Neiro Regards"
+      ],
+      "artists": [
+        "MIREI"
+      ],
+      "displayName": "Neiro Regards - MIREI",
+      "path": "am-lyrics/MIREI - Neiro Regards - 1538283049.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 66077,
+      "sha256": "996e7f46b0b648c03077b854c1c33bc74ba0cdbd14cccd9ba3e35208f5fd2106",
+      "album": "Answer"
+    },
+    {
+      "appleMusicIds": [
+        1538283051,
+        1538281342
+      ],
+      "titles": [
+        "Missing You"
+      ],
+      "artists": [
+        "MIREI"
+      ],
+      "displayName": "Missing You - MIREI",
+      "path": "am-lyrics/MIREI - Missing You - 1538283051.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 40786,
+      "sha256": "c0375a00cd51e036a8fdf3dab60a5dacff0342e1fb935b327914d3e8bc6f2568",
+      "album": "Answer"
+    },
+    {
+      "appleMusicIds": [
+        1538283052
+      ],
+      "titles": [
+        "Kimi No Sukina Uta"
+      ],
+      "artists": [
+        "MIREI"
+      ],
+      "displayName": "Kimi No Sukina Uta - MIREI",
+      "path": "am-lyrics/MIREI - Kimi No Sukina Uta - 1538283052.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 54276,
+      "sha256": "fa88b2b922e918a5b28eaa2faf0cc7e88ef0bd73bb9e579ef741b35862ae85ab",
+      "album": "Answer"
+    },
+    {
+      "appleMusicIds": [
+        1538283053
+      ],
+      "titles": [
+        "Answer"
+      ],
+      "artists": [
+        "MIREI"
+      ],
+      "displayName": "Answer - MIREI",
+      "path": "am-lyrics/MIREI - Answer - 1538283053.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 66695,
+      "sha256": "c9d215374e6a38cb21871a1fed87bf6779a88552038bf7a0a669a4491ffa7506",
+      "album": "Answer"
+    },
+    {
+      "appleMusicIds": [
+        1437948994,
+        1437948601
+      ],
+      "titles": [
+        "Bullet In a Gun"
+      ],
+      "artists": [
+        "Imagine Dragons"
+      ],
+      "displayName": "Bullet In a Gun - Imagine Dragons",
+      "path": "am-lyrics/Imagine Dragons - Bullet In a Gun - 1437948994.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 28261,
+      "sha256": "2faa53fbb88d4970e72f7cd1b1dfac30f5aac1667b715614171fea67ac51d4e0"
+    },
+    {
+      "appleMusicIds": [
+        1437949221
+      ],
+      "titles": [
+        "Burn Out"
+      ],
+      "artists": [
+        "Imagine Dragons"
+      ],
+      "displayName": "Burn Out - Imagine Dragons",
+      "path": "am-lyrics/Imagine Dragons - Burn Out - 1437949221.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 20507,
+      "sha256": "66a5758aba710ea9ecbc7b6fae0c564bdea75c9f2beb6a5ee253871257c22658"
+    },
+    {
+      "appleMusicIds": [
+        1440840442,
+        1737865031,
+        1790244174
+      ],
+      "titles": [
+        "The Other Side of Paradise"
+      ],
+      "artists": [
+        "Glass Animals"
+      ],
+      "displayName": "The Other Side of Paradise - Glass Animals",
+      "path": "am-lyrics/Glass Animals - The Other Side of Paradise - 1440840442.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 26036,
+      "sha256": "4039dc604c9d08953723375334458b9f9600467d4711e816792d3a9f116d51d0"
+    },
+    {
+      "appleMusicIds": [
+        1625938409
+      ],
+      "titles": [
+        "Bet On Me (feat. Tyler Shaw)"
+      ],
+      "artists": [
+        "Walk Off the Earth & Tyler Shaw"
+      ],
+      "displayName": "Bet On Me (feat. Tyler Shaw) - Walk Off the Earth & Tyler Shaw",
+      "path": "am-lyrics/Walk Off the Earth & Tyler Shaw - Bet On Me (feat. Tyler Shaw) - 1625938409.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 35259,
+      "sha256": "ebcd1f871361937d908fa18c65e7ef0020b5406b747ac5ba88239607dbff1fc9",
+      "album": "Bet On Me - Single"
+    },
+    {
+      "appleMusicIds": [
+        1671948836
+      ],
+      "titles": [
+        "Tanpopo"
+      ],
+      "artists": [
+        "Lilas"
+      ],
+      "displayName": "Tanpopo - Lilas",
+      "path": "am-lyrics/Lilas - Tanpopo - 1671948836.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 46472,
+      "sha256": "61d84d3bb2db5fd705258d4b93cc9ed278a9b9725fa6721f16afcc0468813942",
+      "album": "Sketch"
+    },
+    {
+      "appleMusicIds": [
+        1554086499
+      ],
+      "titles": [
+        "Answer"
+      ],
+      "artists": [
+        "Lilas"
+      ],
+      "displayName": "Answer - Lilas",
+      "path": "am-lyrics/Lilas - Answer - 1554086499.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 49054,
+      "sha256": "77f1b1b29ea687784dafbea08628d7d03db1a104352f8c1be972443e793bcec8",
+      "album": "Answer - Single"
+    },
+    {
+      "appleMusicIds": [
+        1543594895
+      ],
+      "titles": [
+        "HIkari"
+      ],
+      "artists": [
+        "Lilas"
+      ],
+      "displayName": "HIkari - Lilas",
+      "path": "am-lyrics/Lilas - HIkari - 1543594895.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 47863,
+      "sha256": "d13f1e2007a40211fb7cccf9e7261ee9b29238f0fc91ee40716e915c0642210f",
+      "album": "ヒカリ - Single"
+    },
+    {
+      "appleMusicIds": [
+        1671948838
+      ],
+      "titles": [
+        "JUMP"
+      ],
+      "artists": [
+        "Lilas"
+      ],
+      "displayName": "JUMP - Lilas",
+      "path": "am-lyrics/Lilas - JUMP - 1671948838.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 36910,
+      "sha256": "55f95387c9137dbffd668ed6db40f3e8911875bdc0d4ff04d863057d2f954fa4",
+      "album": "Sketch"
+    },
+    {
+      "appleMusicIds": [
+        1671948843
+      ],
+      "titles": [
+        "Kichijoji"
+      ],
+      "artists": [
+        "Lilas"
+      ],
+      "displayName": "Kichijoji - Lilas",
+      "path": "am-lyrics/Lilas - Kichijoji - 1671948843.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 38582,
+      "sha256": "ca71d7d8231eeb9956d1852a16962b51db2b1081041b775f38ea820916c17783",
+      "album": "Sketch"
+    },
+    {
+      "appleMusicIds": [
+        1671948834
+      ],
+      "titles": [
+        "Midnight Talk"
+      ],
+      "artists": [
+        "Lilas"
+      ],
+      "displayName": "Midnight Talk - Lilas",
+      "path": "am-lyrics/Lilas - Midnight Talk - 1671948834.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 37450,
+      "sha256": "1e31de379020e0c3c8a6ee3eb6a29580f3860a07bdb3b276d7a6ff117f4a100e",
+      "album": "Sketch"
+    },
+    {
+      "appleMusicIds": [
+        1857886416
+      ],
+      "titles": [
+        "In Bloom"
+      ],
+      "artists": [
+        "Lilas"
+      ],
+      "displayName": "In Bloom - Lilas",
+      "path": "am-lyrics/Lilas - In Bloom - 1857886416.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 26736,
+      "sha256": "0a0e626be17e8bd51ce31295734f741a43e0f453041aeff0d16318c81a6c1814",
+      "album": "Laugh"
+    },
+    {
+      "appleMusicIds": [
+        1671948401
+      ],
+      "titles": [
+        "Answer"
+      ],
+      "artists": [
+        "Lilas"
+      ],
+      "displayName": "Answer - Lilas",
+      "path": "am-lyrics/Lilas - Answer - 1671948401.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 49095,
+      "sha256": "c7915928e64c77b07302d10bebc937a9999f040fa775e1d0c9a96bed2820a5f8",
+      "album": "Sketch"
+    },
+    {
+      "appleMusicIds": [
+        1538281931
+      ],
+      "titles": [
+        "Dear My Boo"
+      ],
+      "artists": [
+        "MIREI",
+        "當山 みれい"
+      ],
+      "displayName": "Dear My Boo - MIREI",
+      "path": "am-lyrics/MIREI - Dear My Boo - 1538281931.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 60280,
+      "sha256": "13d15dc6e13dd5cc903f48993fb094d1f947b35533bf67fbf42980c07caa09ab",
+      "album": "Dear My Boo - EP"
+    },
+    {
+      "appleMusicIds": [
+        1537764972
+      ],
+      "titles": [
+        "P.S. Toushindai No Love Song"
+      ],
+      "artists": [
+        "MIREI"
+      ],
+      "displayName": "P.S. Toushindai No Love Song - MIREI",
+      "path": "am-lyrics/MIREI - P.S. Toushindai No Love Song - 1537764972.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 74218,
+      "sha256": "03ac9fbe1941e49d1fdcfefe327f2b67904ff19e609afcbeff9f50954eda3afb",
+      "album": "P.S. Toushindai No Love Song - Single"
+    },
+    {
+      "appleMusicIds": [
+        1472727605,
+        1518522045
+      ],
+      "titles": [
+        "Is There Still Anything That Love Can Do?"
+      ],
+      "artists": [
+        "RADWIMPS"
+      ],
+      "displayName": "Is There Still Anything That Love Can Do? - RADWIMPS",
+      "path": "am-lyrics/RADWIMPS - Is There Still Anything That Love Can Do、 - 1472727605.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 34781,
+      "sha256": "9acf55ef2c142471fceb76ec4cd849eb90960c60793224cc0b204ab6af525e25",
+      "album": "Weathering with You"
+    },
+    {
+      "appleMusicIds": [
+        1651284059,
+        1651183711
+      ],
+      "titles": [
+        "Suzume (feat. Toaka)"
+      ],
+      "artists": [
+        "RADWIMPS"
+      ],
+      "displayName": "Suzume (feat. Toaka) - RADWIMPS",
+      "path": "am-lyrics/RADWIMPS - Suzume (feat. Toaka) - 1651284059.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 28224,
+      "sha256": "7cd6954c04fc5890b89636958eddbae97ea50d72727969947702f5ae1e521770",
+      "album": "Suzume (Motion Picture Soundtrack)"
+    },
+    {
+      "appleMusicIds": [
+        1485833906
+      ],
+      "titles": [
+        "Grand Escape (feat. Toko Miura)"
+      ],
+      "artists": [
+        "RADWIMPS"
+      ],
+      "displayName": "Grand Escape (feat. Toko Miura) - RADWIMPS",
+      "path": "am-lyrics/RADWIMPS - Grand Escape (feat. Toko Miura) - 1485833906.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 56905,
+      "sha256": "1a755e084f6649a723fd7d873d59f3690793ec74cc6f0ee3eed174ece02a184a",
+      "album": "Weathering With You (Complete Version) - EP"
+    },
+    {
+      "appleMusicIds": [
+        1472727596,
+        1518521794
+      ],
+      "titles": [
+        "Grand Escape (Movie Edit) [feat. Toko Miura]"
+      ],
+      "artists": [
+        "RADWIMPS"
+      ],
+      "displayName": "Grand Escape (Movie Edit) [feat. Toko Miura] - RADWIMPS",
+      "path": "am-lyrics/RADWIMPS - Grand Escape (Movie Edit) [feat. Toko Miura] - 1472727596.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 30799,
+      "sha256": "56dd6c3444a22a9c441bbc45cc6e7d2580ee346b3ed47d1eb2661eb4e8270b78",
+      "album": "Weathering with You"
+    },
+    {
+      "appleMusicIds": [
+        1485833908
+      ],
+      "titles": [
+        "Is There Still Anything That Love Can Do?"
+      ],
+      "artists": [
+        "RADWIMPS"
+      ],
+      "displayName": "Is There Still Anything That Love Can Do? - RADWIMPS",
+      "path": "am-lyrics/RADWIMPS - Is There Still Anything That Love Can Do、 - 1485833908.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 34842,
+      "sha256": "547a52b6edf13f12785ba2e865cd81c5296f1ae6cf826a29e07f1dc9bbefee6d",
+      "album": "Weathering With You (Complete Version) - EP"
+    },
+    {
+      "appleMusicIds": [
+        1434005783,
+        1518516786
+      ],
+      "titles": [
+        "Zenzenzense - Movie Ver."
+      ],
+      "artists": [
+        "RADWIMPS"
+      ],
+      "displayName": "Zenzenzense - Movie Ver. - RADWIMPS",
+      "path": "am-lyrics/RADWIMPS - Zenzenzense - Movie Ver - 1434005783.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 53389,
+      "sha256": "e8f9ddbcdcb2b6ed275000d806681befb82c730c08cd632126a39d7955bbb1c7",
+      "album": "Your Name."
+    },
+    {
+      "appleMusicIds": [
+        1434005924,
+        1518516805
+      ],
+      "titles": [
+        "Sparkle - Movie Ver."
+      ],
+      "artists": [
+        "RADWIMPS"
+      ],
+      "displayName": "Sparkle - Movie Ver. - RADWIMPS",
+      "path": "am-lyrics/RADWIMPS - Sparkle - Movie Ver - 1434005924.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 42562,
+      "sha256": "168e75b2eca45b2cf48c93ed215af54e5a3752275d60aafa31d5c8914933824b",
+      "album": "Your Name."
+    },
+    {
+      "appleMusicIds": [
+        1651284061,
+        1651183712
+      ],
+      "titles": [
+        "Tamaki"
+      ],
+      "artists": [
+        "RADWIMPS"
+      ],
+      "displayName": "Tamaki - RADWIMPS",
+      "path": "am-lyrics/RADWIMPS - Tamaki - 1651284061.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 46848,
+      "sha256": "b40bd0398cbb2db279fe3139befa506e3ce8842644baf6d179301099b2c9a73a",
+      "album": "Suzume (Motion Picture Soundtrack)"
+    },
+    {
+      "appleMusicIds": [
+        1647112151,
+        1646939428
+      ],
+      "titles": [
+        "Suzume (feat. Toaka)"
+      ],
+      "artists": [
+        "RADWIMPS"
+      ],
+      "displayName": "Suzume (feat. Toaka) - RADWIMPS",
+      "path": "am-lyrics/RADWIMPS - Suzume (feat. Toaka) - 1647112151.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 28171,
+      "sha256": "0b07f6a5409c3c491b04a8465d6afb3dbde36784fd9cc860313ceacc5fa3bafe",
+      "album": "Suzume (feat. Toaka) - Single"
+    },
+    {
+      "appleMusicIds": [
+        1487534131
+      ],
+      "titles": [
+        "Aiodoru feat.217"
+      ],
+      "artists": [
+        "Manaco"
+      ],
+      "displayName": "Aiodoru feat.217 - Manaco",
+      "path": "am-lyrics/Manaco - Aiodoru feat.217 - 1487534131.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 46418,
+      "sha256": "99dd88f0b44909861b9b987a3365313bfef5d46c255b08b52edefc3ae76bb461",
+      "album": "On Blue"
+    },
+    {
+      "appleMusicIds": [
+        1568447034
+      ],
+      "titles": [
+        "Zutto Zutto Zutto"
+      ],
+      "artists": [
+        "Ryokuoushoku Shakai"
+      ],
+      "displayName": "Zutto Zutto Zutto - Ryokuoushoku Shakai",
+      "path": "am-lyrics/Ryokuoushoku Shakai - Zutto Zutto Zutto - 1568447034.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 58257,
+      "sha256": "f84c88ae85d2763178f66e53ee00debe13f73c8e1bd1ad94e6107cd67e7d3841",
+      "album": "Zutto Zutto Zutto - Single"
+    },
+    {
+      "appleMusicIds": [
+        1597080847
+      ],
+      "titles": [
+        "Kamone (feat. Natsumi)"
+      ],
+      "artists": [
+        "JUVENILE"
+      ],
+      "displayName": "Kamone (feat. Natsumi) - JUVENILE",
+      "path": "am-lyrics/JUVENILE - Kamone (feat. Natsumi) - 1597080847.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 51790,
+      "sha256": "b4fcd2be5e194ae59f0fd42fc672f75beebca0e7e55935919944c3a3cf0e7998",
+      "album": "Interweave 02"
+    },
+    {
+      "appleMusicIds": [
+        1677276654
+      ],
+      "titles": [
+        "Hanagumori"
+      ],
+      "artists": [
+        "CHIAKI SATO"
+      ],
+      "displayName": "Hanagumori - CHIAKI SATO",
+      "path": "am-lyrics/CHIAKI SATO - Hanagumori - 1677276654.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 50530,
+      "sha256": "fabf85e1734bcb909ed98c72fb83c9c059920f8b6ec7ee75603454ef39d5d735",
+      "album": "Hanagumori - Single"
+    },
+    {
+      "appleMusicIds": [
+        1664696515
+      ],
+      "titles": [
+        "Time Machine"
+      ],
+      "artists": [
+        "CHIAKI SATO"
+      ],
+      "displayName": "Time Machine - CHIAKI SATO",
+      "path": "am-lyrics/CHIAKI SATO - Time Machine - 1664696515.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 49530,
+      "sha256": "f2917f9eaf23ba1714c3619e01df7b856bf9a32501fc9d372ca798dd4c362faa",
+      "album": "TIME LEAP - EP"
+    },
+    {
+      "appleMusicIds": [
+        1122773680,
+        1122778616
+      ],
+      "titles": [
+        "Viva La Vida"
+      ],
+      "artists": [
+        "Coldplay"
+      ],
+      "displayName": "Viva La Vida - Coldplay",
+      "path": "am-lyrics/Coldplay - Viva La Vida - 1122773680.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 26068,
+      "sha256": "60f05ea61dbe2de4396f5bd062b653c6d500caf029308216377bef9f42303d0c",
+      "album": "Viva La Vida or Death and All His Friends"
+    },
+    {
+      "appleMusicIds": [
+        1472495589,
+        1538743560,
+        1547577419
+      ],
+      "titles": [
+        "All I Need"
+      ],
+      "artists": [
+        "Michael Schulte"
+      ],
+      "displayName": "All I Need - Michael Schulte",
+      "path": "am-lyrics/Michael Schulte - All I Need - 1472495589.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 35364,
+      "sha256": "8fccb02f55d2d7bbdec8768d672c77ea046b36abfa350575d13fb023def5c2e0",
+      "album": "Highs & Lows"
+    },
+    {
+      "appleMusicIds": [
+        1555187732,
+        1555184196
+      ],
+      "titles": [
+        "Just the Same"
+      ],
+      "artists": [
+        "Charlotte Lawrence"
+      ],
+      "displayName": "Just the Same - Charlotte Lawrence",
+      "path": "am-lyrics/Charlotte Lawrence - Just the Same - 1555187732.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 29946,
+      "sha256": "ce74d73b25eaf18c25a48035ca6ca5c638e107b4f702675221ada0389962a6b7",
+      "album": "Just the Same - Single"
+    },
+    {
+      "appleMusicIds": [
+        1540793097,
+        1541001553
+      ],
+      "titles": [
+        "I Really Want to Stay At Your House"
+      ],
+      "artists": [
+        "Rosa Walton & Hallie Coggins",
+        "Rosa Walton",
+        "Hallie Coggins"
+      ],
+      "displayName": "I Really Want to Stay At Your House - Rosa Walton & Hallie Coggins",
+      "path": "am-lyrics/Rosa Walton & Hallie Coggins - I Really Want to Stay At Your House - 1540793097.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 31699,
+      "sha256": "ab17cdfc8f6560fa66a8ecbbe1ebf43c6b648b7e4e472982d89269e9ccaf2e5d",
+      "album": "Cyberpunk : Edgerunners Soundtrack Vol.1 (Ep1+2)"
+    },
+    {
+      "appleMusicIds": [
+        1505498792,
+        1748185866
+      ],
+      "titles": [
+        "Shinunoga E-Wa"
+      ],
+      "artists": [
+        "Fujii Kaze"
+      ],
+      "displayName": "Shinunoga E-Wa - Fujii Kaze",
+      "path": "am-lyrics/Fujii Kaze - Shinunoga E-Wa - 1505498792.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 31812,
+      "sha256": "66be2be64a889dd8655295f7e59f0039c72b6e6083145bb393b9ec6ac08b16e9",
+      "album": "HELP EVER HURT NEVER"
+    },
+    {
+      "appleMusicIds": [
+        1841791887
+      ],
+      "titles": [
+        "历历万乡"
+      ],
+      "artists": [
+        "Chen Li"
+      ],
+      "displayName": "历历万乡 - Chen Li",
+      "path": "am-lyrics/Chen Li - 历历万乡 - 1841791887.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 40311,
+      "sha256": "0d3a5748cb02bf661b59c88629f7551e428ce2c6a74bea762cefed3b35a530c5",
+      "album": "十年自选"
+    },
+    {
+      "appleMusicIds": [
+        1661512334
+      ],
+      "titles": [
+        "^^"
+      ],
+      "artists": [
+        "MIREI"
+      ],
+      "displayName": "^^ - MIREI",
+      "path": "am-lyrics/MIREI - ^^ - 1661512334.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 58196,
+      "sha256": "4c2d10801903879726d14da81de0767bf347080176b67fb4051cb0e49614a9e2",
+      "album": "^^ - Single"
+    },
+    {
+      "appleMusicIds": [
+        1536261607
+      ],
+      "titles": [
+        "Mr. \"Broken Heart\""
+      ],
+      "artists": [
+        "YOUYA"
+      ],
+      "displayName": "Mr. \"Broken Heart\" - YOUYA",
+      "path": "am-lyrics/YOUYA - Mr. 、Broken Heart、 - 1536261607.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 35166,
+      "sha256": "484cc1ee7715d86ae9c0f77e56041cec05276e23af20b1482b1cdcea0f849b63",
+      "album": "I AM ME"
+    },
+    {
+      "appleMusicIds": [
+        1834473567
+      ],
+      "titles": [
+        "Revenge"
+      ],
+      "artists": [
+        "CaptainSparklez & TryHardNinja"
+      ],
+      "displayName": "Revenge - CaptainSparklez & TryHardNinja",
+      "path": "am-lyrics/CaptainSparklez & TryHardNinja - Revenge - 1834473567.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 38086,
+      "sha256": "5b46eb76160813e64c193764153c0ac8742bcb3ee96f2387cebb28af72c32b29",
+      "album": "Revenge - Single"
+    },
+    {
+      "appleMusicIds": [
+        1615315275
+      ],
+      "titles": [
+        "Fallen Kingdom"
+      ],
+      "artists": [
+        "CaptainSparklez & TryHardNinja"
+      ],
+      "displayName": "Fallen Kingdom - CaptainSparklez & TryHardNinja",
+      "path": "am-lyrics/CaptainSparklez & TryHardNinja - Fallen Kingdom - 1615315275.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 24598,
+      "sha256": "ce780d7367ecb995f1f3faad445d09e8e519c5117a01d227e1d405d7293ce72b",
+      "album": "Fallen Kingdom - Single"
+    },
+    {
+      "appleMusicIds": [
+        1428083880
+      ],
+      "titles": [
+        "Byoushinwo Kamu"
+      ],
+      "artists": [
+        "ZUTOMAYO"
+      ],
+      "displayName": "Byoushinwo Kamu - ZUTOMAYO",
+      "path": "am-lyrics/ZUTOMAYO - Byoushinwo Kamu - 1428083880.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 30808,
+      "sha256": "d809eb57fe79292530cc2a565fc13655317d99ceb69371075ca99d67f48ccbef",
+      "album": "Byoushinwo Kamu - Single"
+    },
+    {
+      "appleMusicIds": [
+        1628728907
+      ],
+      "titles": [
+        "isahini"
+      ],
+      "artists": [
+        "LÜCY"
+      ],
+      "displayName": "isahini - LÜCY",
+      "path": "am-lyrics/LÜCY - isahini - 1628728907.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 48920,
+      "sha256": "e55840409a0fb70785e7304e559b116359fee1ff9e1e5e57cafb5325c104324a",
+      "album": "LÜCY"
+    },
+    {
+      "appleMusicIds": [
+        1440889785
+      ],
+      "titles": [
+        "Apologize"
+      ],
+      "artists": [
+        "OneRepublic"
+      ],
+      "displayName": "Apologize - OneRepublic",
+      "path": "am-lyrics/OneRepublic - Apologize - 1440889785.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 16480,
+      "sha256": "0106c60222c774a2a49147a3fa06852f803afce7b45cffe6fa375bc4bf0ecd73",
+      "album": "Dreaming Out Loud"
+    },
+    {
+      "appleMusicIds": [
+        635770202
+      ],
+      "titles": [
+        "Hotel California"
+      ],
+      "artists": [
+        "Eagles"
+      ],
+      "displayName": "Hotel California - Eagles",
+      "path": "am-lyrics/Eagles - Hotel California - 635770202.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 26907,
+      "sha256": "992e4f1873ddce4fb4872fa2673a422720878193a39357c830c666802d6de3c0",
+      "album": "Hotel California"
+    },
+    {
+      "appleMusicIds": [
+        1503322249
+      ],
+      "titles": [
+        "Take Me Hand"
+      ],
+      "artists": [
+        "Cécile Corbel",
+        "DAISHI DANCE"
+      ],
+      "displayName": "Take Me Hand - Cécile Corbel",
+      "path": "am-lyrics/Cécile Corbel - Take Me Hand - 1503322249.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 23161,
+      "sha256": "61163cd95e9009472ebfd50696391b2505fd8650392f655a3d7e1c1282e09250",
+      "album": "Take Me Hand"
+    },
+    {
+      "appleMusicIds": [
+        1892123257
+      ],
+      "titles": [
+        "Play with Fire (feat. Yacht Money)"
+      ],
+      "artists": [
+        "Sam Tinnesz"
+      ],
+      "displayName": "Play with Fire (feat. Yacht Money) - Sam Tinnesz",
+      "path": "am-lyrics/Sam Tinnesz - Play with Fire (feat. Yacht Money) - 1892123257.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 19667,
+      "sha256": "d5d47edd9c6d19bb663cb8fd52092c71e150ec88f2cffa20df3fc25c22107e09",
+      "album": "Play with Fire (feat. Yacht Money) - Single"
+    },
+    {
+      "appleMusicIds": [
+        6831510081
+      ],
+      "titles": [
+        "KILLA"
+      ],
+      "artists": [
+        "YOASOBI"
+      ],
+      "displayName": "KILLA - YOASOBI",
+      "path": "am-lyrics/YOASOBI - KILLA - 6831510081.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 67241,
+      "sha256": "c4192755be6bc85a2262d974762f9053a1cfbf00e32d8bfb59a3c60d16de284d",
+      "album": "KILLA - Single"
+    },
+    {
+      "appleMusicIds": [
+        1612464701
+      ],
+      "titles": [
+        "Mada Asahaka (feat. WANUKA)"
+      ],
+      "artists": [
+        "Biteki Keikaku"
+      ],
+      "displayName": "Mada Asahaka (feat. WANUKA) - Biteki Keikaku",
+      "path": "am-lyrics/Biteki Keikaku - Mada Asahaka (feat. WANUKA) - 1612464701.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 45749,
+      "sha256": "20526e1a515a8702bb1b761676c42533f659a28f79facc034e08aea6ba2e7236",
+      "album": "BITEKI"
+    },
+    {
+      "appleMusicIds": [
+        6827268685
+      ],
+      "titles": [
+        "Cherry Candy"
+      ],
+      "artists": [
+        "Lunak"
+      ],
+      "displayName": "Cherry Candy - Lunak",
+      "path": "am-lyrics/Lunak - Cherry Candy - 6827268685.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 16519,
+      "sha256": "752f3fff640a2a662dbf1e453664007573b7c497a951914363ec8b163da10c92",
+      "album": "Cherry Candy - Single"
+    },
+    {
+      "appleMusicIds": [
+        1615585008
+      ],
+      "titles": [
+        "As It Was"
+      ],
+      "artists": [
+        "Harry Styles"
+      ],
+      "displayName": "As It Was - Harry Styles",
+      "path": "am-lyrics/Harry Styles - As It Was - 1615585008.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 17559,
+      "sha256": "d9c287f54ebcdb7ec72a4d0af0b59fcdd1efb267b8dd07c6b6371540bf6dd512",
+      "album": "Harry's House"
+    },
+    {
+      "appleMusicIds": [
+        6832523356,
+        6832518117,
+        6832522242,
+        6832522628,
+        6832522502
+      ],
+      "titles": [
+        "Ex Nihilo"
+      ],
+      "artists": [
+        "MIREI",
+        "HOYO-MiX",
+        "當山 みれい",
+        "当山真玲",
+        "當山みれい",
+        "当山美玲"
+      ],
+      "displayName": "Ex Nihilo - MIREI",
+      "path": "am-lyrics/MIREI - Ex Nihilo - 6832523356.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 25827,
+      "sha256": "8210e6203daab15346127803ed2d1ca06af4cd6302434fdc6e74b311c15e44c8",
+      "album": "Honkai: Star Rail - Let There Be Laughter (Part 3) [Original Game Soundtrack]"
+    },
+    {
+      "appleMusicIds": [
+        1808886161
+      ],
+      "titles": [
+        "Havana"
+      ],
+      "artists": [
+        "J.Fla"
+      ],
+      "displayName": "Havana - J.Fla",
+      "path": "am-lyrics/J.Fla - Havana - 1808886161.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 19693,
+      "sha256": "f8ff113f7fea9007c8873c5e918c35ceb5d4e39cb884784ecc189ec28770b425",
+      "album": "Havana - Single"
+    },
+    {
+      "appleMusicIds": [
+        6832922819
+      ],
+      "titles": [
+        "烂奇迹(不小心惹了上帝)"
+      ],
+      "artists": [
+        "杨羊烊."
+      ],
+      "displayName": "烂奇迹(不小心惹了上帝) - 杨羊烊.",
+      "path": "am-lyrics/杨羊烊 - 烂奇迹(不小心惹了上帝) - 6832922819.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 62729,
+      "sha256": "494c72f39b2c4c2e8ac99eda3c34cba3b0fe4f97a076f4e1bbc2675bf4556ea0",
+      "album": "烂奇迹(不小心惹了上帝)"
+    },
+    {
+      "appleMusicIds": [
+        1617910506
+      ],
+      "titles": [
+        "Sharks"
+      ],
+      "artists": [
+        "Imagine Dragons"
+      ],
+      "displayName": "Sharks - Imagine Dragons",
+      "path": "am-lyrics/Imagine Dragons - Sharks - 1617910506.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 33738,
+      "sha256": "89cf9d847d6fc92f3670effcf546354438b25a48f19bfce42bec94cba4c4b74c",
+      "album": "Mercury - Acts 1 & 2"
+    },
+    {
+      "appleMusicIds": [
+        1699560732
+      ],
+      "titles": [
+        "出山"
+      ],
+      "artists": [
+        "Huazhou & 王胜娚"
+      ],
+      "displayName": "出山 - Huazhou & 王胜娚",
+      "path": "am-lyrics/Huazhou & 王胜娚 - 出山 - 1699560732.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 43454,
+      "sha256": "d1a4ab1c855727676f13a60cec1835c7221805c2aaddc19f6e57a70e828c6b05",
+      "album": "出山 - Single"
+    },
+    {
+      "appleMusicIds": [
+        1193701440
+      ],
+      "titles": [
+        "New Man"
+      ],
+      "artists": [
+        "Ed Sheeran"
+      ],
+      "displayName": "New Man - Ed Sheeran",
+      "path": "am-lyrics/Ed Sheeran - New Man - 1193701440.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 47631,
+      "sha256": "0540508eb2be4af50d2c6f80a558f4d7869c3a884713e90a355fdfd849df02d9",
+      "album": "÷ (Deluxe)"
+    },
+    {
+      "appleMusicIds": [
+        1471491978
+      ],
+      "titles": [
+        "Costa Rica"
+      ],
+      "artists": [
+        "Benjamin Ingrosso"
+      ],
+      "displayName": "Costa Rica - Benjamin Ingrosso",
+      "path": "am-lyrics/Benjamin Ingrosso - Costa Rica - 1471491978.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 33401,
+      "sha256": "84fad2e77d2cf8925a078265c90957d4c045eaf230bdb2aecb8ee1588996fe6d",
+      "album": "Costa Rica - Single"
+    },
+    {
+      "appleMusicIds": [
+        1770671793
+      ],
+      "titles": [
+        "Come Back For You (feat. Matluck)"
+      ],
+      "artists": [
+        "Elephante"
+      ],
+      "displayName": "Come Back For You (feat. Matluck) - Elephante",
+      "path": "am-lyrics/Elephante - Come Back For You (feat. Matluck) - 1770671793.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 29431,
+      "sha256": "082848910e73357bb34c3581ec1e9df290cfa226441ef6edc0cc4905c2f68e9d",
+      "album": "Glass Mansion"
+    },
+    {
+      "appleMusicIds": [
+        1690015442
+      ],
+      "titles": [
+        "SENKOUHANABI (feat. LILAS IKUTA)"
+      ],
+      "artists": [
+        "CHIAKI SATO"
+      ],
+      "displayName": "SENKOUHANABI (feat. LILAS IKUTA) - CHIAKI SATO",
+      "path": "am-lyrics/CHIAKI SATO - SENKOUHANABI (feat. LILAS IKUTA) - 1690015442.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 36063,
+      "sha256": "f255cda7183d9984d55340b30f7decb69cf2e16012ee1b492d7b5ce1bce607b5",
+      "album": "SENKOUHANABI (feat. LILAS IKUTA) - Single"
+    },
+    {
+      "appleMusicIds": [
+        1491411574
+      ],
+      "titles": [
+        "Lonely in Tokyo"
+      ],
+      "artists": [
+        "MIREI"
+      ],
+      "displayName": "Lonely in Tokyo - MIREI",
+      "path": "am-lyrics/MIREI - Lonely in Tokyo - 1491411574.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 34233,
+      "sha256": "879ed5ab7520e732e9d25da229cbc3b19890e248ab8405dcdf121538dd313ea5",
+      "album": "Take Me Away"
+    },
+    {
+      "appleMusicIds": [
+        1456989944
+      ],
+      "titles": [
+        "Yellow"
+      ],
+      "artists": [
+        "YOH KAMIYAMA"
+      ],
+      "displayName": "Yellow - YOH KAMIYAMA",
+      "path": "am-lyrics/YOH KAMIYAMA - Yellow - 1456989944.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 50760,
+      "sha256": "94c43615a27678b4c38b54b25060184ec842bd2a0c83af2087040c579e07088f",
+      "album": "Shiawase Na Otona"
+    },
+    {
+      "appleMusicIds": [
+        1618070119
+      ],
+      "titles": [
+        "Seventeen"
+      ],
+      "artists": [
+        "YOH KAMIYAMA"
+      ],
+      "displayName": "Seventeen - YOH KAMIYAMA",
+      "path": "am-lyrics/YOH KAMIYAMA - Seventeen - 1618070119.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 44092,
+      "sha256": "80fb1b73d446034c0b36ef099fd60f6b608c7a0bde9e83cfb191abe24ef53015",
+      "album": "CLOSET"
+    },
+    {
+      "appleMusicIds": [
+        1618070133
+      ],
+      "titles": [
+        "CUT (CLOSET version)"
+      ],
+      "artists": [
+        "YOH KAMIYAMA"
+      ],
+      "displayName": "CUT (CLOSET version) - YOH KAMIYAMA",
+      "path": "am-lyrics/YOH KAMIYAMA - CUT (CLOSET version) - 1618070133.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 45471,
+      "sha256": "9bc08f9e21f575502b31b945496e8a87b0f26a1ff7c823f9dea1131e9ae06449",
+      "album": "CLOSET"
+    },
+    {
+      "appleMusicIds": [
+        1618070118
+      ],
+      "titles": [
+        "YELLOW (CLOSET version)"
+      ],
+      "artists": [
+        "YOH KAMIYAMA"
+      ],
+      "displayName": "YELLOW (CLOSET version) - YOH KAMIYAMA",
+      "path": "am-lyrics/YOH KAMIYAMA - YELLOW (CLOSET version) - 1618070118.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 49117,
+      "sha256": "d5ecf3676e3fe1fca57a5e1ad4f2940c6c5875c1a82429ab837b18bbe9e45357",
+      "album": "CLOSET"
+    },
+    {
+      "appleMusicIds": [
+        1618070321
+      ],
+      "titles": [
+        "Laundry"
+      ],
+      "artists": [
+        "YOH KAMIYAMA"
+      ],
+      "displayName": "Laundry - YOH KAMIYAMA",
+      "path": "am-lyrics/YOH KAMIYAMA - Laundry - 1618070321.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 52061,
+      "sha256": "1267aaa587975cc6fbc3fcba3ecdfc7f0dc1b4eb0def7d7f9474b172a97a15b2",
+      "album": "CLOSET"
+    },
+    {
+      "appleMusicIds": [
+        1618070121
+      ],
+      "titles": [
+        "Irokousui"
+      ],
+      "artists": [
+        "YOH KAMIYAMA"
+      ],
+      "displayName": "Irokousui - YOH KAMIYAMA",
+      "path": "am-lyrics/YOH KAMIYAMA - Irokousui - 1618070121.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 47860,
+      "sha256": "5a22f728f52412605baf5933b9dac91288ac3652eb78af7aef618d8591834f98",
+      "album": "CLOSET"
+    },
+    {
+      "appleMusicIds": [
+        1733110516
+      ],
+      "titles": [
+        "Time Machine (feat. Aren Park)"
+      ],
+      "artists": [
+        "mj apanay"
+      ],
+      "displayName": "Time Machine (feat. Aren Park) - mj apanay",
+      "path": "am-lyrics/mj apanay - Time Machine (feat. Aren Park) - 1733110516.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 17791,
+      "sha256": "f87d3b2b8147c9b2ad2530d1613f0de5b3fa09268b67749a648b1aa96c9f3026",
+      "album": "Seen 11:23 Pm - EP"
+    },
+    {
+      "appleMusicIds": [
+        6788330051
+      ],
+      "titles": [
+        "梦哑"
+      ],
+      "artists": [
+        "Renran"
+      ],
+      "displayName": "梦哑 - Renran",
+      "path": "am-lyrics/Renran - 梦哑 - 6788330051.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 36856,
+      "sha256": "57690fa6b9eea96ec9f8010a5a7a1bce03d701c87dc2182d92d8a83110f218e7",
+      "album": "梦哑 - Single"
+    },
+    {
+      "appleMusicIds": [
+        6810372452
+      ],
+      "titles": [
+        "梦哑 (说唱版)"
+      ],
+      "artists": [
+        "Renran & 刘兆宇",
+        "Renran",
+        "刘兆宇"
+      ],
+      "displayName": "梦哑 (说唱版) - Renran & 刘兆宇",
+      "path": "am-lyrics/Renran & 刘兆宇 - 梦哑 (说唱版) - 6810372452.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 64676,
+      "sha256": "ab94b6828dc977417e53b6032718e3f723c30b91b1a84e26b644b262ec0e6e5c",
+      "album": "梦哑 (说唱版) - Single"
+    },
+    {
+      "appleMusicIds": [
+        1691044822
+      ],
+      "titles": [
+        "我们的歌"
+      ],
+      "artists": [
+        "王力宏"
+      ],
+      "displayName": "我们的歌 - 王力宏",
+      "path": "am-lyrics/王力宏 - 我们的歌 - 1691044822.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 49166,
+      "sha256": "cc987647b681adcc30daca6bb09dddb93e58545bfdb8210661e28827992e5c96",
+      "album": "大馬Music Man 紀念精選輯"
+    },
+    {
+      "appleMusicIds": [
+        1605552326
+      ],
+      "titles": [
+        "Doushite (feat. Emi Noda)"
+      ],
+      "artists": [
+        "Toya Takase"
+      ],
+      "displayName": "Doushite (feat. Emi Noda) - Toya Takase",
+      "path": "am-lyrics/Toya Takase - Doushite (feat. Emi Noda) - 1605552326.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 38004,
+      "sha256": "f92873a07c37d87314cee1a6f8f199f97b71a1993605485c0e4502e448ecc50d",
+      "album": "The 1st of the 13th Month - EP"
+    },
+    {
+      "appleMusicIds": [
+        1543710010
+      ],
+      "titles": [
+        "Nimensei Star Light"
+      ],
+      "artists": [
+        "shimamo"
+      ],
+      "displayName": "Nimensei Star Light - shimamo",
+      "path": "am-lyrics/shimamo - Nimensei Star Light - 1543710010.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 40022,
+      "sha256": "da14a67d1774c63d58a642db7bd940e41d2633bcc66ebae8d9305aea13e74e89",
+      "album": "Nimensei Star Light - Single"
+    },
+    {
+      "appleMusicIds": [
+        1822731824
+      ],
+      "titles": [
+        "stars we chase"
+      ],
+      "artists": [
+        "Mia Taylor (CV: Shu Uchida)"
+      ],
+      "displayName": "stars we chase - Mia Taylor (CV: Shu Uchida)",
+      "path": "am-lyrics/Mia Taylor (CV、 Shu Uchida) - stars we chase - 1822731824.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 27511,
+      "sha256": "77105bc92d352dd6bcfe4374acebac3f55946775cc90fa8b9dd8cde04e685ad5",
+      "album": "Eutopia / EMOTION / stars we chase [Shioriko Mifune Version] - EP"
+    },
+    {
+      "appleMusicIds": [
+        1536763396
+      ],
+      "titles": [
+        "Yoru Ni Ukabu"
+      ],
+      "artists": [
+        "Haruna"
+      ],
+      "displayName": "Yoru Ni Ukabu - Haruna",
+      "path": "am-lyrics/Haruna - Yoru Ni Ukabu - 1536763396.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 27201,
+      "sha256": "260478e4d406dff10bbf7123b6e3ef62d56ef8452ac5040191cef4b6f771d3f3",
+      "album": "Yoru Ni Ukabu - Single"
+    },
+    {
+      "appleMusicIds": [
+        1537806863
+      ],
+      "titles": [
+        "Fukashigi no KARTE"
+      ],
+      "artists": [
+        "Shoko Makinohara(CV:Inori Minase)",
+        "Mai Sakurajima(CV:Asami Seto)",
+        "Tomoe Koga(CV:Nao Toyama)",
+        "Rio Futaba(CV:Atsumi Tanezaki)",
+        "Nodoka Toyohama(CV:Maaya Uchida)",
+        "Kaede Azusagawa(CV:Yurika Kubo)"
+      ],
+      "displayName": "Fukashigi no KARTE - Shoko Makinohara(CV:Inori Minase)",
+      "path": "am-lyrics/Shoko Makinohara(CV、Inori Minase) - Fukashigi no KARTE - 1537806863.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 36725,
+      "sha256": "92dc9c4e9d44018308688113984858b9e80b9964fc6a9cd73d133cc9350ad710",
+      "album": "Seishunbutayarouhabunnygirlsenpainoyumewominai Fukashigi no KARTE"
+    },
+    {
+      "appleMusicIds": [
+        1715826481
+      ],
+      "titles": [
+        "Fukashigi no KARTE All Heroine Version",
+        "不可思議のカルテ (All Heroine Ver.)"
+      ],
+      "artists": [
+        "Shoko Makinohara(CV:Inori Minase)",
+        "桜島麻衣(CV:瀬戸麻沙美)",
+        "古賀朋絵(CV:東山奈央)",
+        "双葉理央(CV:種﨑敦美)",
+        "豊浜のどか(CV:内田真礼)",
+        "梓川かえで(CV:久保ユリカ)",
+        "梓川花楓(CV:久保ユリカ)",
+        "牧之原翔子(CV:水瀬いのり)"
+      ],
+      "displayName": "Fukashigi no KARTE All Heroine Version - Shoko Makinohara(CV:Inori Minase)",
+      "path": "am-lyrics/Shoko Makinohara(CV、Inori Minase) - Fukashigi no KARTE All Heroine Version - 1715826481.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 37859,
+      "sha256": "5796163b55b034d2a0792099a8f5aa53bd63395232ad07d885675fc5c7928536",
+      "album": "Fukashigi no KARTE All Heroine Version - Single"
+    },
+    {
+      "appleMusicIds": [
+        1453285529
+      ],
+      "titles": [
+        "The Moon and Sixpence"
+      ],
+      "artists": [
+        "Lucia"
+      ],
+      "displayName": "The Moon and Sixpence - Lucia",
+      "path": "am-lyrics/Lucia - The Moon and Sixpence - 1453285529.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 47704,
+      "sha256": "07ccf31a9e8e5d48f7b840710fde19e8f63fae896dd397d801b299a0431a9494",
+      "album": "Light & Shade Chapter 2"
+    },
+    {
+      "appleMusicIds": [
+        1449581370
+      ],
+      "titles": [
+        "Abu Dhabi"
+      ],
+      "artists": [
+        "MIKOLAS"
+      ],
+      "displayName": "Abu Dhabi - MIKOLAS",
+      "path": "am-lyrics/MIKOLAS - Abu Dhabi - 1449581370.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 28383,
+      "sha256": "a5f89399dfbb7a89fa5aa8422b3201ea76d94cfced30aff8e66652c9ebfc6a79",
+      "album": "Abu Dhabi - Single"
+    },
+    {
+      "appleMusicIds": [
+        1451473807
+      ],
+      "titles": [
+        "マイライフ"
+      ],
+      "artists": [
+        "CY8ER"
+      ],
+      "displayName": "マイライフ - CY8ER",
+      "path": "am-lyrics/CY8ER - マイライフ - 1451473807.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 54487,
+      "sha256": "fe3390df1a5434276764dc148b542d01ea5057e87daafdb84c607f38489be731",
+      "album": "デッドボーイ、デッドガール - EP"
+    },
+    {
+      "appleMusicIds": [
+        1687735013
+      ],
+      "titles": [
+        "Wasted (feat. Lil Uzi Vert)"
+      ],
+      "artists": [
+        "Juice WRLD"
+      ],
+      "displayName": "Wasted (feat. Lil Uzi Vert) - Juice WRLD",
+      "path": "am-lyrics/Juice WRLD - Wasted (feat. Lil Uzi Vert) - 1687735013.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 55523,
+      "sha256": "2ea5b88e8ca4d48f6917594108b6c41cd7be60b6b6299d0945c3d15177fbf995",
+      "album": "Goodbye & Good Riddance (5 Year Anniversary Edition) [Deluxe]"
+    },
+    {
+      "appleMusicIds": [
+        1551586021
+      ],
+      "titles": [
+        "Reset"
+      ],
+      "artists": [
+        "Taichi Mukai"
+      ],
+      "displayName": "Reset - Taichi Mukai",
+      "path": "am-lyrics/Taichi Mukai - Reset - 1551586021.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 50866,
+      "sha256": "c548b58c2022c254581c0a75351c0b72e64124d0031e5a1d37e87493ab32aa3f",
+      "album": "Reset - Single"
+    },
+    {
+      "appleMusicIds": [
+        1520198760
+      ],
+      "titles": [
+        "Probably"
+      ],
+      "artists": [
+        "YOASOBI"
+      ],
+      "displayName": "Probably - YOASOBI",
+      "path": "am-lyrics/YOASOBI - Probably - 1520198760.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 38687,
+      "sha256": "b170562f0a60df98a9490e65328e5b58d3d5f8f81171c04568db875983e3e594",
+      "album": "Probably - Single"
+    },
+    {
+      "appleMusicIds": [
+        1823924623
+      ],
+      "titles": [
+        "A Little Bird Told Me"
+      ],
+      "artists": [
+        "tayori"
+      ],
+      "displayName": "A Little Bird Told Me - tayori",
+      "path": "am-lyrics/tayori - A Little Bird Told Me - 1823924623.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 46986,
+      "sha256": "972d081440098cb57b855e2a4c9929c101cb41350de62409b52d17587e3c1873",
+      "album": "A Little Bird Told Me - Single"
+    },
+    {
+      "appleMusicIds": [
+        1538286503
+      ],
+      "titles": [
+        "パステルレイン",
+        "Pastel Rain"
+      ],
+      "artists": [
+        "三月のパンタシア",
+        "Sangatsu no Phantasia"
+      ],
+      "displayName": "パステルレイン - 三月のパンタシア",
+      "path": "am-lyrics/三月のパンタシア - パステルレイン - 1538286503.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 46838,
+      "sha256": "5ff036b0c4ec9239857be3973e22451a8e4373d1cc03f8f3a90468cddb3d5ef0",
+      "album": "ガールズブルー・ハッピーサッド"
+    },
+    {
+      "appleMusicIds": [
+        1581082845
+      ],
+      "titles": [
+        "追憶 (feat. nakotanmaru)",
+        "Tsuioku (feat. Nakotanmaru)"
+      ],
+      "artists": [
+        "PIKASONIC"
+      ],
+      "displayName": "追憶 (feat. nakotanmaru) - PIKASONIC",
+      "path": "am-lyrics/PIKASONIC - 追憶 (feat. nakotanmaru) - 1581082845.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 44303,
+      "sha256": "e9af501dfd28b243e4fbdf97ab5dffd1571ba9fd4b3323cc0c811c0e25eada7e",
+      "album": "追憶 (feat. nakotanmaru) - Single"
+    },
+    {
+      "appleMusicIds": [
+        1711222436
+      ],
+      "titles": [
+        "ライアーメイデン (feat. りぃふ)"
+      ],
+      "artists": [
+        "ヤバス"
+      ],
+      "displayName": "ライアーメイデン (feat. りぃふ) - ヤバス",
+      "path": "am-lyrics/ヤバス - ライアーメイデン (feat. りぃふ) - 1711222436.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 48557,
+      "sha256": "85db6bfaf4ec508a72c14a9eae5074f1e91aafcd0edae0463f010c2499acce9c",
+      "album": "ライアーメイデン (feat. りぃふ) - Single"
+    },
+    {
+      "appleMusicIds": [
+        1738079980,
+        1524594286,
+        1557534282
+      ],
+      "titles": [
+        "Seafloor"
+      ],
+      "artists": [
+        "夜韻-Yoin-",
+        "Yoin"
+      ],
+      "displayName": "Seafloor - 夜韻-Yoin-",
+      "path": "am-lyrics/夜韻-Yoin- - Seafloor - 1738079980.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 44452,
+      "sha256": "d7045aa539fdc78d368023961255558396ea2372786d8849454ff137146c3930",
+      "album": "TOKYO - VIRAL 2021 -"
+    },
+    {
+      "appleMusicIds": [
+        1633272436
+      ],
+      "titles": [
+        "Void"
+      ],
+      "artists": [
+        "DUSTCELL"
+      ],
+      "displayName": "Void - DUSTCELL",
+      "path": "am-lyrics/DUSTCELL - Void - 1633272436.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 51098,
+      "sha256": "7898fdb790f79910430040644afada097873be5e20777882e18c6ab013196d44",
+      "album": "Void - Single"
+    },
+    {
+      "appleMusicIds": [
+        6790796747
+      ],
+      "titles": [
+        "不可分割 (feat. Khusugtun)",
+        "Inalienable (feat. Khusugtun)"
+      ],
+      "artists": [
+        "나메위",
+        "Namewee",
+        "黃明志",
+        "黄明志"
+      ],
+      "displayName": "不可分割 (feat. Khusugtun) - 나메위",
+      "path": "am-lyrics/나메위 - 不可分割 (feat. Khusugtun) - 6790796747.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 48724,
+      "sha256": "7b5defcb219bd039f4047f6cad8c77aa09992b7e13b7b94e0bc34b9100af8666",
+      "album": "不可分割 (feat. Khusugtun) - Single"
+    },
+    {
+      "appleMusicIds": [
+        1606019187
+      ],
+      "titles": [
+        "We Don't Talk About Bruno"
+      ],
+      "artists": [
+        "Hu Wei Na",
+        "Yu Haiying",
+        "Liu Shi Chao",
+        "Chen Wuer",
+        "Zhang Shencheng",
+        "Jalane Hu",
+        "Huang Yanan",
+        "Encanto - Cast",
+        "刘世超",
+        "陈无二",
+        "胡维纳",
+        "劉世超",
+        "陳無二",
+        "胡維納",
+        "Neeko"
+      ],
+      "displayName": "We Don't Talk About Bruno - Hu Wei Na",
+      "path": "am-lyrics/Hu Wei Na - We Don't Talk About Bruno - 1606019187.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 70694,
+      "sha256": "e6ebbe3a374b13601fc2b1e77259832bfdf9d725085c6dc86aeeaa5aaa49b361",
+      "album": "魔法满屋 (电影原声带)"
+    },
+    {
+      "appleMusicIds": [
+        1537776643
+      ],
+      "titles": [
+        "大嫌い (feat. sanari)",
+        "Daikirai (feat. sanari)"
+      ],
+      "artists": [
+        "當山 みれい",
+        "MIREI"
+      ],
+      "displayName": "大嫌い (feat. sanari) - 當山 みれい",
+      "path": "am-lyrics/當山 みれい - 大嫌い (feat. sanari) - 1537776643.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 61897,
+      "sha256": "11f9e85961f3b1d7b2e3ac50dfaba42aef48bbd420fccb77c4f5ce874933ed7b",
+      "album": "大嫌い (feat. sanari) - Single"
+    },
+    {
+      "appleMusicIds": [
+        1684186213
+      ],
+      "titles": [
+        "Caffeine"
+      ],
+      "artists": [
+        "DUSTCELL"
+      ],
+      "displayName": "Caffeine - DUSTCELL",
+      "path": "am-lyrics/DUSTCELL - Caffeine - 1684186213.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 38447,
+      "sha256": "174fb8d849e763386d8ca690f5ac6983c6f2e2a16e9474114b11876945f35845",
+      "album": "Caffeine - Single"
+    },
+    {
+      "appleMusicIds": [
+        1697302916
+      ],
+      "titles": [
+        "GASSHOW",
+        "Gasshow"
+      ],
+      "artists": [
+        "illion"
+      ],
+      "displayName": "GASSHOW - illion",
+      "path": "am-lyrics/illion - GASSHOW - 1697302916.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 29776,
+      "sha256": "b3f22365b20557fcff732be87ca44c8893d407648265b933a7dfa8d0d4031ab0",
+      "album": "UBU"
+    },
+    {
+      "appleMusicIds": [
+        1458325835
+      ],
+      "titles": [
+        "BLUE SAPPHIRE"
+      ],
+      "artists": [
+        "登坂廣臣",
+        "HIROOMI TOSAKA"
+      ],
+      "displayName": "BLUE SAPPHIRE - 登坂廣臣",
+      "path": "am-lyrics/登坂廣臣 - BLUE SAPPHIRE - 1458325835.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 71791,
+      "sha256": "0c1a0a9a9519aff17b24f3667c3a07cb91d7bdf3897156d5a25b47163ef49737",
+      "album": "SUPERMOON - Single"
+    },
+    {
+      "appleMusicIds": [
+        1587649836
+      ],
+      "titles": [
+        "albino"
+      ],
+      "artists": [
+        "DUSTCELL"
+      ],
+      "displayName": "albino - DUSTCELL",
+      "path": "am-lyrics/DUSTCELL - albino - 1587649836.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 37911,
+      "sha256": "ec35793ccaec5b42751eaee656ee8268b511d8ef995943645ed9e711acb02564",
+      "album": "自白"
+    },
+    {
+      "appleMusicIds": [
+        1576807694
+      ],
+      "titles": [
+        "泡沫の夜",
+        "Utakata No Yoru"
+      ],
+      "artists": [
+        "nqrse"
+      ],
+      "displayName": "泡沫の夜 - nqrse",
+      "path": "am-lyrics/nqrse - 泡沫の夜 - 1576807694.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 52052,
+      "sha256": "58fe7dc9892d21f74ae36c4dfac27f46a7d6eb08ead2103483aa374b4f7a1b6e",
+      "album": "泡沫の夜 - Single"
+    },
+    {
+      "appleMusicIds": [
+        1466195961
+      ],
+      "titles": [
+        "BLUE SAPPHIRE ~劇場版「名探偵コナン 紺青の拳」ver.~"
+      ],
+      "artists": [
+        "HIROOMI TOSAKA"
+      ],
+      "displayName": "BLUE SAPPHIRE ~劇場版「名探偵コナン 紺青の拳」ver.~ - HIROOMI TOSAKA",
+      "path": "am-lyrics/HIROOMI TOSAKA - BLUE SAPPHIRE ~劇場版「名探偵コナン 紺青の拳」ver.~ - 1466195961.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 71864,
+      "sha256": "283b98e7b2106d3eb27ffe678f95af7102b2191c19d1c2918d1d51a316e66d94",
+      "album": "BLUE SAPPHIRE ~劇場版「名探偵コナン 紺青の拳」ver.~ - Single"
+    },
+    {
+      "appleMusicIds": [
+        597381025
+      ],
+      "titles": [
+        "最近還好嗎",
+        "最近还好吗"
+      ],
+      "artists": [
+        "S.H.E"
+      ],
+      "displayName": "最近還好嗎 - S.H.E",
+      "path": "am-lyrics/S.H.E - 最近還好嗎 - 597381025.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 45603,
+      "sha256": "ae0044caabc32908e07fedee24761b53f5753a2824748c3fe74e5b5b1dd5509d",
+      "album": "鬥牛要不要 (電視原聲帶)"
+    },
+    {
+      "appleMusicIds": [
+        1604111057
+      ],
+      "titles": [
+        "冬夏橙 (feat. 平葵)",
+        "Decid (Uous) [feat. Aoi Taira]"
+      ],
+      "artists": [
+        "堂村璃羽",
+        "Riu Domura"
+      ],
+      "displayName": "冬夏橙 (feat. 平葵) - 堂村璃羽",
+      "path": "am-lyrics/堂村璃羽 - 冬夏橙 (feat. 平葵) - 1604111057.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 61458,
+      "sha256": "83dada23c419a1690e2db80ff1eb5c33f79674af5d2adee37d360a90eda8a52a",
+      "album": "冬夏橙 (feat. 平葵) - Single"
+    },
+    {
+      "appleMusicIds": [
+        1584158554
+      ],
+      "titles": [
+        "夜撫でるメノウ",
+        "Yorunaderu Menou"
+      ],
+      "artists": [
+        "Ayase"
+      ],
+      "displayName": "夜撫でるメノウ - Ayase",
+      "path": "am-lyrics/Ayase - 夜撫でるメノウ - 1584158554.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 40579,
+      "sha256": "3b3bf4217597251fd30d4261b0344500c779aaa1d6a638d7b28a99093868d8ee",
+      "album": "夜撫でるメノウ / 幽霊東京 - Single"
+    },
+    {
+      "appleMusicIds": [
+        1865336949
+      ],
+      "titles": [
+        "橫豎撇點折",
+        "横竖撇点折"
+      ],
+      "artists": [
+        "米白zzz"
+      ],
+      "displayName": "橫豎撇點折 - 米白zzz",
+      "path": "am-lyrics/米白zzz - 橫豎撇點折 - 1865336949.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 44808,
+      "sha256": "e7266678ce0484f1aa29ea050b54738f7ff925fe9922a0bb85089040225ecd48",
+      "album": "嗶哩嗶哩拜年紀金曲回顧"
+    },
+    {
+      "appleMusicIds": [
+        1808886417
+      ],
+      "titles": [
+        "Eastside"
+      ],
+      "artists": [
+        "제이플라",
+        "J.Fla"
+      ],
+      "displayName": "Eastside - 제이플라",
+      "path": "am-lyrics/제이플라 - Eastside - 1808886417.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 28675,
+      "sha256": "dba6a2f8eba643b5d97989cd6cbf666163a21e767b90263b2ceb47a3eb8c2a3e",
+      "album": "Natural"
+    },
+    {
+      "appleMusicIds": [
+        1534552421,
+        1534557596
+      ],
+      "titles": [
+        "孤獨",
+        "Loneliness",
+        "孤独"
+      ],
+      "artists": [
+        "鄧紫棋",
+        "G.E.M.",
+        "邓紫棋",
+        "G.E.M.邓紫棋"
+      ],
+      "displayName": "孤獨 - 鄧紫棋",
+      "path": "am-lyrics/鄧紫棋 - 孤獨 - 1534552421.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 39352,
+      "sha256": "f31206cb06cef540f8a1ace6e37754f53613506e53a4b7c0857cd2fca9b8f124",
+      "album": "孤獨 - Single"
+    },
+    {
+      "appleMusicIds": [
+        1815571488,
+        1560371758
+      ],
+      "titles": [
+        "Thank U, Next"
+      ],
+      "artists": [
+        "제이플라",
+        "J.Fla"
+      ],
+      "displayName": "Thank U, Next - 제이플라",
+      "path": "am-lyrics/제이플라 - Thank U, Next - 1815571488.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 19795,
+      "sha256": "04b17fe12a1463b7fb2f65275f9181497a0e3e8504b68cf097e12b90b8470a88",
+      "album": "Thank U, Next - Single"
+    },
+    {
+      "appleMusicIds": [
+        1864812640,
+        1864842190
+      ],
+      "titles": [
+        "未竟之旅",
+        "Unfinished Journey"
+      ],
+      "artists": [
+        "鳴潮",
+        "Wuthering Waves",
+        "jkinss",
+        "Skywalker",
+        "鸣潮先约电台",
+        "鳴潮先約電台",
+        "명조: 워더링 웨이브"
+      ],
+      "displayName": "未竟之旅 - 鳴潮",
+      "path": "am-lyrics/鳴潮 - 未竟之旅 - 1864812640.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 19607,
+      "sha256": "e5c22c021ecf7431d8d52b45675e696a6e89e9fd192b4baddbb6174ae24e23ea",
+      "album": "冰原星炬(游戏《鸣潮》原声音乐)"
+    },
+    {
+      "appleMusicIds": [
+        6841922744
+      ],
+      "titles": [
+        "The New World"
+      ],
+      "artists": [
+        "Lilas Ikuta",
+        "Lilas",
+        "幾田りら"
+      ],
+      "displayName": "The New World - Lilas Ikuta",
+      "path": "am-lyrics/Lilas Ikuta - The New World - 6841922744.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 47720,
+      "sha256": "6407c7189d868a2d8d3d691ef3e0b745353512d52a36b06d33622ff07acd25fe",
+      "album": "The New World - Single"
+    },
+    {
+      "appleMusicIds": [
+        1874813114,
+        1874799709
+      ],
+      "titles": [
+        "远航星的告别",
+        "Voyaging Star's Farewell"
+      ],
+      "artists": [
+        "鳴潮",
+        "Wuthering Waves",
+        "jixwang",
+        "Tarokiki",
+        "Emi Evans",
+        "鸣潮先约电台",
+        "鳴潮先約電台",
+        "JixWang",
+        "명조: 워더링 웨이브"
+      ],
+      "displayName": "远航星的告别 - 鳴潮",
+      "path": "am-lyrics/鳴潮 - 远航星的告别 - 1874813114.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 19508,
+      "sha256": "5121b88e099b1c7713c9ce55f31bafbddd557e4f86765f903437fddaac158c9d",
+      "album": "星轨消逝之夜(游戏《鸣潮》原声音乐) - EP"
+    },
+    {
+      "appleMusicIds": [
+        1573392238
+      ],
+      "titles": [
+        "Everything's Alright"
+      ],
+      "artists": [
+        "澤田 かおり",
+        "Monster Siren Records",
+        "DJ OKAWARI",
+        "Kaori Sawada",
+        "塞壬唱片-MSR",
+        "泽田かおり"
+      ],
+      "displayName": "Everything's Alright - 澤田 かおり",
+      "path": "am-lyrics/澤田 かおり - Everything's Alright - 1573392238.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 39029,
+      "sha256": "013785fd470aa5d13e277cf2c7996d685c90531a7de327cd14a7e2c17afaaa55",
+      "album": "Everything's Alright"
+    },
+    {
+      "appleMusicIds": [
+        6835328458
+      ],
+      "titles": [
+        "unhappy"
+      ],
+      "artists": [
+        "s0rrow"
+      ],
+      "displayName": "unhappy - s0rrow",
+      "path": "am-lyrics/s0rrow - unhappy - 6835328458.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 12183,
+      "sha256": "d8a16d21369aedc27975e00a59f1aca38c74fd5a25e548b2ec1868d7b1d1b495",
+      "album": "unhappy - Single"
+    },
+    {
+      "appleMusicIds": [
+        6817316837,
+        6817314917
+      ],
+      "titles": [
+        "月声尽,心灯明",
+        "Moon's Voice Ends, Heart's Light Shines"
+      ],
+      "artists": [
+        "명조: 워더링 웨이브",
+        "Wuthering Waves",
+        "jixwang",
+        "Cassie Wei",
+        "鸣潮先约电台",
+        "鳴潮先約電台",
+        "JixWang",
+        "鳴潮"
+      ],
+      "displayName": "月声尽,心灯明 - 명조: 워더링 웨이브",
+      "path": "am-lyrics/명조、 워더링 웨이브 - 月声尽,心灯明 - 6817316837.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 44601,
+      "sha256": "a591ade18cb3575acb66cd10045fca9b60b4ce16178fe921bd0ec9994b22b879",
+      "album": "梦枢心相由心生(游戏《鸣潮》原声音乐)"
+    },
+    {
+      "appleMusicIds": [
+        6839938486
+      ],
+      "titles": [
+        "I'm home"
+      ],
+      "artists": [
+        "當山 みれい",
+        "MIREI"
+      ],
+      "displayName": "I'm home - 當山 みれい",
+      "path": "am-lyrics/當山 みれい - I'm home - 6839938486.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 50592,
+      "sha256": "45f0372a224053b00184cdec1d3bfa95a31c616d4e1566ab6406fe2469882076",
+      "album": "I'm home - Single"
+    },
+    {
+      "appleMusicIds": [
+        1579903905
+      ],
+      "titles": [
+        "爱不来 (feat. MISS KO)",
+        "愛不來 (feat. MISS KO)"
+      ],
+      "artists": [
+        "方大同",
+        "Khalil Fong"
+      ],
+      "displayName": "爱不来 (feat. MISS KO) - 方大同",
+      "path": "am-lyrics/方大同 - 爱不来 (feat. MISS KO) - 1579903905.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 64388,
+      "sha256": "33e7d8b485d6be672cd961a62386ca927d4e8cf59abdbe63ed23ca4cdb2b46e8",
+      "album": "危險世界"
+    },
+    {
+      "appleMusicIds": [
+        1023260646
+      ],
+      "titles": [
+        "オノマトペメガネ",
+        "Onomatopemegane"
+      ],
+      "artists": [
+        "ササノマリイ"
+      ],
+      "displayName": "オノマトペメガネ - ササノマリイ",
+      "path": "am-lyrics/ササノマリイ - オノマトペメガネ - 1023260646.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 42011,
+      "sha256": "2718c29761f13e57bf377b2a0ee3b088c2b182046460ee1a1c02ab1828401ce4",
+      "album": "シノニムとヒポクリト"
+    },
+    {
+      "appleMusicIds": [
+        6821826248
+      ],
+      "titles": [
+        "Badi Badi"
+      ],
+      "artists": [
+        "Karry Wang"
+      ],
+      "displayName": "Badi Badi - Karry Wang",
+      "path": "am-lyrics/Karry Wang - Badi Badi - 6821826248.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 66461,
+      "sha256": "3fe4c1bcca52b4692ca8f141b4fba12daa03788614721e4d173271e8d73bc661",
+      "album": "WJK"
+    },
+    {
+      "appleMusicIds": [
+        6797919981,
+        6793935543
+      ],
+      "titles": [
+        "Gut Genug (with Skepta & Blumengarten)"
+      ],
+      "artists": [
+        "KITSCHKRIEG, スケプタ & Blumengarten",
+        "KITSCHKRIEG",
+        "Blumengarten",
+        "Skepta",
+        "スケプタ"
+      ],
+      "displayName": "Gut Genug (with Skepta & Blumengarten) - KITSCHKRIEG, スケプタ & Blumengarten",
+      "path": "am-lyrics/KITSCHKRIEG, スケプタ & Blumengarten - Gut Genug (with Skepta & Blumengarten) - 6797919981.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 15879,
+      "sha256": "223d100223d1785b582d8c714d94dfe0e81f5aa066a210b260b8e6f6f261b37b",
+      "album": "Gut Genug (with Skepta & Blumengarten) - Single"
+    },
+    {
+      "appleMusicIds": [
+        6793935545,
+        1871520999,
+        1868726633
+      ],
+      "titles": [
+        "Gut genug (mit Blumengarten & Shirin David)",
+        "Gut Genug (mit Blumengarten & Shirin David)"
+      ],
+      "artists": [
+        "KITSCHKRIEG, Blumengarten & Shirin David",
+        "KITSCHKRIEG",
+        "Blumengarten",
+        "Shirin David"
+      ],
+      "displayName": "Gut genug (mit Blumengarten & Shirin David) - KITSCHKRIEG, Blumengarten & Shirin David",
+      "path": "am-lyrics/KITSCHKRIEG, Blumengarten & Shirin David - Gut genug (mit Blumengarten & Shirin David) - 6793935545.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 15122,
+      "sha256": "4567a9fe2ec06756416949bc5391cd148743aaf1d5bfe90856313e3b85b4c706",
+      "album": "Gut Genug (with Skepta & Blumengarten) - Single"
+    }
+  ]
+}

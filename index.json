@@ -57,10 +57,10 @@
       "enabled": true,
       "sizeBytes": 29447,
       "sha256": "94d192e79383b99dff05163806d5c3417142345aa87442dd2bea271f58508ecf",
+      "album": "Sugao No Watashi",
       "alternateIds": [
         74877644
-      ],
-      "album": "Sugao No Watashi"
+      ]
     },
     {
       "appleMusicId": 1682332990,
@@ -80,10 +80,10 @@
       "enabled": true,
       "sizeBytes": 49106,
       "sha256": "6db68e268e1284488bdc93ca9403f7bc555e9dd5b5634f3cf9217fc6913954c5",
+      "album": "Lonely In Tokyo (JPN)",
       "alternateIds": [
         1685146835
-      ],
-      "album": "Lonely In Tokyo (JPN)"
+      ]
     },
     {
       "appleMusicId": 1716254220,
@@ -101,10 +101,10 @@
       "enabled": true,
       "sizeBytes": 39520,
       "sha256": "ef96419299083d07ff0c196dc0b37485c2b930b8afdc1eea3dd7997d274882fa",
+      "album": "Biri-Biri - Single",
       "alternateIds": [
         6775750940
-      ],
-      "album": "Biri-Biri - Single"
+      ]
     },
     {
       "appleMusicId": 1633319441,
@@ -234,10 +234,10 @@
       "enabled": true,
       "sizeBytes": 87086,
       "sha256": "78af7ac1aa81c4d3241413748274c4b0b26b0bba8ea75a554938dbcb7d0b30f9",
+      "album": "Answer",
       "alternateIds": [
         1538283050
-      ],
-      "album": "Answer"
+      ]
     },
     {
       "appleMusicId": 1556607963,
@@ -276,11 +276,11 @@
       "enabled": true,
       "sizeBytes": 24963,
       "sha256": "5dfc03e7cc4d2fba606a1dfba0b89bbe227848a373f3f94bbbd4e9c1bb4f8816",
+      "album": "悪魔の子 - Single",
       "alternateIds": [
         1601391184,
         1713134402
-      ],
-      "album": "悪魔の子 - Single"
+      ]
     },
     {
       "appleMusicId": 1723221649,
@@ -334,10 +334,10 @@
       "enabled": true,
       "sizeBytes": 42929,
       "sha256": "f7c4f6eec3782afc13bc8eda5d3ac2d9ea675bc99a54cdaee271b9cc3206bcf7",
+      "album": "Daimeiwakusei. - Single",
       "alternateIds": [
         1555193626
-      ],
-      "album": "Daimeiwakusei. - Single"
+      ]
     },
     {
       "appleMusicId": 1537404923,
@@ -416,10 +416,10 @@
       "enabled": true,
       "sizeBytes": 20329,
       "sha256": "6420bd2543079bf7ae6d1f2b1db5d4cadf1ecff671b323655d8d81e00747f496",
+      "album": "BADLANDS (Deluxe Edition)",
       "alternateIds": [
         1844250985
-      ],
-      "album": "BADLANDS (Deluxe Edition)"
+      ]
     },
     {
       "appleMusicId": 1756859961,
@@ -532,10 +532,10 @@
       "enabled": true,
       "sizeBytes": 39542,
       "sha256": "46939645e2e8bc81e2739ea6faf58b8b354c92a01bf62598ad584242f6dd816d",
+      "album": "1989 (Taylor's Version) [Deluxe]",
       "alternateIds": [
         1708308993
-      ],
-      "album": "1989 (Taylor's Version) [Deluxe]"
+      ]
     },
     {
       "appleMusicId": 1464108341,
@@ -584,10 +584,10 @@
       "enabled": true,
       "sizeBytes": 51988,
       "sha256": "d4bc2fe38c0c927692a977454bd628ecdc3281e5a3f2df7318b75b82e00bd53a",
+      "album": "Hogarakana Hifutote Fufuku - EP",
       "alternateIds": [
         1548835931
-      ],
-      "album": "Hogarakana Hifutote Fufuku - EP"
+      ]
     },
     {
       "appleMusicId": 1538283046,
@@ -624,10 +624,10 @@
       "enabled": true,
       "sizeBytes": 38568,
       "sha256": "ad0c8f7dc9437f2c597f505133933e379f0b205dd2dccd61aeac602bd5aaebff",
+      "album": "虚仮の一念海馬に託す - EP",
       "alternateIds": [
         1746027609
-      ],
-      "album": "虚仮の一念海馬に託す - EP"
+      ]
     },
     {
       "appleMusicId": 1469306713,
@@ -646,12 +646,12 @@
       "enabled": true,
       "sizeBytes": 18654,
       "sha256": "7f068e599c12802c01e36b36231a71b6731220aa7e1a12204cbf585e2d6a8ffc",
+      "album": "Decade of Summer: The 10s",
       "alternateIds": [
         1483234832,
         1565620165,
         1566938429
-      ],
-      "album": "Decade of Summer: The 10s"
+      ]
     },
     {
       "appleMusicId": 1649264715,
@@ -669,14 +669,14 @@
       "enabled": true,
       "sizeBytes": 48419,
       "sha256": "a07b69c74a81105377e7f198918c1e21e03c53db9c1e7fc5741a3b74b0d5c760",
+      "album": "Time Left - Single",
       "alternateIds": [
         1688968529,
         1729853085,
         1883661916,
         1749173516,
         1749173191
-      ],
-      "album": "Time Left - Single"
+      ]
     },
     {
       "appleMusicId": 1729853627,
@@ -694,13 +694,13 @@
       "enabled": true,
       "sizeBytes": 70152,
       "sha256": "db2bb0d15723d3c1039edfec2a0e4129ec9d61df8c01521eec78dde83670d719",
+      "album": "Hisohiso Banashi",
       "alternateIds": [
         1481464171,
         1440134014,
         1749173748,
         1749174007
-      ],
-      "album": "Hisohiso Banashi"
+      ]
     },
     {
       "appleMusicId": 1538281341,
@@ -786,6 +786,7 @@
       "enabled": true,
       "sizeBytes": 23646,
       "sha256": "1d6120d73e48fbfd36aeb2d43d089e40bcf43178dbaba62e9d70c58aaf87c883",
+      "album": "Native",
       "alternateIds": [
         1471704327,
         1440854629,
@@ -794,8 +795,7 @@
         1471704811,
         1822898734,
         1828817014
-      ],
-      "album": "Native"
+      ]
     },
     {
       "appleMusicId": 1858846444,
@@ -872,10 +872,10 @@
       "enabled": true,
       "sizeBytes": 56561,
       "sha256": "3595cfd122dbfc37abf32694e3294466b7de01df4a3f84a271dd7e212d75f6a0",
+      "album": "Tadashii Itsuwarikarano Kishou - EP",
       "alternateIds": [
         1481464176
-      ],
-      "album": "Tadashii Itsuwarikarano Kishou - EP"
+      ]
     },
     {
       "appleMusicId": 1879820931,
@@ -893,14 +893,14 @@
       "enabled": true,
       "sizeBytes": 25549,
       "sha256": "d5a19f3012f87aee420cec8244e802c52d14142ef0ade7cc1be83273284bcf3a",
+      "album": "Smoke + Mirrors (Deluxe)",
       "alternateIds": [
         1440831215,
         1445867313,
         1682141726,
         1710028848,
         1442719456
-      ],
-      "album": "Smoke + Mirrors (Deluxe)"
+      ]
     },
     {
       "appleMusicId": 1811493448,
@@ -957,10 +957,10 @@
       "enabled": true,
       "sizeBytes": 44255,
       "sha256": "19a4d204b35a3311c57b035676e5eb5a94dc151fb817c7586f785931e8b48938",
+      "album": "Negai EP",
       "alternateIds": [
         1538283045
-      ],
-      "album": "Negai EP"
+      ]
     },
     {
       "appleMusicId": 1593531390,
@@ -1062,10 +1062,10 @@
       "enabled": true,
       "sizeBytes": 24017,
       "sha256": "f52dc032e7aaca4db5733581988ef118436a516add51bb0316edb9bf09adc51b",
+      "album": "Cloud - Single",
       "alternateIds": [
         1485424431
-      ],
-      "album": "Cloud - Single"
+      ]
     },
     {
       "appleMusicId": 1534998916,
@@ -1309,10 +1309,10 @@
       "enabled": true,
       "sizeBytes": 38148,
       "sha256": "4bbf61bf17a22ad06a801472c2dcb699a02985150192923fa318fd0c764275ce",
+      "album": "万声弥新(游戏《鸣潮》原声音乐)",
       "alternateIds": [
         6789684026
-      ],
-      "album": "万声弥新(游戏《鸣潮》原声音乐)"
+      ]
     },
     {
       "appleMusicId": 1688968528,
@@ -1502,10 +1502,10 @@
       "enabled": true,
       "sizeBytes": 35007,
       "sha256": "11dfe9a42588ddd04b2f4e844fab4d82c5890f728dbe601ba5391b67dd813c30",
+      "album": "Pureness",
       "alternateIds": [
         675919330
-      ],
-      "album": "Pureness"
+      ]
     },
     {
       "appleMusicId": 1401489355,
@@ -1621,11 +1621,11 @@
       "enabled": true,
       "sizeBytes": 20927,
       "sha256": "ef664999e59caa38fcf249284ee6eb0b8eb9b3b9fe4242734a3443fd5fff37d7",
+      "album": "Human (Deluxe)",
       "alternateIds": [
         1828512794,
         1478231272
-      ],
-      "album": "Human (Deluxe)"
+      ]
     },
     {
       "appleMusicId": 1536633324,
@@ -1807,10 +1807,10 @@
       "enabled": true,
       "sizeBytes": 32665,
       "sha256": "a647c38496c815bbb9770c35720e3fa0bafa49f220b4539731fa8da2f0dff375",
+      "album": "Origins (Deluxe Edition)",
       "alternateIds": [
         1437948605
-      ],
-      "album": "Origins (Deluxe Edition)"
+      ]
     },
     {
       "appleMusicId": 1437949222,
@@ -1889,11 +1889,11 @@
       "enabled": true,
       "sizeBytes": 22581,
       "sha256": "106461d1887d03121096c030f5496d056247b461f6dbddd8f39f1970d673e836",
+      "album": "Ticking Away - Single",
       "alternateIds": [
         1833385238,
         1833132370
-      ],
-      "album": "Ticking Away - Single"
+      ]
     },
     {
       "appleMusicId": 1832097286,
@@ -1964,10 +1964,10 @@
       "enabled": true,
       "sizeBytes": 72559,
       "sha256": "2bab7ca007778d8a0bd4b85fd45d66cbd2aa75e03117d58ed2e8c5946547aae0",
+      "album": "Giai - Single",
       "alternateIds": [
         1534682814
-      ],
-      "album": "Giai - Single"
+      ]
     },
     {
       "appleMusicId": 1831861474,
@@ -2349,13 +2349,13 @@
       "artists": [
         "Lilas"
       ],
-      "album": "Answer - Single",
       "displayName": "Answer - Lilas",
       "path": "am-lyrics/Lilas - Answer - 1554086499.ttml",
       "source": "manual",
       "enabled": true,
       "sizeBytes": 49054,
-      "sha256": "77f1b1b29ea687784dafbea08628d7d03db1a104352f8c1be972443e793bcec8"
+      "sha256": "77f1b1b29ea687784dafbea08628d7d03db1a104352f8c1be972443e793bcec8",
+      "album": "Answer - Single"
     },
     {
       "appleMusicId": 1543594895,
@@ -2457,13 +2457,13 @@
       "artists": [
         "Lilas"
       ],
-      "album": "Sketch",
       "displayName": "Answer - Lilas",
       "path": "am-lyrics/Lilas - Answer - 1671948401.ttml",
       "source": "manual",
       "enabled": true,
       "sizeBytes": 49095,
-      "sha256": "c7915928e64c77b07302d10bebc937a9999f040fa775e1d0c9a96bed2820a5f8"
+      "sha256": "c7915928e64c77b07302d10bebc937a9999f040fa775e1d0c9a96bed2820a5f8",
+      "album": "Sketch"
     },
     {
       "appleMusicId": 1538281931,

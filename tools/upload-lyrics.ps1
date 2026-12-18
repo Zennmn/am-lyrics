@@ -6,18 +6,21 @@ param(
     [string]$Artist,
     [string]$Title,
     [string]$Album,
-    [long[]]$AlternateIds,
-    [long]$TargetAppleMusicId,
+    [ValidatePattern('^[0-9]+\z', ErrorMessage = 'Apple Music ID 必须为正整数')]$AlternateIds = @(),
+    [ValidatePattern('^[0-9]+\z', ErrorMessage = 'Apple Music ID 必须为正整数')]$TargetAppleMusicId = 0,
     [switch]$Yes
 )
 
 $ErrorActionPreference = 'Stop'
 . (Join-Path $PSScriptRoot 'lyrics-metadata.ps1')
+# 先验证原始输入，避免 PowerShell 将小数舍入为另一个 ID。
+$TargetAppleMusicId = [long]$TargetAppleMusicId
+$AlternateIds = [long[]]$AlternateIds
 $repoRoot = Split-Path -Parent $PSScriptRoot
 $validator = Join-Path $PSScriptRoot 'validate_ttml.py'
 $upserter = Join-Path $PSScriptRoot 'upsert-lyrics.ps1'
 $lyricsDir = Join-Path $repoRoot 'am-lyrics'
-$indexPath = Join-Path $repoRoot 'index.json'
+$indexNames = @('index-v2.json', 'index.json')
 
 function Invoke-Git([string[]]$GitArgs) {
     & git -C $repoRoot @GitArgs
@@ -32,15 +35,8 @@ function Assert-RepositoryReady {
         throw '请在本仓库的 main 分支运行上传脚本'
     }
 
-    $indexChanges = @(& git -C $repoRoot status --porcelain -- index.json)
-    if ($LASTEXITCODE -ne 0) { throw '无法检查 index.json 的状态' }
-    if ($indexChanges.Count -gt 0) { throw 'index.json 已有未提交修改，请先处理' }
-
-    $lyricChanges = @(& git -C $repoRoot status --porcelain -- am-lyrics)
-    if ($LASTEXITCODE -ne 0) { throw '无法检查 am-lyrics 的状态' }
-    if ($lyricChanges.Count -gt 0) {
-        throw 'am-lyrics 下已有未提交改动；请先处理后再批量上传，避免覆盖现有工作。'
-    }
+    $changes = @(Invoke-Git -GitArgs (@('status', '--porcelain', '--') + $indexNames + 'am-lyrics'))
+    if ($changes.Count) { throw 'index-v2.json、index.json 或 am-lyrics 已有未提交修改，请先处理' }
 
     $staged = @(& git -C $repoRoot diff --cached --name-only)
     if ($LASTEXITCODE -ne 0) { throw '无法检查暂存区' }
@@ -106,6 +102,8 @@ function Get-TtmlUploadInfo {
     $parts = [IO.Path]::GetFileNameWithoutExtension($SourcePath) -split ' - '
     if ($parts.Count -eq 3 -and $parts[2] -match '^[1-9][0-9]*$') {
         $fileArtist, $fileTitle, $fileId = $parts
+    } elseif ($parts.Count -eq 2) {
+        $fileArtist, $fileTitle = $parts
     }
     if ($fileArtist -and $metaArtist -and $fileArtist -ne $metaArtist -and $fileArtist -notin $names.Artists) {
         Write-Warning "文件名歌手「$fileArtist」与 TTML 内「$metaArtist」不同，请核对。"
@@ -121,10 +119,9 @@ function Get-TtmlUploadInfo {
     # primary or alternate record. Never choose between different owners silently.
     $matchedEntry = $null
     if (-not $AppleMusicIdOverride -and -not $fileId -and $metaIds.Count -gt 0) {
-        $index = Get-Content -LiteralPath $indexPath -Raw -Encoding UTF8 | ConvertFrom-Json
+        $index = Read-LyricIndex
         $owners = @($index.entries | Where-Object {
-            $entryIds = @([string]$_.appleMusicId) + @($_.alternateIds | ForEach-Object { [string]$_ })
-            @($entryIds | Where-Object { $metaIds -contains $_ }).Count -gt 0
+            @($_.appleMusicIds | Where-Object { $metaIds -contains [string]$_ }).Count -gt 0
         })
         if ($owners.Count -gt 1) {
             throw "TTML 内的 ID 属于多条索引记录，请核对后指定 Apple Music ID：$([IO.Path]::GetFileName($SourcePath))"
@@ -144,7 +141,7 @@ function Get-TtmlUploadInfo {
     $fromMetadata = @()
     if ([string]::IsNullOrWhiteSpace($artistName)) {
         if ($fileArtist) { $artistName = $fileArtist }
-        elseif ($matchedEntry) { $artistName = [string]$matchedEntry.artist; $fromMetadata += '索引歌手' }
+        elseif ($matchedEntry) { $artistName = [string]$matchedEntry.artists[0]; $fromMetadata += '索引歌手' }
         elseif ($metaArtist) { $artistName = $metaArtist; $fromMetadata += '歌手' }
     }
     if ([string]::IsNullOrWhiteSpace($songTitle)) {
@@ -153,7 +150,7 @@ function Get-TtmlUploadInfo {
     }
     if ([string]::IsNullOrWhiteSpace($appleMusicId)) {
         if ($fileId) { $appleMusicId = $fileId }
-        elseif ($matchedEntry) { $appleMusicId = [string]$matchedEntry.appleMusicId; $fromMetadata += '索引 Apple Music ID' }
+        elseif ($matchedEntry) { $appleMusicId = [string]$matchedEntry.appleMusicIds[0]; $fromMetadata += '索引 Apple Music ID' }
         elseif ($metaId) { $appleMusicId = $metaId; $fromMetadata += 'Apple Music ID' }
     }
     if ($albumFromMetadata) {
@@ -171,18 +168,17 @@ function Get-TtmlUploadInfo {
         if (-not $Interactive) { throw "文件缺少歌名元数据: $SourcePath" }
         $songTitle = Read-Host "歌名（$([IO.Path]::GetFileName($SourcePath))）"
     }
-    if ([string]::IsNullOrWhiteSpace($appleMusicId)) {
-        if (-not $Interactive) { throw "文件缺少 Apple Music ID 元数据: $SourcePath" }
-        $appleMusicId = Read-Host "Apple Music ID（$([IO.Path]::GetFileName($SourcePath))）"
+    if ($Interactive -and [string]::IsNullOrWhiteSpace($appleMusicId)) {
+        $appleMusicId = Read-Host "Apple Music ID（可选，直接回车表示无 ID）（$([IO.Path]::GetFileName($SourcePath))）"
     }
 
     $artistName = $artistName.Trim()
     $songTitle = $songTitle.Trim()
-    $appleMusicId = $appleMusicId.Trim()
+    $appleMusicId = ([string]$appleMusicId).Trim()
     if (-not $artistName -or -not $songTitle) { throw "歌手和歌名不能为空: $SourcePath" }
 
     [long]$id = 0
-    if (-not [long]::TryParse($appleMusicId, [ref]$id) -or $id -le 0) {
+    if ($appleMusicId -and (-not [long]::TryParse($appleMusicId, [ref]$id) -or $id -le 0)) {
         throw "Apple Music ID 必须为正整数（文件: $SourcePath）: $appleMusicId"
     }
 
@@ -204,6 +200,7 @@ function Get-TtmlUploadInfo {
         Titles = Merge-LyricNames (@($songTitle) + $names.Titles)
         Artists = Merge-LyricNames (@($artistName) + $names.Artists)
         Album = $albumName
+        IdLabel = if ($id) { $id } else { 'no-id' }
         AppleMusicId = $id
         AlternateIds = @($embeddedAltIds)
     }
@@ -211,23 +208,26 @@ function Get-TtmlUploadInfo {
 
 function Get-LyricSnapshot {
     $snapshot = @{}
-    foreach ($file in Get-ChildItem -LiteralPath $lyricsDir -File -Recurse) {
+    foreach ($name in $indexNames) {
+        $path = Join-Path $repoRoot $name
+        $snapshot[$path] = [IO.File]::ReadAllBytes($path)
+    }
+    foreach ($file in Get-ChildItem -LiteralPath $lyricsDir -File -Recurse -Force) {
         $snapshot[$file.FullName] = [IO.File]::ReadAllBytes($file.FullName)
     }
     return $snapshot
 }
 
-function Restore-LyricSnapshot($Snapshot, [byte[]]$IndexBytes) {
-    [IO.File]::WriteAllBytes($indexPath, $IndexBytes)
-    foreach ($file in Get-ChildItem -LiteralPath $lyricsDir -File -Recurse) {
-        if ($Snapshot.ContainsKey($file.FullName)) {
-            $before = [Convert]::ToBase64String([byte[]]$Snapshot[$file.FullName])
-            $after = [Convert]::ToBase64String([IO.File]::ReadAllBytes($file.FullName))
-            if ($before -ne $after) {
-                [IO.File]::WriteAllBytes($file.FullName, [byte[]]$Snapshot[$file.FullName])
-            }
-        } else {
+function Restore-LyricSnapshot($Snapshot) {
+    foreach ($file in Get-ChildItem -LiteralPath $lyricsDir -File -Recurse -Force) {
+        if (-not $Snapshot.ContainsKey($file.FullName)) {
             Remove-Item -LiteralPath $file.FullName -Force
+        }
+    }
+    foreach ($path in $Snapshot.Keys) {
+        if (-not [IO.File]::Exists($path) -or
+            -not [Linq.Enumerable]::SequenceEqual($Snapshot[$path], [IO.File]::ReadAllBytes($path))) {
+            [IO.File]::WriteAllBytes($path, $Snapshot[$path])
         }
     }
 }
@@ -327,6 +327,10 @@ foreach ($sourcePath in $sourcePaths) {
         -ArtistOverride $artistOverride -TitleOverride $titleOverride -AlbumOverride $albumOverride `
         -AppleMusicIdOverride $idOverride -Interactive (-not $Yes)
 
+    if (-not $record.AppleMusicId -and ($PSBoundParameters.ContainsKey('AlternateIds') -or
+        $PSBoundParameters.ContainsKey('TargetAppleMusicId'))) {
+        throw '无 Apple Music ID 时不能指定 -AlternateIds 或 -TargetAppleMusicId'
+    }
     $recordAlternates = @($record.AlternateIds)
     if ($sourcePaths.Count -eq 1 -and $AlternateIds.Count -gt 0) {
         $recordAlternates += $AlternateIds
@@ -342,6 +346,7 @@ foreach ($sourcePath in $sourcePaths) {
 
 $batchIds = @{}
 foreach ($record in $records) {
+    if (-not $record.AppleMusicId) { continue }
     foreach ($batchId in @([long]$record.AppleMusicId) + @($record.AlternateIds)) {
         $key = [string]$batchId
         if ($batchIds.ContainsKey($key)) {
@@ -355,7 +360,7 @@ Assert-RepositoryReady
 
 Write-Host "`n本批准备上传 $($records.Count) 个文件："
 foreach ($record in $records) {
-    Write-Host "  $($record.Artist) - $($record.Title) ($($record.AppleMusicId))"
+    Write-Host "  $($record.Artist) - $($record.Title) ($($record.IdLabel))"
     if ($record.Titles.Count -gt 1) {
         Write-Host "    其他歌名：$(($record.Titles | Select-Object -Skip 1) -join '、')"
     }
@@ -381,13 +386,15 @@ Invoke-Git -GitArgs @('pull', '--ff-only', 'origin', 'main')
 Assert-RepositoryReady
 
 # 保留提交前快照；若批次中某个 ID/索引操作失败，撤销这一批已写入的文件。
-$indexSnapshot = [IO.File]::ReadAllBytes($indexPath)
+$baseCommit = Invoke-Git -GitArgs @('rev-parse', 'HEAD')
+$staging = $false
+$batchCommit = $null
 $lyricSnapshot = Get-LyricSnapshot
 $results = @()
 $changedLyricPaths = @()
 try {
     foreach ($record in $records) {
-        Write-Host "`n处理：$($record.Artist) - $($record.Title) ($($record.AppleMusicId))"
+        Write-Host "`n处理：$($record.Artist) - $($record.Title) ($($record.IdLabel))"
         $upsertArgs = @{
             AppleMusicId = [long]$record.AppleMusicId
             Artist = [string]$record.Artist
@@ -412,48 +419,53 @@ try {
             }
         }
     }
+
+    $changedResults = @($results | Where-Object { $_.Changed })
+    if ($changedResults.Count -eq 0) {
+        Write-Host "`n整批文件均已是最新，无需提交。"
+        exit 0
+    }
+
+    $stagePaths = $indexNames + $changedLyricPaths
+    $staging = $true
+    Invoke-Git -GitArgs (@('add', '--') + $stagePaths)
+    Invoke-Git -GitArgs @('diff', '--cached', '--check')
+
+    if ($records.Count -eq 1) {
+        $result = $changedResults[0]
+        $label = if ($result.PrimaryId) { $result.PrimaryId } else { 'no-id' }
+        $commitMessage = switch ($result.Action) {
+            'added'                 { "lyrics: add $($result.Artist) - $($result.Title) ($label)" }
+            'added-version'         { "lyrics: add version $($result.Artist) - $($result.Title) ($label)" }
+            'upgraded'              { "lyrics: assign ID $label to $($result.Artist) - $($result.Title)" }
+            'alternate'             { "lyrics: add alternate ID $($result.AddedIds -join ', ') for $($result.PrimaryId)" }
+            'updated'               { "lyrics: update $($result.Artist) - $($result.Title) ($label)" }
+            'updated-and-alternate' { "lyrics: update $($result.Artist) - $($result.Title) ($label)" }
+            'metadata-updated'      { "lyrics: update metadata for $($result.Artist) - $($result.Title) ($label)" }
+            default                 { throw "未知上传操作: $($result.Action)" }
+        }
+    } else {
+        $commitMessage = "lyrics: batch upload $($records.Count) files"
+    }
+
+    Invoke-Git -GitArgs @('commit', '-m', $commitMessage)
+    $batchCommit = Invoke-Git -GitArgs @('rev-parse', 'HEAD')
+    Invoke-Git -GitArgs @('push', 'origin', 'main')
 } catch {
     $failure = $_.Exception.Message
     try {
-        Restore-LyricSnapshot -Snapshot $lyricSnapshot -IndexBytes $indexSnapshot
-        Write-Warning '批次中途遇到错误，已撤销本批对索引和歌词文件的修改。'
+        # 只回退本批生成的提交；分支已被他人推进时拒绝覆盖。
+        if ($batchCommit) {
+            Invoke-Git -GitArgs @('update-ref', 'refs/heads/main', $baseCommit, $batchCommit)
+        }
+        Restore-LyricSnapshot $lyricSnapshot
+        if ($staging) {
+            Invoke-Git -GitArgs (@('restore', '--staged', '--') + $indexNames + 'am-lyrics')
+        }
     } catch {
         throw "批量处理失败：$failure；自动恢复也失败：$($_.Exception.Message)"
     }
-    throw "批量处理失败，整批改动已撤销：$failure"
-}
-
-$changedResults = @($results | Where-Object { $_.Changed })
-if ($changedResults.Count -eq 0) {
-    Write-Host "`n整批文件均已是最新，无需提交。"
-    exit 0
-}
-
-$stagePaths = @('index.json') + @($changedLyricPaths)
-Invoke-Git -GitArgs (@('add', '--') + $stagePaths)
-Invoke-Git -GitArgs @('diff', '--cached', '--check')
-
-if ($records.Count -eq 1) {
-    $result = $changedResults[0]
-    $record = $records[0]
-    $commitMessage = switch ($result.Action) {
-        'added'                 { "lyrics: add $($result.Artist) - $($result.Title) ($($result.PrimaryId))" }
-        'added-version'         { "lyrics: add version $($result.Artist) - $($result.Title) ($($result.PrimaryId))" }
-        'alternate'             { "lyrics: add alternate ID $($result.AddedIds -join ', ') for $($result.PrimaryId)" }
-        'updated'               { "lyrics: update $($result.Artist) - $($result.Title) ($($result.PrimaryId))" }
-        'updated-and-alternate' { "lyrics: update $($result.Artist) - $($result.Title) ($($result.PrimaryId))" }
-        'metadata-updated'      { "lyrics: update metadata for $($result.Artist) - $($result.Title) ($($result.PrimaryId))" }
-        default                 { throw "未知上传操作: $($result.Action)" }
-    }
-} else {
-    $commitMessage = "lyrics: batch upload $($records.Count) files"
-}
-
-Invoke-Git -GitArgs @('commit', '-m', $commitMessage)
-try {
-    Invoke-Git -GitArgs @('push', 'origin', 'main')
-} catch {
-    throw "歌词已在本地提交，但推送失败。处理 Git 报错后运行 git push origin main。$($_.Exception.Message)"
+    throw "批量处理失败，本批本地改动已撤销：$failure"
 }
 
 Write-Host "`n批量上传完成：$($changedResults.Count)/$($records.Count) 个文件有索引或歌词改动。"
