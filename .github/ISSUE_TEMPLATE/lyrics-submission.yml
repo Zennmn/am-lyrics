@@ -11,11 +11,11 @@ body:
   - type: input
     id: apple-music-id
     attributes:
-      label: Apple Music ID
-      description: 歌曲的 Apple Music 数字 ID（AM++ 使用）。可在 AM++ 编辑器里通过“获取 ID”获取。
-      placeholder: "例如：1879820931"
+      label: Apple Music ID（可选）
+      description: 歌曲的 Apple Music 数字 ID（可在 AM++ 编辑器里通过“获取 ID”获取；多个地区 ID 可用逗号分隔）。如歌曲不在 Apple Music 曲库中可留空。
+      placeholder: "例如：1879820931（无 ID 可留空）"
     validations:
-      required: true
+      required: false
 
   - type: input
     id: artist

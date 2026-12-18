@@ -1,18 +1,22 @@
 # Contributing lyrics
 
 Thank you for helping grow the collection. This repository is consumed by the
-AM++ module, which fetches `index.json` and exact Apple Music ID matches from
-`am-lyrics/` on the `main` branch.
+AM++ module, which fetches `index-v2.json` on the `main` branch (matching by
+Apple Music IDs first, then falling back to title + artist) and downloads TTML
+files from `am-lyrics/`. A derived `index.json` is also generated automatically
+for older AM++ versions.
 
 ## How to submit lyrics
 
 1. Open the **Lyrics submission** issue form.
-2. Provide the numeric Apple Music ID, artist, title, and the TTML content.
+2. Provide the artist, title, TTML content, and (if available on Apple Music)
+   the numeric Apple Music ID(s). Leave the ID blank for tracks not on Apple
+   Music.
 3. Confirm the rights declaration checkboxes.
 4. A maintainer reviews the submission and uploads it after approval.
 
 You do not need write access to submit. Please do not open pull requests with
-manual edits to `index.json` unless asked.
+manual edits to `index-v2.json` or `index.json` unless asked.
 
 ## TTML requirements
 
@@ -20,13 +24,14 @@ manual edits to `index.json` unless asked.
   timing; `itunes:timing="Word"` is preferred.
 - Within AM++ limits: UTF-8 under 512 KiB, fewer than 4096 `<p>` and 65536
   `<span>` elements.
-- The lyric file must be placed under `am-lyrics/` with a filename ending in
-  `- <appleMusicId>.ttml`.
-- Each Apple Music ID must be unique in `index.json`.
-- The same song can have different Apple Music IDs across regions/storefronts.
+- Lyric files live under `am-lyrics/`: `<artist> - <title> - <appleMusicId>.ttml`
+  when an Apple Music ID is present, or `<artist> - <title>.ttml` (with a
+  numbered suffix on collisions) when no Apple Music ID exists.
+- Each Apple Music ID must be unique across `index-v2.json`.
+- The same recording can have different Apple Music IDs across regions/storefronts.
   If you know additional IDs for the song, list them in the submission; the
-  maintainer records them as `alternateIds` on the entry (the primary
-  `appleMusicId` stays in the filename).
+  maintainer records all of them in `appleMusicIds` on the entry (and
+  automatically mirrors entries with IDs into legacy `index.json`).
 
 ## Review expectations
 
