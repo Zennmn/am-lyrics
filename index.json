@@ -323,17 +323,19 @@
       "title": "Daimeiwakusei",
       "titles": [
         "Daimeiwakusei",
-        "Daimeiwakusei."
+        "Daimeiwakusei.",
+        "大迷惑星。"
       ],
       "artists": [
-        "MIREI"
+        "MIREI",
+        "當山 みれい"
       ],
       "displayName": "Daimeiwakusei. - MIREI",
       "path": "am-lyrics/MIREI - Daimeiwakusei - 1531658816.ttml",
       "source": "manual",
       "enabled": true,
-      "sizeBytes": 42929,
-      "sha256": "f7c4f6eec3782afc13bc8eda5d3ac2d9ea675bc99a54cdaee271b9cc3206bcf7",
+      "sizeBytes": 45832,
+      "sha256": "3f5b92f3755039c884edad10add57beadfadb053aa693fce78bce9d24dabaaff",
       "album": "Daimeiwakusei. - Single",
       "alternateIds": [
         1555193626
