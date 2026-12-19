@@ -4483,7 +4483,8 @@
       "artist": "JOLIN蔡依林",
       "title": "Pleasure (1)",
       "titles": [
-        "Pleasure (1)"
+        "Pleasure (1)",
+        "Pleasure (1) (1)"
       ],
       "artists": [
         "JOLIN蔡依林",
@@ -4494,8 +4495,8 @@
       "path": "am-lyrics/JOLIN蔡依林 - Pleasure (1) - 1815694904.ttml",
       "source": "manual",
       "enabled": true,
-      "sizeBytes": 24799,
-      "sha256": "eceabce5c3a71bc817f196226dc73542d5e11014b23054eb8e65e92d45151fee",
+      "sizeBytes": 24758,
+      "sha256": "b7cce8a7a4b780a0ceb06cbc06e7a0eece92f90a7f473e2c172f2cb0d887c76a",
       "album": "Pleasure - Single"
     }
   ]
