@@ -4516,6 +4516,27 @@
       "sizeBytes": 57543,
       "sha256": "b4663be181b79067d660ae0a4938ae5083c41fd974d25bb097a07c511250f625",
       "album": "Rhythm of My Heart"
+    },
+    {
+      "appleMusicId": 1876132068,
+      "artist": "Troye Sivan",
+      "title": "for him. (feat. Allday)",
+      "titles": [
+        "for him. (feat. Allday)"
+      ],
+      "artists": [
+        "Troye Sivan"
+      ],
+      "displayName": "for him. (feat. Allday) - Troye Sivan",
+      "path": "am-lyrics/Troye Sivan - for him. (feat. Allday) - 1876132068.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 29338,
+      "sha256": "7976ad2d6f9e67b5bedc8256ac5bee38547d5cbf358fc83f587e22163be5b132",
+      "album": "Blue Neighbourhood",
+      "alternateIds": [
+        1876132254
+      ]
     }
   ]
 }
