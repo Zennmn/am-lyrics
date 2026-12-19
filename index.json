@@ -4498,6 +4498,24 @@
       "sizeBytes": 24758,
       "sha256": "b7cce8a7a4b780a0ceb06cbc06e7a0eece92f90a7f473e2c172f2cb0d887c76a",
       "album": "Pleasure - Single"
+    },
+    {
+      "appleMusicId": 308986190,
+      "artist": "miu-clips",
+      "title": "絆",
+      "titles": [
+        "絆"
+      ],
+      "artists": [
+        "miu-clips"
+      ],
+      "displayName": "絆 - miu-clips",
+      "path": "am-lyrics/miu-clips - 絆 - 308986190.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 57991,
+      "sha256": "d3e9ea402f146338ae52dc35f16fce66d2aa066b8301e51ead4b3ff5bc2acb76",
+      "album": "Rhythm of My Heart"
     }
   ]
 }
