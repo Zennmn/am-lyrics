@@ -4477,6 +4477,26 @@
         1871520999,
         1868726633
       ]
+    },
+    {
+      "appleMusicId": 1815694904,
+      "artist": "JOLIN蔡依林",
+      "title": "Pleasure (1)",
+      "titles": [
+        "Pleasure (1)"
+      ],
+      "artists": [
+        "JOLIN蔡依林",
+        "JOLIN",
+        "蔡依林"
+      ],
+      "displayName": "Pleasure (1) - JOLIN蔡依林",
+      "path": "am-lyrics/JOLIN蔡依林 - Pleasure (1) - 1815694904.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 24799,
+      "sha256": "eceabce5c3a71bc817f196226dc73542d5e11014b23054eb8e65e92d45151fee",
+      "album": "Pleasure - Single"
     }
   ]
 }
