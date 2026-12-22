@@ -184,17 +184,19 @@
       "artist": "MIREI",
       "title": "First Heart Break",
       "titles": [
-        "First Heart Break"
+        "First Heart Break",
+        "First Heart Break.zh-Hans"
       ],
       "artists": [
-        "MIREI"
+        "MIREI",
+        "當山 みれい"
       ],
       "displayName": "First Heart Break - MIREI",
       "path": "am-lyrics/MIREI - First Heart Break - 1538281340.ttml",
       "source": "manual",
       "enabled": true,
-      "sizeBytes": 49721,
-      "sha256": "cefe92497bb758a62b3f05df65f29092a787bb55469b7d9c5f158e5406e052f6",
+      "sizeBytes": 50152,
+      "sha256": "b87b3523b735e288599dca3beaffd57ab9d6763cd8dbff90b793e638c88c87fb",
       "album": "Negai EP"
     },
     {
