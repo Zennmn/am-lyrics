@@ -1239,14 +1239,20 @@
       ],
       "artists": [
         "鸣潮先约电台, jkinss & 薄荷Miint",
-        "Wuthering Waves, jkinss & 薄荷Miint"
+        "Wuthering Waves, jkinss & 薄荷Miint",
+        "Wuthering Waves",
+        "jkinss",
+        "薄荷Miint",
+        "鸣潮先约电台",
+        "鳴潮先約電台",
+        "鳴潮"
       ],
       "displayName": "玄翎谣 - 鸣潮先约电台, jkinss & 薄荷Miint",
       "path": "am-lyrics/鸣潮先约电台, jkinss & 薄荷Miint - 玄翎谣 - 6789678131.ttml",
       "source": "manual",
       "enabled": true,
-      "sizeBytes": 38148,
-      "sha256": "4bbf61bf17a22ad06a801472c2dcb699a02985150192923fa318fd0c764275ce",
+      "sizeBytes": 39601,
+      "sha256": "a305bc77123bdf39effe711d655f053d0f3f2f30e16a8b70fe500be2356d73c3",
       "album": "万声弥新(游戏《鸣潮》原声音乐)"
     },
     {
