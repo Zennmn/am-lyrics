@@ -4570,6 +4570,26 @@
       "sizeBytes": 26038,
       "sha256": "fd9a731fa3793c21c610e3982eed2c3325d8851802302d546dbaa21e552c2120",
       "album": "Burn the House Down - Single"
+    },
+    {
+      "appleMusicId": 1534998915,
+      "artist": "May'n",
+      "title": "Auto-Mata.zh-Hans",
+      "titles": [
+        "Auto-Mata.zh-Hans",
+        "オート・マタ",
+        "Auto-Mata"
+      ],
+      "artists": [
+        "May'n"
+      ],
+      "displayName": "Auto-Mata.zh-Hans - May'n",
+      "path": "am-lyrics/May'n - Auto-Mata.zh-Hans - 1534998915.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 41507,
+      "sha256": "7c1fddb77ceb21b6ec4fecaba86c7440007827139842906accda869dc3918585",
+      "album": "15Colors -Nu Skool- - EP"
     }
   ]
 }
