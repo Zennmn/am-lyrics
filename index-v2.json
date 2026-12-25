@@ -676,17 +676,20 @@
         1538281341
       ],
       "titles": [
-        "Goodbye My Love"
+        "Goodbye My Love",
+        "Goodbye My Love.zh-Hans"
       ],
       "artists": [
-        "MIREI"
+        "MIREI",
+        "當山 みれい"
       ],
       "displayName": "Goodbye My Love - MIREI",
       "path": "am-lyrics/MIREI - Goodbye My Love - 1538281341.ttml",
       "source": "manual",
       "enabled": true,
-      "sizeBytes": 50032,
-      "sha256": "c0a116e76c2ee10a37793f219d4fe9ed4b10cfde042be84294e9fb5b29eb2ebb"
+      "sizeBytes": 50691,
+      "sha256": "1b7a56a3bf34f2d9814378d8a7c8b70b1a774fe9fdda86d469e17fd651efa741",
+      "album": "Negai EP"
     },
     {
       "appleMusicIds": [
