@@ -636,17 +636,20 @@
         1749173191
       ],
       "titles": [
-        "Time Left"
+        "Time Left",
+        "Time Left.zh-Hans",
+        "残機"
       ],
       "artists": [
-        "ZUTOMAYO"
+        "ZUTOMAYO",
+        "ずっと真夜中でいいのに。"
       ],
       "displayName": "Time Left - ZUTOMAYO",
       "path": "am-lyrics/ZUTOMAYO - Time Left - 1649264715.ttml",
       "source": "manual",
       "enabled": true,
-      "sizeBytes": 48419,
-      "sha256": "a07b69c74a81105377e7f198918c1e21e03c53db9c1e7fc5741a3b74b0d5c760",
+      "sizeBytes": 73022,
+      "sha256": "4767ab83ee355f4513a97b3a205b22ec58655991772c11512252819d8bdec118",
       "album": "Time Left - Single"
     },
     {
