@@ -4408,6 +4408,25 @@
       "sizeBytes": 29338,
       "sha256": "7976ad2d6f9e67b5bedc8256ac5bee38547d5cbf358fc83f587e22163be5b132",
       "album": "Blue Neighbourhood"
+    },
+    {
+      "appleMusicIds": [
+        1358729325
+      ],
+      "titles": [
+        "Burn the House Down.zh-Hans",
+        "Burn the House Down"
+      ],
+      "artists": [
+        "AJR"
+      ],
+      "displayName": "Burn the House Down.zh-Hans - AJR",
+      "path": "am-lyrics/AJR - Burn the House Down.zh-Hans - 1358729325.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 26038,
+      "sha256": "fd9a731fa3793c21c610e3982eed2c3325d8851802302d546dbaa21e552c2120",
+      "album": "Burn the House Down - Single"
     }
   ]
 }
