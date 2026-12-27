@@ -674,8 +674,8 @@
       "path": "am-lyrics/ZUTOMAYO - Time Left - 1649264715.ttml",
       "source": "manual",
       "enabled": true,
-      "sizeBytes": 73022,
-      "sha256": "4767ab83ee355f4513a97b3a205b22ec58655991772c11512252819d8bdec118",
+      "sizeBytes": 73614,
+      "sha256": "68fc6c5c033787fb8d3b89a332a842bc21910ab638c85a5ece85c4ff50552ce1",
       "album": "Time Left - Single",
       "alternateIds": [
         1688968529,
@@ -4578,7 +4578,8 @@
       "titles": [
         "Auto-Mata.zh-Hans",
         "オート・マタ",
-        "Auto-Mata"
+        "Auto-Mata",
+        "オート・マタ.zh-Hans"
       ],
       "artists": [
         "May'n"
@@ -4587,8 +4588,8 @@
       "path": "am-lyrics/May'n - Auto-Mata.zh-Hans - 1534998915.ttml",
       "source": "manual",
       "enabled": true,
-      "sizeBytes": 41507,
-      "sha256": "7c1fddb77ceb21b6ec4fecaba86c7440007827139842906accda869dc3918585",
+      "sizeBytes": 41215,
+      "sha256": "24083dd7207f7758ba4aa9359f2878530f90681e58ce76585741b1b4cf9a97e7",
       "album": "15Colors -Nu Skool- - EP"
     }
   ]
