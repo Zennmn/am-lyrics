@@ -4579,7 +4579,8 @@
         "Auto-Mata.zh-Hans",
         "オート・マタ",
         "Auto-Mata",
-        "オート・マタ.zh-Hans"
+        "オート・マタ.zh-Hans",
+        "オート・マタ.zh-Hans (1)"
       ],
       "artists": [
         "May'n"
@@ -4588,8 +4589,8 @@
       "path": "am-lyrics/May'n - Auto-Mata.zh-Hans - 1534998915.ttml",
       "source": "manual",
       "enabled": true,
-      "sizeBytes": 41215,
-      "sha256": "24083dd7207f7758ba4aa9359f2878530f90681e58ce76585741b1b4cf9a97e7",
+      "sizeBytes": 41217,
+      "sha256": "4164b4b0a6d24ce75de43a69de36a7cca930562235b17e9e3a1ff3f917443f7e",
       "album": "15Colors -Nu Skool- - EP"
     }
   ]
