@@ -4509,6 +4509,27 @@
       "sizeBytes": 32436,
       "sha256": "c4b9f535a7e5ab3580f77be30627163d8efcabbf933c7201f0cf3757073e9358",
       "album": "我的電台 FM S.H.E"
+    },
+    {
+      "appleMusicIds": [
+        1778554847,
+        964770106
+      ],
+      "titles": [
+        "Haru No Yuki.zh-Hans",
+        "Haru No Yuki",
+        "ハルノユキ"
+      ],
+      "artists": [
+        "リリィ、さよなら。"
+      ],
+      "displayName": "Haru No Yuki.zh-Hans - リリィ、さよなら。",
+      "path": "am-lyrics/リリィ、さよなら。 - Haru No Yuki.zh-Hans - 1778554847.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 69076,
+      "sha256": "a1ca9178b3433c85b84572548b93ecf733bf3c9ff668f90f5560aa80665ff013",
+      "album": "リリィ、さよなら。 - EP"
     }
   ]
 }
