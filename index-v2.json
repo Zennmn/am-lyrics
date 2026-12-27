@@ -4449,6 +4449,48 @@
       "sizeBytes": 41217,
       "sha256": "4164b4b0a6d24ce75de43a69de36a7cca930562235b17e9e3a1ff3f917443f7e",
       "album": "15Colors -Nu Skool- - EP"
+    },
+    {
+      "appleMusicIds": [
+        1757790465
+      ],
+      "titles": [
+        "CLAP CLAP"
+      ],
+      "artists": [
+        "後藤真希",
+        "Maki Goto"
+      ],
+      "displayName": "CLAP CLAP - 後藤真希",
+      "path": "am-lyrics/後藤真希 - CLAP CLAP - 1757790465.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 63868,
+      "sha256": "150c2ad3d669c96c2829634a736ae5ae26707a3f77681e0af75738f9e7320fea",
+      "album": "CLAP CLAP - Single"
+    },
+    {
+      "appleMusicIds": [
+        1747448007
+      ],
+      "titles": [
+        "Humming [1747448007].zh-Hans",
+        "ハミング",
+        "Humming"
+      ],
+      "artists": [
+        "Lilas",
+        "Lilas Ikuta",
+        "리라스",
+        "幾田りら"
+      ],
+      "displayName": "Humming [1747448007].zh-Hans - Lilas",
+      "path": "am-lyrics/Lilas - Humming [1747448007].zh-Hans - 1747448007.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 34642,
+      "sha256": "fa8ca4c82125956b35771c558002257433f90574795ff86a286d22ad69d8c38a",
+      "album": "Humming - Single"
     }
   ]
 }
