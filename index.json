@@ -4675,6 +4675,28 @@
       "alternateIds": [
         964770106
       ]
+    },
+    {
+      "appleMusicId": 1551749069,
+      "artist": "WANUKA",
+      "title": "Tipsy [1551749069].zh-Hans",
+      "titles": [
+        "Tipsy [1551749069].zh-Hans",
+        "Tipsy",
+        "寄り酔い"
+      ],
+      "artists": [
+        "WANUKA",
+        "Wanuka",
+        "和ぬか"
+      ],
+      "displayName": "Tipsy [1551749069].zh-Hans - WANUKA",
+      "path": "am-lyrics/WANUKA - Tipsy [1551749069].zh-Hans - 1551749069.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 46962,
+      "sha256": "ba18c6079401a8d4458a53cd11dfc36d0d4b2d0da1162653d2147c1baf24e24f",
+      "album": "寄り酔い - Single"
     }
   ]
 }
