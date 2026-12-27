@@ -4491,6 +4491,24 @@
       "sizeBytes": 34642,
       "sha256": "fa8ca4c82125956b35771c558002257433f90574795ff86a286d22ad69d8c38a",
       "album": "Humming - Single"
+    },
+    {
+      "appleMusicIds": [
+        648845587
+      ],
+      "titles": [
+        "酸甜 (feat. 飛輪海)"
+      ],
+      "artists": [
+        "S.H.E"
+      ],
+      "displayName": "酸甜 (feat. 飛輪海) - S.H.E",
+      "path": "am-lyrics/S.H.E - 酸甜 (feat. 飛輪海) - 648845587.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 32436,
+      "sha256": "c4b9f535a7e5ab3580f77be30627163d8efcabbf933c7201f0cf3757073e9358",
+      "album": "我的電台 FM S.H.E"
     }
   ]
 }
