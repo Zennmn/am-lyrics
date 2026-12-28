@@ -4757,6 +4757,28 @@
       "sizeBytes": 31899,
       "sha256": "103d3d28ce61d7c5ad711677f459ba6f06b943afa1d681539f393836808581b3",
       "album": "Yowanehaki (feat. Wanuka & asmi) - Single"
+    },
+    {
+      "appleMusicId": 1597858211,
+      "artist": "Reol",
+      "title": "Boy.zh-Hans",
+      "titles": [
+        "Boy.zh-Hans",
+        "Boy"
+      ],
+      "artists": [
+        "Reol"
+      ],
+      "displayName": "Boy.zh-Hans - Reol",
+      "path": "am-lyrics/Reol - Boy.zh-Hans - 1597858211.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 92440,
+      "sha256": "9ebf691eb468f4d850861b2131bb08b6c08212612c9d501780360dbb91dd6b5b",
+      "album": "The Sixth Sense",
+      "alternateIds": [
+        1595509128
+      ]
     }
   ]
 }
