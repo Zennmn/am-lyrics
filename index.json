@@ -4697,6 +4697,66 @@
       "sizeBytes": 46962,
       "sha256": "ba18c6079401a8d4458a53cd11dfc36d0d4b2d0da1162653d2147c1baf24e24f",
       "album": "寄り酔い - Single"
+    },
+    {
+      "appleMusicId": 1018787854,
+      "artist": "れをる",
+      "title": "Ra Tatan.zh-Hans",
+      "titles": [
+        "Ra Tatan.zh-Hans",
+        "Ra Tatan",
+        "ラ・タタン"
+      ],
+      "artists": [
+        "れをる"
+      ],
+      "displayName": "Ra Tatan.zh-Hans - れをる",
+      "path": "am-lyrics/れをる - Ra Tatan.zh-Hans - 1018787854.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 70431,
+      "sha256": "c3c8f83187da1c3da7bc5c9f7cc9aef485d440575de35b17de2bf703ddc28c75",
+      "album": "極彩色"
+    },
+    {
+      "appleMusicId": 1018787852,
+      "artist": "れをる",
+      "title": "Mede_Mede.zh-Hans",
+      "titles": [
+        "Mede_Mede.zh-Hans",
+        "Mede:Mede",
+        "mede:mede"
+      ],
+      "artists": [
+        "れをる"
+      ],
+      "displayName": "Mede_Mede.zh-Hans - れをる",
+      "path": "am-lyrics/れをる - Mede_Mede.zh-Hans - 1018787852.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 87743,
+      "sha256": "6a1753a89be08bcfa70897ef2742d5155cc1b38388dcea186ff691d85ac331f1",
+      "album": "極彩色"
+    },
+    {
+      "appleMusicId": 1566319592,
+      "artist": "MAISONdes",
+      "title": "Yowanehaki (feat. Wanuka & asmi) [1566319592].zh-Hans",
+      "titles": [
+        "Yowanehaki (feat. Wanuka & asmi) [1566319592].zh-Hans",
+        "ヨワネハキ (feat. 和ぬか & asmi)",
+        "Yowanehaki (feat. Wanuka & asmi)"
+      ],
+      "artists": [
+        "MAISONdes"
+      ],
+      "displayName": "Yowanehaki (feat. Wanuka & asmi) [1566319592].zh-Hans - MAISONdes",
+      "path": "am-lyrics/MAISONdes - Yowanehaki (feat. Wanuka & asmi) [1566319592].zh-Hans - 1566319592.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 31899,
+      "sha256": "103d3d28ce61d7c5ad711677f459ba6f06b943afa1d681539f393836808581b3",
+      "album": "Yowanehaki (feat. Wanuka & asmi) - Single"
     }
   ]
 }
