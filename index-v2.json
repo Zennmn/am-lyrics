@@ -448,19 +448,22 @@
         1558985237
       ],
       "titles": [
-        "Circus Minimus"
+        "Circus Minimus",
+        "Circus Minimus.zh-Hans"
       ],
       "artists": [
         "Jvzel & Neon Haze",
         "Jvzel",
-        "Neon Haze"
+        "Neon Haze",
+        "JVZEL"
       ],
       "displayName": "Circus Minimus - Jvzel & Neon Haze",
       "path": "am-lyrics/Jvzel & Neon Haze - Circus Minimus - 1559300640.ttml",
       "source": "manual",
       "enabled": true,
-      "sizeBytes": 23265,
-      "sha256": "738ce0615a5887c8237177645d55070ea9593dc1e749668d29ba491c2ab6f9fe"
+      "sizeBytes": 26891,
+      "sha256": "a83f4bdceccbccd871a52ba1d3e3c318b40c70b8d68067eab86bf1f01881bb45",
+      "album": "Cyberpunk 2077: More Music from Night City Radio (Original Soundtrack)"
     },
     {
       "appleMusicIds": [
@@ -4632,6 +4635,26 @@
       "sizeBytes": 92440,
       "sha256": "9ebf691eb468f4d850861b2131bb08b6c08212612c9d501780360dbb91dd6b5b",
       "album": "The Sixth Sense"
+    },
+    {
+      "appleMusicIds": [
+        1635927116
+      ],
+      "titles": [
+        "S.S.S.zh-Hans",
+        "S.S.S."
+      ],
+      "artists": [
+        "CHIAKI SATO",
+        "佐藤千亜妃"
+      ],
+      "displayName": "S.S.S.zh-Hans - CHIAKI SATO",
+      "path": "am-lyrics/CHIAKI SATO - S.S.S.zh-Hans - 1635927116.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 64324,
+      "sha256": "2d53e60ed22c9fdc1d5b262098282bfb58de11d56b3c474c5134ed9bc8d2c6d3",
+      "album": "S.S.S. - Single"
     }
   ]
 }
