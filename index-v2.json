@@ -4655,6 +4655,39 @@
       "sizeBytes": 64324,
       "sha256": "2d53e60ed22c9fdc1d5b262098282bfb58de11d56b3c474c5134ed9bc8d2c6d3",
       "album": "S.S.S. - Single"
+    },
+    {
+      "appleMusicIds": [
+        1874813112,
+        1874799706
+      ],
+      "titles": [
+        "A Small Miracle.zh-Hans",
+        "A Small Miracle",
+        "小小奇迹"
+      ],
+      "artists": [
+        "01",
+        "Wuthering Waves",
+        "jixwang",
+        "Fleet Snowfluff",
+        "鸣潮先约电台",
+        "飞行雪绒",
+        "鳴潮先約電台",
+        "JixWang",
+        "飛行雪絨",
+        "명조: 워더링 웨이브",
+        "플릿 스노우플러프",
+        "鳴潮",
+        "フリート・スノーフラッフ"
+      ],
+      "displayName": "A Small Miracle.zh-Hans - 01",
+      "path": "am-lyrics/01 - A Small Miracle.zh-Hans - 1874813112.ttml",
+      "source": "manual",
+      "enabled": true,
+      "sizeBytes": 31459,
+      "sha256": "de21fa6617c9b4f43518d634bbab88d7492bf6774c1bee879b8541f56fc31d65",
+      "album": "星轨消逝之夜(游戏《鸣潮》原声音乐) - EP"
     }
   ]
 }
